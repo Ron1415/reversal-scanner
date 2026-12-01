@@ -31696,8 +31696,8 @@
 "exit_date": "2026-11-30",
 "added": false,
 "targets_hit": 0,
-"mfe": 0.95,
-"mae": -0.58
+"mfe": 0.96,
+"mae": -0.62
 },
 "variants": {
 "s0t0": {
@@ -31812,7 +31812,7 @@
 "added": false,
 "targets_hit": 0,
 "mfe": 0.26,
-"mae": -1.21
+"mae": -1.23
 },
 "variants": {
 "s0t0": {
