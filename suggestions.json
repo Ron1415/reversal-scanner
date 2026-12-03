@@ -33285,55 +33285,55 @@
 "risk_pct": 1.5,
 "plan": {
 "done": false,
-"ret": -0.06,
-"r": -0.04,
-"bars": 1,
+"ret": 3.51,
+"r": 2.34,
+"bars": 2,
 "exit": "open",
-"exit_date": "2026-12-02",
+"exit_date": "2026-12-03",
 "added": false,
 "targets_hit": 0,
-"mfe": 0.25,
+"mfe": 4.19,
 "mae": -0.3
 },
 "variants": {
 "s0t0": {
-"r": -0.04,
-"ret": -0.06,
+"r": 2.34,
+"ret": 3.51,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s0t1": {
-"r": -0.04,
-"ret": -0.06,
+"r": 1.94,
+"ret": 2.91,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s1t0": {
-"r": -0.03,
-"ret": -0.06,
+"r": 1.44,
+"ret": 3.51,
 "done": false,
 "exit": "open",
 "risk": 2.43
 },
 "s1t1": {
-"r": -0.03,
-"ret": -0.06,
+"r": 1.2,
+"ret": 2.91,
 "done": false,
 "exit": "open",
 "risk": 2.43
 },
 "s2t0": {
-"r": -0.04,
-"ret": -0.06,
+"r": 2.34,
+"ret": 3.51,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s2t1": {
-"r": -0.04,
-"ret": -0.06,
+"r": 1.94,
+"ret": 2.91,
 "done": false,
 "exit": "open",
 "risk": 1.5
@@ -33400,55 +33400,55 @@
 "risk_pct": 1.5,
 "plan": {
 "done": false,
-"ret": 0.45,
-"r": 0.3,
-"bars": 1,
+"ret": 2.51,
+"r": 1.67,
+"bars": 2,
 "exit": "open",
-"exit_date": "2026-12-02",
+"exit_date": "2026-12-03",
 "added": false,
 "targets_hit": 0,
-"mfe": 0.81,
+"mfe": 3.74,
 "mae": -0.11
 },
 "variants": {
 "s0t0": {
-"r": 0.3,
-"ret": 0.45,
+"r": 1.67,
+"ret": 2.51,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s0t1": {
-"r": 0.3,
-"ret": 0.45,
+"r": 1.8,
+"ret": 2.7,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s1t0": {
-"r": 0.17,
-"ret": 0.45,
+"r": 0.94,
+"ret": 2.51,
 "done": false,
 "exit": "open",
 "risk": 2.66
 },
 "s1t1": {
-"r": 0.17,
-"ret": 0.45,
+"r": 1.02,
+"ret": 2.7,
 "done": false,
 "exit": "open",
 "risk": 2.66
 },
 "s2t0": {
-"r": 0.3,
-"ret": 0.45,
+"r": 1.67,
+"ret": 2.51,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s2t1": {
-"r": 0.3,
-"ret": 0.45,
+"r": 1.8,
+"ret": 2.7,
 "done": false,
 "exit": "open",
 "risk": 1.5
@@ -33504,7 +33504,7 @@
 "idea": "SELL ~256.71 at 10:30: 5-min swept prior week's high 257.50 (low of the run 259.00) and reclaimed it; stop 260.56 (1.5% risk). Watch only (shorts are paused).",
 "valid_at_last_scan": true,
 "last_reason": "",
-"status": "open",
+"status": "closed",
 "outcome": {
 "bot_5m_watch": {
 "entry_rule": "intraday at 10:30 ET",
@@ -33514,58 +33514,58 @@
 "why": "entered at 10:30",
 "risk_pct": 1.5,
 "plan": {
-"done": false,
-"ret": -1.16,
-"r": -0.78,
+"done": true,
+"ret": -1.5,
+"r": -1.0,
 "bars": 1,
-"exit": "open",
+"exit": "stop",
 "exit_date": "2026-12-02",
 "added": false,
 "targets_hit": 0,
 "mfe": 0.12,
-"mae": -1.17
+"mae": -2.26
 },
 "variants": {
 "s0t0": {
-"r": -0.78,
-"ret": -1.16,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -1.5,
+"done": true,
+"exit": "stop",
 "risk": 1.5
 },
 "s0t1": {
-"r": -0.78,
-"ret": -1.16,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -1.5,
+"done": true,
+"exit": "stop",
 "risk": 1.5
 },
 "s1t0": {
-"r": -0.33,
-"ret": -1.16,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -3.49,
+"done": true,
+"exit": "stop",
 "risk": 3.49
 },
 "s1t1": {
-"r": -0.33,
-"ret": -1.16,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -3.49,
+"done": true,
+"exit": "stop",
 "risk": 3.49
 },
 "s2t0": {
-"r": -0.78,
-"ret": -1.16,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -1.5,
+"done": true,
+"exit": "stop",
 "risk": 1.5
 },
 "s2t1": {
-"r": -0.78,
-"ret": -1.16,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -1.5,
+"done": true,
+"exit": "stop",
 "risk": 1.5
 }
 }
@@ -33630,55 +33630,55 @@
 "risk_pct": 1.5,
 "plan": {
 "done": false,
-"ret": -0.27,
-"r": -0.18,
-"bars": 1,
+"ret": 0.43,
+"r": 0.29,
+"bars": 2,
 "exit": "open",
-"exit_date": "2026-12-02",
+"exit_date": "2026-12-03",
 "added": false,
 "targets_hit": 0,
-"mfe": 0.0,
-"mae": -0.41
+"mfe": 0.81,
+"mae": -0.43
 },
 "variants": {
 "s0t0": {
-"r": -0.18,
-"ret": -0.27,
+"r": 0.29,
+"ret": 0.43,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s0t1": {
-"r": -0.18,
-"ret": -0.27,
+"r": 0.29,
+"ret": 0.43,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s1t0": {
-"r": -0.13,
-"ret": -0.27,
+"r": 0.2,
+"ret": 0.43,
 "done": false,
 "exit": "open",
 "risk": 2.14
 },
 "s1t1": {
-"r": -0.13,
-"ret": -0.27,
+"r": 0.2,
+"ret": 0.43,
 "done": false,
 "exit": "open",
 "risk": 2.14
 },
 "s2t0": {
-"r": -0.18,
-"ret": -0.27,
+"r": 0.29,
+"ret": 0.43,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s2t1": {
-"r": -0.18,
-"ret": -0.27,
+"r": 0.29,
+"ret": 0.43,
 "done": false,
 "exit": "open",
 "risk": 1.5
@@ -33745,55 +33745,55 @@
 "risk_pct": 1.5,
 "plan": {
 "done": false,
-"ret": 0.99,
-"r": 0.66,
-"bars": 1,
+"ret": -0.77,
+"r": -0.51,
+"bars": 2,
 "exit": "open",
-"exit_date": "2026-12-02",
+"exit_date": "2026-12-03",
 "added": false,
 "targets_hit": 0,
-"mfe": 1.1,
-"mae": -0.25
+"mfe": 1.11,
+"mae": -0.97
 },
 "variants": {
 "s0t0": {
-"r": 0.66,
-"ret": 0.99,
+"r": -0.51,
+"ret": -0.77,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s0t1": {
-"r": 0.66,
-"ret": 0.99,
+"r": -0.51,
+"ret": -0.77,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s1t0": {
-"r": 0.31,
-"ret": 0.99,
+"r": -0.24,
+"ret": -0.77,
 "done": false,
 "exit": "open",
 "risk": 3.24
 },
 "s1t1": {
-"r": 0.31,
-"ret": 0.99,
+"r": -0.24,
+"ret": -0.77,
 "done": false,
 "exit": "open",
 "risk": 3.24
 },
 "s2t0": {
-"r": 0.66,
-"ret": 0.99,
+"r": -0.51,
+"ret": -0.77,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s2t1": {
-"r": 0.66,
-"ret": 0.99,
+"r": -0.51,
+"ret": -0.77,
 "done": false,
 "exit": "open",
 "risk": 1.5
@@ -33964,7 +33964,7 @@
 "idea": "SELL ~78.98 at 09:40: 5-min swept prior week's high 79.24 (low of the run 79.86) and reclaimed it; stop 80.23 (1.6% risk). Watch only (shorts are paused).",
 "valid_at_last_scan": true,
 "last_reason": "",
-"status": "open",
+"status": "closed",
 "outcome": {
 "bot_5m_watch": {
 "entry_rule": "intraday at 09:40 ET",
@@ -33974,58 +33974,58 @@
 "why": "entered at 09:40",
 "risk_pct": 1.58,
 "plan": {
-"done": false,
-"ret": 0.08,
-"r": 0.05,
-"bars": 1,
-"exit": "open",
-"exit_date": "2026-12-02",
+"done": true,
+"ret": -3.96,
+"r": -2.51,
+"bars": 2,
+"exit": "stop",
+"exit_date": "2026-12-03",
 "added": false,
 "targets_hit": 0,
-"mfe": 0.23,
-"mae": -1.51
+"mfe": 0.38,
+"mae": -4.99
 },
 "variants": {
 "s0t0": {
-"r": 0.05,
-"ret": 0.08,
-"done": false,
-"exit": "open",
+"r": -2.51,
+"ret": -3.96,
+"done": true,
+"exit": "stop",
 "risk": 1.58
 },
 "s0t1": {
-"r": 0.05,
-"ret": 0.08,
-"done": false,
-"exit": "open",
+"r": -2.51,
+"ret": -3.96,
+"done": true,
+"exit": "stop",
 "risk": 1.58
 },
 "s1t0": {
-"r": 0.02,
-"ret": 0.08,
-"done": false,
-"exit": "open",
+"r": -1.15,
+"ret": -3.96,
+"done": true,
+"exit": "stop",
 "risk": 3.44
 },
 "s1t1": {
-"r": 0.02,
-"ret": 0.08,
-"done": false,
-"exit": "open",
+"r": -1.15,
+"ret": -3.96,
+"done": true,
+"exit": "stop",
 "risk": 3.44
 },
 "s2t0": {
-"r": 0.05,
-"ret": 0.08,
-"done": false,
-"exit": "open",
+"r": -2.51,
+"ret": -3.96,
+"done": true,
+"exit": "stop",
 "risk": 1.58
 },
 "s2t1": {
-"r": 0.05,
-"ret": 0.08,
-"done": false,
-"exit": "open",
+"r": -2.51,
+"ret": -3.96,
+"done": true,
+"exit": "stop",
 "risk": 1.58
 }
 }
@@ -34079,7 +34079,7 @@
 "idea": "SELL ~802.42 at 10:25: 5-min swept trendline (falling resistance) 807.38 (low of the run 819.99) and reclaimed it; stop 825.07 (2.8% risk). Watch only (shorts are paused).",
 "valid_at_last_scan": true,
 "last_reason": "",
-"status": "open",
+"status": "closed",
 "outcome": {
 "bot_5m_watch": {
 "entry_rule": "intraday at 10:25 ET",
@@ -34089,30 +34089,30 @@
 "why": "entered at 10:25",
 "risk_pct": 2.82,
 "plan": {
-"done": false,
-"ret": -0.23,
-"r": -0.08,
-"bars": 1,
-"exit": "open",
-"exit_date": "2026-12-02",
+"done": true,
+"ret": -3.44,
+"r": -1.22,
+"bars": 2,
+"exit": "stop",
+"exit_date": "2026-12-03",
 "added": false,
 "targets_hit": 0,
 "mfe": 0.3,
-"mae": -1.37
+"mae": -6.68
 },
 "variants": {
 "s0t0": {
-"r": -0.08,
-"ret": -0.23,
-"done": false,
-"exit": "open",
+"r": -1.22,
+"ret": -3.44,
+"done": true,
+"exit": "stop",
 "risk": 2.82
 },
 "s0t1": {
-"r": -0.08,
-"ret": -0.23,
-"done": false,
-"exit": "open",
+"r": -1.22,
+"ret": -3.44,
+"done": true,
+"exit": "stop",
 "risk": 2.82
 },
 "s1t0": {
@@ -34122,17 +34122,17 @@
 "skip": true
 },
 "s2t0": {
-"r": -0.08,
-"ret": -0.23,
-"done": false,
-"exit": "open",
+"r": -1.22,
+"ret": -3.44,
+"done": true,
+"exit": "stop",
 "risk": 2.82
 },
 "s2t1": {
-"r": -0.08,
-"ret": -0.23,
-"done": false,
-"exit": "open",
+"r": -1.22,
+"ret": -3.44,
+"done": true,
+"exit": "stop",
 "risk": 2.82
 }
 }
@@ -34197,55 +34197,55 @@
 "risk_pct": 1.5,
 "plan": {
 "done": false,
-"ret": 0.25,
-"r": 0.17,
-"bars": 1,
+"ret": -0.3,
+"r": -0.2,
+"bars": 2,
 "exit": "open",
-"exit_date": "2026-12-02",
+"exit_date": "2026-12-03",
 "added": false,
 "targets_hit": 0,
-"mfe": 0.74,
-"mae": -0.33
+"mfe": 1.2,
+"mae": -0.74
 },
 "variants": {
 "s0t0": {
-"r": 0.17,
-"ret": 0.25,
+"r": -0.2,
+"ret": -0.3,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s0t1": {
-"r": 0.17,
-"ret": 0.25,
+"r": -0.2,
+"ret": -0.3,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s1t0": {
-"r": 0.08,
-"ret": 0.25,
+"r": -0.1,
+"ret": -0.3,
 "done": false,
 "exit": "open",
 "risk": 3.06
 },
 "s1t1": {
-"r": 0.08,
-"ret": 0.25,
+"r": -0.1,
+"ret": -0.3,
 "done": false,
 "exit": "open",
 "risk": 3.06
 },
 "s2t0": {
-"r": 0.17,
-"ret": 0.25,
+"r": -0.2,
+"ret": -0.3,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s2t1": {
-"r": 0.17,
-"ret": 0.25,
+"r": -0.2,
+"ret": -0.3,
 "done": false,
 "exit": "open",
 "risk": 1.5
@@ -34301,7 +34301,7 @@
 "idea": "SELL ~144.40 at 10:00: 5-min swept fib 50.0% retrace 144.54 (low of the run 145.13) and reclaimed it; stop 146.56 (1.5% risk). Watch only (shorts are paused).",
 "valid_at_last_scan": true,
 "last_reason": "",
-"status": "open",
+"status": "closed",
 "outcome": {
 "bot_5m_watch": {
 "entry_rule": "intraday at 10:00 ET",
@@ -34311,58 +34311,58 @@
 "why": "entered at 10:00",
 "risk_pct": 1.5,
 "plan": {
-"done": false,
-"ret": 1.16,
-"r": 0.77,
-"bars": 1,
-"exit": "open",
-"exit_date": "2026-12-02",
+"done": true,
+"ret": -1.5,
+"r": -1.0,
+"bars": 2,
+"exit": "stop",
+"exit_date": "2026-12-03",
 "added": false,
 "targets_hit": 0,
-"mfe": 1.22,
-"mae": -0.11
+"mfe": 1.3,
+"mae": -3.34
 },
 "variants": {
 "s0t0": {
-"r": 0.77,
-"ret": 1.16,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -1.5,
+"done": true,
+"exit": "stop",
 "risk": 1.5
 },
 "s0t1": {
-"r": 0.77,
-"ret": 1.16,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -1.5,
+"done": true,
+"exit": "stop",
 "risk": 1.5
 },
 "s1t0": {
-"r": 0.39,
-"ret": 1.16,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -2.96,
+"done": true,
+"exit": "stop",
 "risk": 2.96
 },
 "s1t1": {
-"r": 0.39,
-"ret": 1.16,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -2.96,
+"done": true,
+"exit": "stop",
 "risk": 2.96
 },
 "s2t0": {
-"r": 0.77,
-"ret": 1.16,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -1.5,
+"done": true,
+"exit": "stop",
 "risk": 1.5
 },
 "s2t1": {
-"r": 0.77,
-"ret": 1.16,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -1.5,
+"done": true,
+"exit": "stop",
 "risk": 1.5
 }
 }
@@ -34427,55 +34427,55 @@
 "risk_pct": 1.76,
 "plan": {
 "done": false,
-"ret": 0.97,
-"r": 0.55,
-"bars": 1,
+"ret": 2.34,
+"r": 1.33,
+"bars": 2,
 "exit": "open",
-"exit_date": "2026-12-02",
+"exit_date": "2026-12-03",
 "added": false,
 "targets_hit": 0,
-"mfe": 1.41,
+"mfe": 3.38,
 "mae": -0.78
 },
 "variants": {
 "s0t0": {
-"r": 0.55,
-"ret": 0.97,
+"r": 1.33,
+"ret": 2.34,
 "done": false,
 "exit": "open",
 "risk": 1.76
 },
 "s0t1": {
-"r": 0.55,
-"ret": 0.97,
+"r": 1.33,
+"ret": 2.34,
 "done": false,
 "exit": "open",
 "risk": 1.76
 },
 "s1t0": {
-"r": 0.29,
-"ret": 0.97,
+"r": 0.71,
+"ret": 2.34,
 "done": false,
 "exit": "open",
 "risk": 3.29
 },
 "s1t1": {
-"r": 0.29,
-"ret": 0.97,
+"r": 0.71,
+"ret": 2.34,
 "done": false,
 "exit": "open",
 "risk": 3.29
 },
 "s2t0": {
-"r": 0.55,
-"ret": 0.97,
+"r": 1.33,
+"ret": 2.34,
 "done": false,
 "exit": "open",
 "risk": 1.76
 },
 "s2t1": {
-"r": 0.55,
-"ret": 0.97,
+"r": 1.33,
+"ret": 2.34,
 "done": false,
 "exit": "open",
 "risk": 1.76
@@ -34542,55 +34542,55 @@
 "risk_pct": 1.74,
 "plan": {
 "done": false,
-"ret": 0.85,
-"r": 0.49,
-"bars": 1,
+"ret": 2.35,
+"r": 1.35,
+"bars": 2,
 "exit": "open",
-"exit_date": "2026-12-02",
+"exit_date": "2026-12-03",
 "added": false,
 "targets_hit": 0,
-"mfe": 1.28,
+"mfe": 2.52,
 "mae": -0.84
 },
 "variants": {
 "s0t0": {
-"r": 0.49,
-"ret": 0.85,
+"r": 1.35,
+"ret": 2.35,
 "done": false,
 "exit": "open",
 "risk": 1.74
 },
 "s0t1": {
-"r": 0.49,
-"ret": 0.85,
+"r": 1.35,
+"ret": 2.35,
 "done": false,
 "exit": "open",
 "risk": 1.74
 },
 "s1t0": {
-"r": 0.28,
-"ret": 0.85,
+"r": 0.78,
+"ret": 2.35,
 "done": false,
 "exit": "open",
 "risk": 3.02
 },
 "s1t1": {
-"r": 0.28,
-"ret": 0.85,
+"r": 0.78,
+"ret": 2.35,
 "done": false,
 "exit": "open",
 "risk": 3.02
 },
 "s2t0": {
-"r": 0.49,
-"ret": 0.85,
+"r": 1.35,
+"ret": 2.35,
 "done": false,
 "exit": "open",
 "risk": 1.74
 },
 "s2t1": {
-"r": 0.49,
-"ret": 0.85,
+"r": 1.35,
+"ret": 2.35,
 "done": false,
 "exit": "open",
 "risk": 1.74
@@ -34657,55 +34657,55 @@
 "risk_pct": 1.5,
 "plan": {
 "done": false,
-"ret": -0.19,
-"r": -0.13,
-"bars": 1,
+"ret": 1.64,
+"r": 1.09,
+"bars": 2,
 "exit": "open",
-"exit_date": "2026-12-02",
+"exit_date": "2026-12-03",
 "added": false,
 "targets_hit": 0,
-"mfe": 0.41,
-"mae": -0.5
+"mfe": 2.28,
+"mae": -0.67
 },
 "variants": {
 "s0t0": {
-"r": -0.13,
-"ret": -0.19,
+"r": 1.09,
+"ret": 1.64,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s0t1": {
-"r": -0.13,
-"ret": -0.19,
+"r": 1.09,
+"ret": 1.64,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s1t0": {
-"r": -0.08,
-"ret": -0.19,
+"r": 0.66,
+"ret": 1.64,
 "done": false,
 "exit": "open",
 "risk": 2.48
 },
 "s1t1": {
-"r": -0.08,
-"ret": -0.19,
+"r": 0.66,
+"ret": 1.64,
 "done": false,
 "exit": "open",
 "risk": 2.48
 },
 "s2t0": {
-"r": -0.13,
-"ret": -0.19,
+"r": 1.09,
+"ret": 1.64,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s2t1": {
-"r": -0.13,
-"ret": -0.19,
+"r": 1.09,
+"ret": 1.64,
 "done": false,
 "exit": "open",
 "risk": 1.5
@@ -34772,55 +34772,55 @@
 "risk_pct": 1.56,
 "plan": {
 "done": false,
-"ret": -0.02,
-"r": -0.01,
-"bars": 1,
+"ret": 3.68,
+"r": 2.36,
+"bars": 2,
 "exit": "open",
-"exit_date": "2026-12-02",
+"exit_date": "2026-12-03",
 "added": false,
 "targets_hit": 0,
-"mfe": 0.6,
+"mfe": 3.79,
 "mae": -0.79
 },
 "variants": {
 "s0t0": {
-"r": -0.01,
-"ret": -0.02,
+"r": 2.36,
+"ret": 3.68,
 "done": false,
 "exit": "open",
 "risk": 1.56
 },
 "s0t1": {
-"r": -0.01,
-"ret": -0.02,
+"r": 2.29,
+"ret": 3.57,
 "done": false,
 "exit": "open",
 "risk": 1.56
 },
 "s1t0": {
-"r": -0.01,
-"ret": -0.02,
+"r": 1.25,
+"ret": 3.68,
 "done": false,
 "exit": "open",
 "risk": 2.94
 },
 "s1t1": {
-"r": -0.01,
-"ret": -0.02,
+"r": 1.21,
+"ret": 3.57,
 "done": false,
 "exit": "open",
 "risk": 2.94
 },
 "s2t0": {
-"r": -0.01,
-"ret": -0.02,
+"r": 2.36,
+"ret": 3.68,
 "done": false,
 "exit": "open",
 "risk": 1.56
 },
 "s2t1": {
-"r": -0.01,
-"ret": -0.02,
+"r": 2.29,
+"ret": 3.57,
 "done": false,
 "exit": "open",
 "risk": 1.56
@@ -34876,7 +34876,7 @@
 "idea": "SELL ~133.43 at 10:00: 5-min swept fib 38.2% retrace 133.88 (low of the run 134.55) and reclaimed it; stop 135.44 (1.3% risk). Watch only (shorts are paused).",
 "valid_at_last_scan": true,
 "last_reason": "",
-"status": "open",
+"status": "closed",
 "outcome": {
 "bot_5m_watch": {
 "entry_rule": "intraday at 10:00 ET",
@@ -34886,59 +34886,610 @@
 "why": "entered at 10:00",
 "risk_pct": 1.5,
 "plan": {
-"done": false,
-"ret": -0.27,
-"r": -0.18,
-"bars": 1,
-"exit": "open",
-"exit_date": "2026-12-02",
+"done": true,
+"ret": -1.5,
+"r": -1.0,
+"bars": 2,
+"exit": "stop",
+"exit_date": "2026-12-03",
 "added": false,
 "targets_hit": 0,
 "mfe": 0.33,
-"mae": -0.69
+"mae": -2.18
 },
 "variants": {
 "s0t0": {
-"r": -0.18,
-"ret": -0.27,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -1.5,
+"done": true,
+"exit": "stop",
 "risk": 1.5
 },
 "s0t1": {
-"r": -0.18,
-"ret": -0.27,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -1.5,
+"done": true,
+"exit": "stop",
 "risk": 1.5
 },
 "s1t0": {
-"r": -0.08,
-"ret": -0.27,
+"r": -0.46,
+"ret": -1.62,
 "done": false,
 "exit": "open",
 "risk": 3.55
 },
 "s1t1": {
-"r": -0.08,
-"ret": -0.27,
+"r": -0.46,
+"ret": -1.62,
 "done": false,
 "exit": "open",
 "risk": 3.55
 },
 "s2t0": {
-"r": -0.18,
-"ret": -0.27,
+"r": -1.0,
+"ret": -1.5,
+"done": true,
+"exit": "stop",
+"risk": 1.5
+},
+"s2t1": {
+"r": -1.0,
+"ret": -1.5,
+"done": true,
+"exit": "stop",
+"risk": 1.5
+}
+}
+}
+},
+"paper": false,
+"watch": true,
+"live": true
+},
+{
+"key": "DELL|daily|bearish|2026-12-03|bot_5m_watch",
+"id": "DELL-2026-12-03-short-bot_5m_watch",
+"ticker": "DELL",
+"timeframe": "daily",
+"strategy": "bot_5m_watch",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T09:45",
+"entry_time": "09:45",
+"sweep_time": "09:40",
+"stage": "sweep5m",
+"stages_seen": [
+"sweep5m"
+],
+"scan_price": 376.9825,
+"entry": 376.9825,
+"stop": 385.7173,
+"risk_pct": 2.32,
+"atr": 33.8727,
+"level": 379.03,
+"level_label": "Major swing high",
+"level_group": "Major swing",
+"confluence": 4,
+"count": 5,
+"chase_pct": 0.54,
+"spy_up": false,
+"size": 0.0,
+"journal": true,
+"keys": [
+"stage_sweep5m",
+"liq_major_swing_high"
+],
+"factors": [
+"Trend down (50-day average)",
+"5-bar pullback",
+"Major swing high @ 379.03 with 4 levels together",
+"5-min stop run to 382.33 at 09:40, back below the line at 09:45"
+],
+"idea": "SELL ~376.98 at 09:45: 5-min swept major swing high 379.03 (low of the run 382.33) and reclaimed it; stop 385.72 (2.3% risk). Watch only (shorts are paused).",
+"valid_at_last_scan": true,
+"last_reason": "",
+"status": "open",
+"outcome": {
+"bot_5m_watch": {
+"entry_rule": "intraday at 09:45 ET",
+"triggered": true,
+"entry": 376.9825,
+"entry_date": "2026-12-03",
+"why": "entered at 09:45",
+"risk_pct": 2.32,
+"plan": {
+"done": false,
+"ret": 0.18,
+"r": 0.08,
+"bars": 1,
+"exit": "open",
+"exit_date": "2026-12-03",
+"added": false,
+"targets_hit": 0,
+"mfe": 1.82,
+"mae": -0.61
+},
+"variants": {
+"s0t0": {
+"r": 0.08,
+"ret": 0.18,
+"done": false,
+"exit": "open",
+"risk": 2.32
+},
+"s0t1": {
+"r": 0.08,
+"ret": 0.18,
+"done": false,
+"exit": "open",
+"risk": 2.32
+},
+"s1t0": {
+"skip": true
+},
+"s1t1": {
+"skip": true
+},
+"s2t0": {
+"r": 0.08,
+"ret": 0.18,
+"done": false,
+"exit": "open",
+"risk": 2.32
+},
+"s2t1": {
+"r": 0.08,
+"ret": 0.18,
+"done": false,
+"exit": "open",
+"risk": 2.32
+}
+}
+}
+},
+"paper": false,
+"watch": true,
+"live": true
+},
+{
+"key": "KLAC|daily|bearish|2026-12-03|bot_5m_watch",
+"id": "KLAC-2026-12-03-short-bot_5m_watch",
+"ticker": "KLAC",
+"timeframe": "daily",
+"strategy": "bot_5m_watch",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T10:40",
+"entry_time": "10:40",
+"sweep_time": "10:20",
+"stage": "sweep5m",
+"stages_seen": [
+"sweep5m"
+],
+"scan_price": 152.39,
+"entry": 152.39,
+"stop": 154.6758,
+"risk_pct": 1.5,
+"atr": 10.3284,
+"level": 152.4661,
+"level_label": "Trendline (falling resistance)",
+"level_group": "Trendline",
+"confluence": 4,
+"count": 5,
+"chase_pct": 0.05,
+"spy_up": false,
+"size": 0.0,
+"journal": true,
+"keys": [
+"stage_sweep5m",
+"liq_trendline"
+],
+"factors": [
+"Trend down (50-day average)",
+"5-bar pullback",
+"Trendline (falling resistance) @ 152.47 with 4 levels together",
+"5-min stop run to 153.50 at 10:20, back below the line at 10:40"
+],
+"idea": "SELL ~152.39 at 10:40: 5-min swept trendline (falling resistance) 152.47 (low of the run 153.50) and reclaimed it; stop 154.68 (1.5% risk). Watch only (shorts are paused).",
+"valid_at_last_scan": true,
+"last_reason": "",
+"status": "open",
+"outcome": {
+"bot_5m_watch": {
+"entry_rule": "intraday at 10:40 ET",
+"triggered": true,
+"entry": 152.39,
+"entry_date": "2026-12-03",
+"why": "entered at 10:40",
+"risk_pct": 1.5,
+"plan": {
+"done": false,
+"ret": -0.29,
+"r": -0.19,
+"bars": 1,
+"exit": "open",
+"exit_date": "2026-12-03",
+"added": false,
+"targets_hit": 0,
+"mfe": 0.01,
+"mae": -0.49
+},
+"variants": {
+"s0t0": {
+"r": -0.19,
+"ret": -0.29,
+"done": false,
+"exit": "open",
+"risk": 1.5
+},
+"s0t1": {
+"r": -0.19,
+"ret": -0.29,
+"done": false,
+"exit": "open",
+"risk": 1.5
+},
+"s1t0": {
+"r": -0.07,
+"ret": -0.29,
+"done": false,
+"exit": "open",
+"risk": 4.21
+},
+"s1t1": {
+"r": -0.07,
+"ret": -0.29,
+"done": false,
+"exit": "open",
+"risk": 4.21
+},
+"s2t0": {
+"r": -0.19,
+"ret": -0.29,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s2t1": {
-"r": -0.18,
-"ret": -0.27,
+"r": -0.19,
+"ret": -0.29,
 "done": false,
 "exit": "open",
 "risk": 1.5
+}
+}
+}
+},
+"paper": false,
+"watch": true,
+"live": true
+},
+{
+"key": "RKLB|daily|bearish|2026-12-03|bot_5m_watch",
+"id": "RKLB-2026-12-03-short-bot_5m_watch",
+"ticker": "RKLB",
+"timeframe": "daily",
+"strategy": "bot_5m_watch",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T10:00",
+"entry_time": "10:00",
+"sweep_time": "09:55",
+"stage": "sweep5m",
+"stages_seen": [
+"sweep5m"
+],
+"scan_price": 58.99,
+"entry": 58.99,
+"stop": 59.9651,
+"risk_pct": 1.65,
+"atr": 4.8307,
+"level": 59.1747,
+"level_label": "Major pivot zone (5 touches, 1.3x vol)",
+"level_group": "Volume zone",
+"confluence": 2,
+"count": 5,
+"chase_pct": 0.31,
+"spy_up": false,
+"size": 0.0,
+"journal": true,
+"keys": [
+"stage_sweep5m",
+"liq_major_pivot_zone"
+],
+"factors": [
+"Trend down (50-day average)",
+"5-bar pullback",
+"Major pivot zone (5 touches, 1.3x vol) @ 59.17 with 2 levels together",
+"5-min stop run to 59.48 at 09:55, back below the line at 10:00"
+],
+"idea": "SELL ~58.99 at 10:00: 5-min swept major pivot zone (5 touches, 1.3x vol) 59.17 (low of the run 59.48) and reclaimed it; stop 59.97 (1.7% risk). Watch only (shorts are paused).",
+"valid_at_last_scan": true,
+"last_reason": "",
+"status": "closed",
+"outcome": {
+"bot_5m_watch": {
+"entry_rule": "intraday at 10:00 ET",
+"triggered": true,
+"entry": 58.99,
+"entry_date": "2026-12-03",
+"why": "entered at 10:00",
+"risk_pct": 1.65,
+"plan": {
+"done": true,
+"ret": -1.65,
+"r": -1.0,
+"bars": 1,
+"exit": "stop",
+"exit_date": "2026-12-03",
+"added": false,
+"targets_hit": 0,
+"mfe": 0.0,
+"mae": -3.05
+},
+"variants": {
+"s0t0": {
+"r": -1.0,
+"ret": -1.65,
+"done": true,
+"exit": "stop",
+"risk": 1.65
+},
+"s0t1": {
+"r": -1.0,
+"ret": -1.65,
+"done": true,
+"exit": "stop",
+"risk": 1.65
+},
+"s1t0": {
+"r": -0.48,
+"ret": -2.37,
+"done": false,
+"exit": "open",
+"risk": 4.93
+},
+"s1t1": {
+"r": -0.48,
+"ret": -2.37,
+"done": false,
+"exit": "open",
+"risk": 4.93
+},
+"s2t0": {
+"r": -1.0,
+"ret": -1.65,
+"done": true,
+"exit": "stop",
+"risk": 1.65
+},
+"s2t1": {
+"r": -1.0,
+"ret": -1.65,
+"done": true,
+"exit": "stop",
+"risk": 1.65
+}
+}
+}
+},
+"paper": false,
+"watch": true,
+"live": true
+},
+{
+"key": "SMCI|daily|bearish|2026-12-03|bot_5m_watch",
+"id": "SMCI-2026-12-03-short-bot_5m_watch",
+"ticker": "SMCI",
+"timeframe": "daily",
+"strategy": "bot_5m_watch",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T10:10",
+"entry_time": "10:10",
+"sweep_time": "09:55",
+"stage": "sweep5m",
+"stages_seen": [
+"sweep5m"
+],
+"scan_price": 26.33,
+"entry": 26.33,
+"stop": 26.9091,
+"risk_pct": 2.2,
+"atr": 2.2406,
+"level": 26.37,
+"level_label": "Prior swing high",
+"level_group": "Prior swing",
+"confluence": 3,
+"count": 5,
+"chase_pct": 0.15,
+"spy_up": false,
+"size": 0.0,
+"journal": true,
+"keys": [
+"stage_sweep5m",
+"liq_prior_swing_high"
+],
+"factors": [
+"Trend down (50-day average)",
+"5-bar pullback",
+"Prior swing high @ 26.37 with 3 levels together",
+"5-min stop run to 26.68 at 09:55, back below the line at 10:10"
+],
+"idea": "SELL ~26.33 at 10:10: 5-min swept prior swing high 26.37 (low of the run 26.68) and reclaimed it; stop 26.91 (2.2% risk). Watch only (shorts are paused).",
+"valid_at_last_scan": true,
+"last_reason": "",
+"status": "open",
+"outcome": {
+"bot_5m_watch": {
+"entry_rule": "intraday at 10:10 ET",
+"triggered": true,
+"entry": 26.33,
+"entry_date": "2026-12-03",
+"why": "entered at 10:10",
+"risk_pct": 2.2,
+"plan": {
+"done": false,
+"ret": 1.6,
+"r": 0.73,
+"bars": 1,
+"exit": "open",
+"exit_date": "2026-12-03",
+"added": false,
+"targets_hit": 0,
+"mfe": 3.61,
+"mae": -1.56
+},
+"variants": {
+"s0t0": {
+"r": 0.73,
+"ret": 1.6,
+"done": false,
+"exit": "open",
+"risk": 2.2
+},
+"s0t1": {
+"r": 0.73,
+"ret": 1.6,
+"done": false,
+"exit": "open",
+"risk": 2.2
+},
+"s1t0": {
+"skip": true
+},
+"s1t1": {
+"skip": true
+},
+"s2t0": {
+"r": 0.73,
+"ret": 1.6,
+"done": false,
+"exit": "open",
+"risk": 2.2
+},
+"s2t1": {
+"r": 0.73,
+"ret": 1.6,
+"done": false,
+"exit": "open",
+"risk": 2.2
+}
+}
+}
+},
+"paper": false,
+"watch": true,
+"live": true
+},
+{
+"key": "SNDK|daily|bearish|2026-12-03|bot_5m_watch",
+"id": "SNDK-2026-12-03-short-bot_5m_watch",
+"ticker": "SNDK",
+"timeframe": "daily",
+"strategy": "bot_5m_watch",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T09:45",
+"entry_time": "09:45",
+"sweep_time": "09:45",
+"stage": "sweep5m",
+"stages_seen": [
+"sweep5m"
+],
+"scan_price": 97.0154,
+"entry": 97.0154,
+"stop": 99.0369,
+"risk_pct": 2.08,
+"atr": 12.0692,
+"level": 97.2,
+"level_label": "Prior swing high",
+"level_group": "Prior swing",
+"confluence": 3,
+"count": 5,
+"chase_pct": 0.19,
+"spy_up": false,
+"size": 0.0,
+"journal": false,
+"keys": [
+"stage_sweep5m",
+"liq_prior_swing_high"
+],
+"factors": [
+"Trend down (50-day average)",
+"5-bar pullback",
+"Prior swing high @ 97.20 with 3 levels together",
+"5-min stop run to 97.83 at 09:45, back below the line at 09:45"
+],
+"idea": "SELL ~97.02 at 09:45: 5-min swept prior swing high 97.20 (low of the run 97.83) and reclaimed it; stop 99.04 (2.1% risk). Watch only (shorts are paused).",
+"valid_at_last_scan": true,
+"last_reason": "",
+"status": "closed",
+"outcome": {
+"bot_5m_watch": {
+"entry_rule": "intraday at 09:45 ET",
+"triggered": true,
+"entry": 97.0154,
+"entry_date": "2026-12-03",
+"why": "entered at 09:45",
+"risk_pct": 2.08,
+"plan": {
+"done": true,
+"ret": -2.08,
+"r": -1.0,
+"bars": 1,
+"exit": "stop",
+"exit_date": "2026-12-03",
+"added": false,
+"targets_hit": 0,
+"mfe": 1.83,
+"mae": -2.51
+},
+"variants": {
+"s0t0": {
+"r": -1.0,
+"ret": -2.08,
+"done": true,
+"exit": "stop",
+"risk": 2.08
+},
+"s0t1": {
+"r": -1.0,
+"ret": -2.08,
+"done": true,
+"exit": "stop",
+"risk": 2.08
+},
+"s1t0": {
+"skip": true
+},
+"s1t1": {
+"skip": true
+},
+"s2t0": {
+"r": -1.0,
+"ret": -2.08,
+"done": true,
+"exit": "stop",
+"risk": 2.08
+},
+"s2t1": {
+"r": -1.0,
+"ret": -2.08,
+"done": true,
+"exit": "stop",
+"risk": 2.08
 }
 }
 }
