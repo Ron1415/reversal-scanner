@@ -5416,14 +5416,14 @@
 "close": {
 "entry_rule": "close of the signal bar",
 "triggered": true,
-"entry": 186.78,
+"entry": 185.78,
 "entry_date": "2026-11-06",
 "why": "entered at the close",
-"risk_pct": 5.09,
+"risk_pct": 5.66,
 "plan": {
 "done": false,
-"ret": -1.86,
-"r": -0.37,
+"ret": 0.03,
+"r": 0.01,
 "bars": 4,
 "exit": "open",
 "exit_date": null,
@@ -5432,8 +5432,8 @@
 },
 "full_t1": {
 "done": false,
-"ret": -1.86,
-"r": -0.37,
+"ret": 0.03,
+"r": 0.01,
 "bars": 4,
 "exit": "open",
 "exit_date": null,
@@ -5442,8 +5442,8 @@
 },
 "full_t2": {
 "done": false,
-"ret": -1.86,
-"r": -0.37,
+"ret": 0.03,
+"r": 0.01,
 "bars": 4,
 "exit": "open",
 "exit_date": null,
@@ -5452,17 +5452,17 @@
 }
 },
 "safer": {
-"entry_rule": "break below the reversal bar (183.49) within 3 bars",
-"trigger": 183.49,
+"entry_rule": "break below the reversal bar (182.50) within 3 bars",
+"trigger": 182.5,
 "triggered": true,
-"entry": 183.49,
+"entry": 182.5,
 "entry_date": "2026-11-20",
 "why": "entered on the break",
-"risk_pct": 6.98,
+"risk_pct": 7.55,
 "plan": {
 "done": false,
-"ret": -3.69,
-"r": -0.53,
+"ret": -1.76,
+"r": -0.23,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
@@ -5471,8 +5471,8 @@
 },
 "full_t1": {
 "done": false,
-"ret": -3.69,
-"r": -0.53,
+"ret": -1.76,
+"r": -0.23,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
@@ -5481,8 +5481,8 @@
 },
 "full_t2": {
 "done": false,
-"ret": -3.69,
-"r": -0.53,
+"ret": -1.76,
+"r": -0.23,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
@@ -5551,8 +5551,8 @@
 "risk_pct": 6.53,
 "plan": {
 "done": false,
-"ret": -2.48,
-"r": -0.38,
+"ret": -1.94,
+"r": -0.3,
 "bars": 4,
 "exit": "open",
 "exit_date": null,
@@ -5561,8 +5561,8 @@
 },
 "full_t1": {
 "done": false,
-"ret": -2.48,
-"r": -0.38,
+"ret": -1.94,
+"r": -0.3,
 "bars": 4,
 "exit": "open",
 "exit_date": null,
@@ -5571,8 +5571,8 @@
 },
 "full_t2": {
 "done": false,
-"ret": -2.48,
-"r": -0.38,
+"ret": -1.94,
+"r": -0.3,
 "bars": 4,
 "exit": "open",
 "exit_date": null,
@@ -5590,8 +5590,8 @@
 "risk_pct": 8.55,
 "plan": {
 "done": false,
-"ret": -4.43,
-"r": -0.52,
+"ret": -3.88,
+"r": -0.45,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
@@ -5600,8 +5600,8 @@
 },
 "full_t1": {
 "done": false,
-"ret": -4.43,
-"r": -0.52,
+"ret": -3.88,
+"r": -0.45,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
@@ -5610,8 +5610,8 @@
 },
 "full_t2": {
 "done": false,
-"ret": -4.43,
-"r": -0.52,
+"ret": -3.88,
+"r": -0.45,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
@@ -5989,8 +5989,8 @@
 "risk_pct": 10.46,
 "plan": {
 "done": false,
-"ret": 0.25,
-"r": 0.02,
+"ret": 3.52,
+"r": 0.34,
 "bars": 4,
 "exit": "open",
 "exit_date": null,
@@ -5999,8 +5999,8 @@
 },
 "full_t1": {
 "done": false,
-"ret": 0.25,
-"r": 0.02,
+"ret": 3.52,
+"r": 0.34,
 "bars": 4,
 "exit": "open",
 "exit_date": null,
@@ -6009,8 +6009,8 @@
 },
 "full_t2": {
 "done": false,
-"ret": 0.25,
-"r": 0.02,
+"ret": 3.52,
+"r": 0.34,
 "bars": 4,
 "exit": "open",
 "exit_date": null,
@@ -6083,12 +6083,12 @@
 "risk_pct": 9.06,
 "plan": {
 "done": false,
-"ret": 6.32,
-"r": 0.7,
+"ret": 4.83,
+"r": 0.53,
 "bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 7.88,
+"mfe": 9.65,
 "mae": -2.39
 },
 "full_t1": {
@@ -6103,12 +6103,12 @@
 },
 "full_t2": {
 "done": false,
-"ret": 7.64,
-"r": 0.84,
+"ret": 4.66,
+"r": 0.51,
 "bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 7.88,
+"mfe": 9.65,
 "mae": -2.39
 }
 },
@@ -6788,7 +6788,7 @@
 "earnings_next": "2027-01-27",
 "earnings_blackout": false,
 "earnings_days": 57,
-"status": "open",
+"status": "closed",
 "outcome": {
 "close": {
 "entry_rule": "close of the signal bar",
@@ -6798,33 +6798,33 @@
 "why": "entered at the close",
 "risk_pct": 4.13,
 "plan": {
-"done": false,
-"ret": 3.01,
-"r": 0.73,
-"bars": 14,
-"exit": "open",
-"exit_date": null,
-"mfe": 4.13,
+"done": true,
+"ret": 5.39,
+"r": 1.3,
+"bars": 15,
+"exit": "time stop",
+"exit_date": "2026-12-01",
+"mfe": 7.12,
 "mae": -3.31
 },
 "full_t1": {
-"done": false,
-"ret": 3.01,
-"r": 0.73,
-"bars": 14,
-"exit": "open",
-"exit_date": null,
-"mfe": 4.13,
+"done": true,
+"ret": 5.0,
+"r": 1.21,
+"bars": 15,
+"exit": "T1",
+"exit_date": "2026-12-01",
+"mfe": 7.12,
 "mae": -3.31
 },
 "full_t2": {
-"done": false,
-"ret": 3.01,
-"r": 0.73,
-"bars": 14,
-"exit": "open",
-"exit_date": null,
-"mfe": 4.13,
+"done": true,
+"ret": 5.77,
+"r": 1.4,
+"bars": 15,
+"exit": "time stop",
+"exit_date": "2026-12-01",
+"mfe": 7.12,
 "mae": -3.31
 }
 },
@@ -6837,33 +6837,33 @@
 "why": "entered on the break",
 "risk_pct": 4.16,
 "plan": {
-"done": false,
-"ret": 2.99,
-"r": 0.72,
-"bars": 13,
-"exit": "open",
-"exit_date": null,
-"mfe": 4.11,
+"done": true,
+"ret": 7.22,
+"r": 1.74,
+"bars": 15,
+"exit": "time stop",
+"exit_date": "2026-12-02",
+"mfe": 9.58,
 "mae": -3.34
 },
 "full_t1": {
-"done": false,
-"ret": 2.99,
-"r": 0.72,
-"bars": 13,
-"exit": "open",
-"exit_date": null,
-"mfe": 4.11,
+"done": true,
+"ret": 5.0,
+"r": 1.2,
+"bars": 14,
+"exit": "T1",
+"exit_date": "2026-12-01",
+"mfe": 7.09,
 "mae": -3.34
 },
 "full_t2": {
-"done": false,
-"ret": 2.99,
-"r": 0.72,
-"bars": 13,
-"exit": "open",
-"exit_date": null,
-"mfe": 4.11,
+"done": true,
+"ret": 9.43,
+"r": 2.27,
+"bars": 15,
+"exit": "time stop",
+"exit_date": "2026-12-02",
+"mfe": 9.58,
 "mae": -3.34
 }
 }
@@ -7288,7 +7288,7 @@
 "earnings_next": "2027-02-11",
 "earnings_blackout": false,
 "earnings_days": 68,
-"status": "open",
+"status": "closed",
 "outcome": {
 "close": {
 "entry_rule": "close of the signal bar",
@@ -7298,12 +7298,12 @@
 "why": "entered at the close",
 "risk_pct": 1.0,
 "plan": {
-"done": false,
-"ret": 3.1,
-"r": 3.11,
-"bars": 14,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": 3.96,
+"r": 3.97,
+"bars": 15,
+"exit": "time stop",
+"exit_date": "2026-12-01",
 "mfe": 5.59,
 "mae": 0.0
 },
@@ -7318,12 +7318,12 @@
 "mae": 0.0
 },
 "full_t2": {
-"done": false,
-"ret": 1.21,
-"r": 1.21,
-"bars": 14,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": 2.92,
+"r": 2.92,
+"bars": 15,
+"exit": "time stop",
+"exit_date": "2026-12-01",
 "mfe": 5.59,
 "mae": 0.0
 }
@@ -7337,32 +7337,32 @@
 "why": "entered on the break",
 "risk_pct": 2.13,
 "plan": {
-"done": false,
-"ret": 0.11,
-"r": 0.05,
-"bars": 13,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": 0.41,
+"r": 0.19,
+"bars": 15,
+"exit": "time stop",
+"exit_date": "2026-12-02",
 "mfe": 4.54,
 "mae": -0.87
 },
 "full_t1": {
-"done": false,
-"ret": 0.11,
-"r": 0.05,
-"bars": 13,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": 0.41,
+"r": 0.19,
+"bars": 15,
+"exit": "time stop",
+"exit_date": "2026-12-02",
 "mfe": 4.54,
 "mae": -0.87
 },
 "full_t2": {
-"done": false,
-"ret": 0.11,
-"r": 0.05,
-"bars": 13,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": 0.41,
+"r": 0.19,
+"bars": 15,
+"exit": "time stop",
+"exit_date": "2026-12-02",
 "mfe": 4.54,
 "mae": -0.87
 }
@@ -11177,14 +11177,14 @@
 "close": {
 "entry_rule": "close of the signal bar",
 "triggered": true,
-"entry": 153.78,
+"entry": 153.19,
 "entry_date": "2026-11-13",
 "why": "entered at the close",
-"risk_pct": 4.25,
+"risk_pct": 4.65,
 "plan": {
 "done": true,
 "ret": 2.5,
-"r": 0.59,
+"r": 0.54,
 "bars": 2,
 "exit": "breakeven stop",
 "exit_date": "2026-11-27",
@@ -11194,7 +11194,7 @@
 "full_t1": {
 "done": true,
 "ret": 5.0,
-"r": 1.18,
+"r": 1.08,
 "bars": 1,
 "exit": "T1",
 "exit_date": "2026-11-20",
@@ -11203,52 +11203,52 @@
 },
 "full_t2": {
 "done": false,
-"ret": -0.9,
-"r": -0.21,
+"ret": -4.2,
+"r": -0.9,
 "bars": 3,
 "exit": "open",
 "exit_date": null,
 "mfe": 5.91,
-"mae": -2.79
+"mae": -4.44
 }
 },
 "safer": {
-"entry_rule": "break below the reversal bar (150.21) within 3 bars",
-"trigger": 150.21,
+"entry_rule": "break below the reversal bar (149.64) within 3 bars",
+"trigger": 149.64,
 "triggered": true,
-"entry": 150.21,
+"entry": 149.64,
 "entry_date": "2026-11-20",
 "why": "entered on the break",
-"risk_pct": 6.72,
+"risk_pct": 7.13,
 "plan": {
 "done": false,
-"ret": -3.3,
-"r": -0.49,
+"ret": -6.67,
+"r": -0.94,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
 "mfe": 1.95,
-"mae": -5.23
+"mae": -6.93
 },
 "full_t1": {
 "done": false,
-"ret": -3.3,
-"r": -0.49,
+"ret": -6.67,
+"r": -0.94,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
 "mfe": 1.95,
-"mae": -5.23
+"mae": -6.93
 },
 "full_t2": {
 "done": false,
-"ret": -3.3,
-"r": -0.49,
+"ret": -6.67,
+"r": -0.94,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
 "mfe": 1.95,
-"mae": -5.23
+"mae": -6.93
 }
 }
 },
@@ -11436,8 +11436,8 @@
 "risk_pct": 3.97,
 "plan": {
 "done": false,
-"ret": -2.14,
-"r": -0.54,
+"ret": -2.56,
+"r": -0.65,
 "bars": 3,
 "exit": "open",
 "exit_date": null,
@@ -11446,8 +11446,8 @@
 },
 "full_t1": {
 "done": false,
-"ret": -2.14,
-"r": -0.54,
+"ret": -2.56,
+"r": -0.65,
 "bars": 3,
 "exit": "open",
 "exit_date": null,
@@ -11456,8 +11456,8 @@
 },
 "full_t2": {
 "done": false,
-"ret": -2.14,
-"r": -0.54,
+"ret": -2.56,
+"r": -0.65,
 "bars": 3,
 "exit": "open",
 "exit_date": null,
@@ -11527,14 +11527,14 @@
 "why": "entered at the close",
 "risk_pct": 2.11,
 "plan": {
-"done": false,
-"ret": 3.21,
-"r": 1.52,
+"done": true,
+"ret": 2.5,
+"r": 1.18,
 "bars": 3,
-"exit": "open",
-"exit_date": null,
+"exit": "breakeven stop",
+"exit_date": "2026-12-04",
 "mfe": 5.93,
-"mae": -0.29
+"mae": -1.29
 },
 "full_t1": {
 "done": true,
@@ -11548,13 +11548,13 @@
 },
 "full_t2": {
 "done": false,
-"ret": 1.43,
-"r": 0.68,
+"ret": -0.59,
+"r": -0.28,
 "bars": 3,
 "exit": "open",
 "exit_date": null,
 "mfe": 5.93,
-"mae": -0.29
+"mae": -1.29
 }
 },
 "safer": {
@@ -11567,33 +11567,33 @@
 "risk_pct": 7.62,
 "plan": {
 "done": false,
-"ret": -3.9,
-"r": -0.51,
+"ret": -6.02,
+"r": -0.79,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
 "mfe": 0.85,
-"mae": -4.07
+"mae": -6.76
 },
 "full_t1": {
 "done": false,
-"ret": -3.9,
-"r": -0.51,
+"ret": -6.02,
+"r": -0.79,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
 "mfe": 0.85,
-"mae": -4.07
+"mae": -6.76
 },
 "full_t2": {
 "done": false,
-"ret": -3.9,
-"r": -0.51,
+"ret": -6.02,
+"r": -0.79,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
 "mfe": 0.85,
-"mae": -4.07
+"mae": -6.76
 }
 }
 },
@@ -11756,8 +11756,8 @@
 "risk_pct": 5.55,
 "plan": {
 "done": false,
-"ret": -0.88,
-"r": -0.16,
+"ret": -0.78,
+"r": -0.14,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
@@ -11766,8 +11766,8 @@
 },
 "full_t1": {
 "done": false,
-"ret": -0.88,
-"r": -0.16,
+"ret": -0.78,
+"r": -0.14,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
@@ -11776,8 +11776,8 @@
 },
 "full_t2": {
 "done": false,
-"ret": -0.88,
-"r": -0.16,
+"ret": -0.78,
+"r": -0.14,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
@@ -11934,8 +11934,8 @@
 "risk_pct": 1.61,
 "plan": {
 "done": false,
-"ret": 0.53,
-"r": 0.33,
+"ret": 2.83,
+"r": 1.76,
 "bars": 3,
 "exit": "open",
 "exit_date": null,
@@ -11944,8 +11944,8 @@
 },
 "full_t1": {
 "done": false,
-"ret": 0.53,
-"r": 0.33,
+"ret": 2.83,
+"r": 1.76,
 "bars": 3,
 "exit": "open",
 "exit_date": null,
@@ -11954,8 +11954,8 @@
 },
 "full_t2": {
 "done": false,
-"ret": 0.53,
-"r": 0.33,
+"ret": 2.83,
+"r": 1.76,
 "bars": 3,
 "exit": "open",
 "exit_date": null,
@@ -11973,8 +11973,8 @@
 "risk_pct": 5.42,
 "plan": {
 "done": false,
-"ret": -3.19,
-"r": -0.59,
+"ret": -0.81,
+"r": -0.15,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
@@ -11983,8 +11983,8 @@
 },
 "full_t1": {
 "done": false,
-"ret": -3.19,
-"r": -0.59,
+"ret": -0.81,
+"r": -0.15,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
@@ -11993,8 +11993,8 @@
 },
 "full_t2": {
 "done": false,
-"ret": -3.19,
-"r": -0.59,
+"ret": -0.81,
+"r": -0.15,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
@@ -12052,24 +12052,24 @@
 "close": {
 "entry_rule": "close of the signal bar",
 "triggered": true,
-"entry": 375.42,
+"entry": 374.5,
 "entry_date": "2026-11-13",
 "why": "entered at the close",
-"risk_pct": 1.48,
+"risk_pct": 1.73,
 "plan": {
-"done": false,
-"ret": 4.88,
-"r": 3.29,
+"done": true,
+"ret": 2.5,
+"r": 1.44,
 "bars": 3,
-"exit": "open",
-"exit_date": null,
+"exit": "breakeven stop",
+"exit_date": "2026-12-04",
 "mfe": 7.65,
 "mae": -1.16
 },
 "full_t1": {
 "done": true,
 "ret": 5.0,
-"r": 3.37,
+"r": 2.89,
 "bars": 1,
 "exit": "T1",
 "exit_date": "2026-11-20",
@@ -12078,8 +12078,8 @@
 },
 "full_t2": {
 "done": false,
-"ret": 4.75,
-"r": 3.2,
+"ret": 1.8,
+"r": 1.04,
 "bars": 3,
 "exit": "open",
 "exit_date": null,
@@ -12088,42 +12088,42 @@
 }
 },
 "safer": {
-"entry_rule": "break below the reversal bar (350.82) within 3 bars",
-"trigger": 350.82,
+"entry_rule": "break below the reversal bar (349.96) within 3 bars",
+"trigger": 349.96,
 "triggered": true,
-"entry": 350.82,
+"entry": 349.96,
 "entry_date": "2026-11-27",
 "why": "entered on the break",
-"risk_pct": 8.6,
+"risk_pct": 8.87,
 "plan": {
 "done": false,
-"ret": -1.92,
-"r": -0.22,
+"ret": -5.08,
+"r": -0.57,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.35,
-"mae": -3.02
+"mfe": 0.1,
+"mae": -7.42
 },
 "full_t1": {
 "done": false,
-"ret": -1.92,
-"r": -0.22,
+"ret": -5.08,
+"r": -0.57,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.35,
-"mae": -3.02
+"mfe": 0.1,
+"mae": -7.42
 },
 "full_t2": {
 "done": false,
-"ret": -1.92,
-"r": -0.22,
+"ret": -5.08,
+"r": -0.57,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.35,
-"mae": -3.02
+"mfe": 0.1,
+"mae": -7.42
 }
 }
 },
@@ -12171,7 +12171,7 @@
 "earnings_next": "2027-02-03",
 "earnings_blackout": false,
 "earnings_days": 58,
-"status": "open",
+"status": "closed",
 "outcome": {
 "close": {
 "entry_rule": "close of the signal bar",
@@ -12181,14 +12181,14 @@
 "why": "entered at the close",
 "risk_pct": 1.56,
 "plan": {
-"done": false,
-"ret": 2.73,
-"r": 1.75,
+"done": true,
+"ret": 2.5,
+"r": 1.6,
 "bars": 3,
-"exit": "open",
-"exit_date": null,
+"exit": "breakeven stop",
+"exit_date": "2026-12-04",
 "mfe": 5.34,
-"mae": -1.08
+"mae": -1.98
 },
 "full_t1": {
 "done": true,
@@ -12201,21 +12201,21 @@
 "mae": -1.08
 },
 "full_t2": {
-"done": false,
-"ret": 0.45,
-"r": 0.29,
+"done": true,
+"ret": -1.56,
+"r": -1.0,
 "bars": 3,
-"exit": "open",
-"exit_date": null,
+"exit": "stop",
+"exit_date": "2026-12-04",
 "mfe": 5.34,
-"mae": -1.08
+"mae": -1.98
 }
 },
 "safer": {
 "entry_rule": "break below the reversal bar (300.58) within 3 bars",
 "trigger": 300.58,
 "triggered": false,
-"why": "not triggered: price never broke 300.58 within 3 bars"
+"why": "cancelled: the stop was hit before the trigger"
 }
 },
 "last_seen": "2026-11-13T15:53-05:00",
@@ -12707,9 +12707,9 @@
 },
 "full_t2": {
 "done": false,
-"ret": 1.87,
-"r": 1.74,
-"bars": 9,
+"ret": 2.05,
+"r": 1.91,
+"bars": 12,
 "exit": "open",
 "exit_date": null,
 "mfe": 5.1,
@@ -12726,9 +12726,9 @@
 "risk_pct": 3.36,
 "plan": {
 "done": false,
-"ret": -0.35,
-"r": -0.1,
-"bars": 7,
+"ret": -0.16,
+"r": -0.05,
+"bars": 10,
 "exit": "open",
 "exit_date": null,
 "mfe": 2.95,
@@ -12736,9 +12736,9 @@
 },
 "full_t1": {
 "done": false,
-"ret": -0.35,
-"r": -0.1,
-"bars": 7,
+"ret": -0.16,
+"r": -0.05,
+"bars": 10,
 "exit": "open",
 "exit_date": null,
 "mfe": 2.95,
@@ -12746,9 +12746,9 @@
 },
 "full_t2": {
 "done": false,
-"ret": -0.35,
-"r": -0.1,
-"bars": 7,
+"ret": -0.16,
+"r": -0.05,
+"bars": 10,
 "exit": "open",
 "exit_date": null,
 "mfe": 2.95,
@@ -13615,32 +13615,32 @@
 "risk_pct": 2.21,
 "plan": {
 "done": false,
-"ret": -0.9,
-"r": -0.41,
-"bars": 8,
+"ret": 4.57,
+"r": 2.07,
+"bars": 11,
 "exit": "open",
 "exit_date": null,
-"mfe": 3.56,
+"mfe": 5.82,
 "mae": -2.09
 },
 "full_t1": {
-"done": false,
-"ret": -0.9,
-"r": -0.41,
-"bars": 8,
-"exit": "open",
-"exit_date": null,
-"mfe": 3.56,
+"done": true,
+"ret": 5.0,
+"r": 2.26,
+"bars": 9,
+"exit": "T1",
+"exit_date": "2026-12-01",
+"mfe": 5.82,
 "mae": -2.09
 },
 "full_t2": {
 "done": false,
-"ret": -0.9,
-"r": -0.41,
-"bars": 8,
+"ret": 4.14,
+"r": 1.87,
+"bars": 11,
 "exit": "open",
 "exit_date": null,
-"mfe": 3.56,
+"mfe": 5.82,
 "mae": -2.09
 }
 },
@@ -13654,32 +13654,32 @@
 "risk_pct": 1.53,
 "plan": {
 "done": false,
-"ret": -0.23,
-"r": -0.15,
-"bars": 8,
+"ret": 4.89,
+"r": 3.2,
+"bars": 11,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.21,
+"mfe": 6.45,
 "mae": -1.41
 },
 "full_t1": {
-"done": false,
-"ret": -0.23,
-"r": -0.15,
-"bars": 8,
-"exit": "open",
-"exit_date": null,
-"mfe": 4.21,
+"done": true,
+"ret": 5.0,
+"r": 3.28,
+"bars": 9,
+"exit": "T1",
+"exit_date": "2026-12-01",
+"mfe": 6.45,
 "mae": -1.41
 },
 "full_t2": {
 "done": false,
-"ret": -0.23,
-"r": -0.15,
-"bars": 8,
+"ret": 4.78,
+"r": 3.13,
+"bars": 11,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.21,
+"mfe": 6.45,
 "mae": -1.41
 }
 }
@@ -16421,9 +16421,9 @@
 "risk_pct": 2.36,
 "plan": {
 "done": false,
-"ret": 2.74,
-"r": 1.16,
-"bars": 5,
+"ret": 3.33,
+"r": 1.41,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
 "mfe": 4.19,
@@ -16431,9 +16431,9 @@
 },
 "full_t1": {
 "done": false,
-"ret": 2.74,
-"r": 1.16,
-"bars": 5,
+"ret": 3.33,
+"r": 1.41,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
 "mfe": 4.19,
@@ -16441,9 +16441,9 @@
 },
 "full_t2": {
 "done": false,
-"ret": 2.74,
-"r": 1.16,
-"bars": 5,
+"ret": 3.33,
+"r": 1.41,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
 "mfe": 4.19,
@@ -16823,9 +16823,9 @@
 "risk_pct": 2.91,
 "plan": {
 "done": false,
-"ret": 5.57,
-"r": 1.91,
-"bars": 6,
+"ret": 3.71,
+"r": 1.27,
+"bars": 9,
 "exit": "open",
 "exit_date": null,
 "mfe": 7.08,
@@ -16843,9 +16843,9 @@
 },
 "full_t2": {
 "done": false,
-"ret": 6.15,
-"r": 2.11,
-"bars": 6,
+"ret": 2.42,
+"r": 0.83,
+"bars": 9,
 "exit": "open",
 "exit_date": null,
 "mfe": 7.08,
@@ -16862,33 +16862,33 @@
 "risk_pct": 7.0,
 "plan": {
 "done": false,
-"ret": 1.68,
-"r": 0.24,
-"bars": 3,
+"ret": -1.88,
+"r": -0.27,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 1.82,
-"mae": -1.61
+"mae": -3.86
 },
 "full_t1": {
 "done": false,
-"ret": 1.68,
-"r": 0.24,
-"bars": 3,
+"ret": -1.88,
+"r": -0.27,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 1.82,
-"mae": -1.61
+"mae": -3.86
 },
 "full_t2": {
 "done": false,
-"ret": 1.68,
-"r": 0.24,
-"bars": 3,
+"ret": -1.88,
+"r": -0.27,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 1.82,
-"mae": -1.61
+"mae": -3.86
 }
 }
 },
@@ -16950,32 +16950,32 @@
 "risk_pct": 0.6,
 "plan": {
 "done": false,
-"ret": 3.39,
-"r": 5.63,
-"bars": 6,
+"ret": 6.18,
+"r": 10.25,
+"bars": 9,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.55,
+"mfe": 7.67,
 "mae": -0.42
 },
 "full_t1": {
-"done": false,
-"ret": 3.39,
-"r": 5.63,
-"bars": 6,
-"exit": "open",
-"exit_date": null,
-"mfe": 4.55,
+"done": true,
+"ret": 5.0,
+"r": 8.29,
+"bars": 8,
+"exit": "T1",
+"exit_date": "2026-12-02",
+"mfe": 6.86,
 "mae": -0.42
 },
 "full_t2": {
 "done": false,
-"ret": 3.39,
-"r": 5.63,
-"bars": 6,
+"ret": 7.36,
+"r": 12.21,
+"bars": 9,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.55,
+"mfe": 7.67,
 "mae": -0.42
 }
 },
@@ -16989,32 +16989,32 @@
 "risk_pct": 2.28,
 "plan": {
 "done": false,
-"ret": 1.65,
-"r": 0.72,
-"bars": 5,
+"ret": 5.27,
+"r": 2.31,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.78,
+"mfe": 5.85,
 "mae": -1.21
 },
 "full_t1": {
-"done": false,
-"ret": 1.65,
-"r": 0.72,
-"bars": 5,
-"exit": "open",
-"exit_date": null,
-"mfe": 2.78,
+"done": true,
+"ret": 5.0,
+"r": 2.19,
+"bars": 7,
+"exit": "T1",
+"exit_date": "2026-12-02",
+"mfe": 5.05,
 "mae": -1.21
 },
 "full_t2": {
 "done": false,
-"ret": 1.65,
-"r": 0.72,
-"bars": 5,
+"ret": 5.55,
+"r": 2.43,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.78,
+"mfe": 5.85,
 "mae": -1.21
 }
 }
@@ -17466,7 +17466,7 @@
 "earnings_next": "2026-12-03",
 "earnings_blackout": false,
 "earnings_days": 10,
-"status": "open",
+"status": "closed",
 "outcome": {
 "close": {
 "entry_rule": "close of the signal bar",
@@ -17476,12 +17476,12 @@
 "why": "entered at the close",
 "risk_pct": 2.88,
 "plan": {
-"done": false,
-"ret": 2.98,
-"r": 1.03,
-"bars": 6,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": 2.5,
+"r": 0.87,
+"bars": 7,
+"exit": "breakeven stop",
+"exit_date": "2026-12-01",
 "mfe": 5.29,
 "mae": -1.4
 },
@@ -17497,9 +17497,9 @@
 },
 "full_t2": {
 "done": false,
-"ret": 0.97,
-"r": 0.34,
-"bars": 6,
+"ret": 1.92,
+"r": 0.66,
+"bars": 9,
 "exit": "open",
 "exit_date": null,
 "mfe": 5.29,
@@ -17748,51 +17748,51 @@
 "earnings_next": "2027-01-19",
 "earnings_blackout": false,
 "earnings_days": 43,
-"status": "open",
+"status": "closed",
 "outcome": {
 "close": {
 "entry_rule": "close of the signal bar",
 "triggered": true,
-"entry": 210.77,
+"entry": 209.0,
 "entry_date": "2026-11-19",
 "why": "entered at the close",
-"risk_pct": 1.67,
+"risk_pct": 0.84,
 "plan": {
-"done": false,
-"ret": 2.08,
-"r": 1.25,
-"bars": 6,
-"exit": "open",
-"exit_date": null,
-"mfe": 3.52,
+"done": true,
+"ret": -0.84,
+"r": -1.0,
+"bars": 1,
+"exit": "stop",
+"exit_date": "2026-11-20",
+"mfe": 1.67,
 "mae": -1.59
 },
 "full_t1": {
-"done": false,
-"ret": 2.08,
-"r": 1.25,
-"bars": 6,
-"exit": "open",
-"exit_date": null,
-"mfe": 3.52,
+"done": true,
+"ret": -0.84,
+"r": -1.0,
+"bars": 1,
+"exit": "stop",
+"exit_date": "2026-11-20",
+"mfe": 1.67,
 "mae": -1.59
 },
 "full_t2": {
-"done": false,
-"ret": 2.08,
-"r": 1.25,
-"bars": 6,
-"exit": "open",
-"exit_date": null,
-"mfe": 3.52,
+"done": true,
+"ret": -0.84,
+"r": -1.0,
+"bars": 1,
+"exit": "stop",
+"exit_date": "2026-11-20",
+"mfe": 1.67,
 "mae": -1.59
 }
 },
 "safer": {
-"entry_rule": "break above the reversal bar (216.17) within 3 bars",
-"trigger": 216.17,
+"entry_rule": "break above the reversal bar (214.35) within 3 bars",
+"trigger": 214.35,
 "triggered": false,
-"why": "not triggered: price never broke 216.17 within 3 bars"
+"why": "cancelled: the stop was hit before the trigger"
 }
 },
 "last_seen": "2026-11-19T15:54-05:00",
@@ -17842,51 +17842,51 @@
 "earnings_next": "2027-02-08",
 "earnings_blackout": false,
 "earnings_days": 57,
-"status": "open",
+"status": "closed",
 "outcome": {
 "close": {
 "entry_rule": "close of the signal bar",
 "triggered": true,
-"entry": 107.13,
+"entry": 106.3,
 "entry_date": "2026-11-19",
 "why": "entered at the close",
-"risk_pct": 3.03,
+"risk_pct": 2.28,
 "plan": {
-"done": false,
-"ret": 3.05,
-"r": 1.0,
-"bars": 6,
-"exit": "open",
-"exit_date": null,
-"mfe": 3.87,
+"done": true,
+"ret": -2.28,
+"r": -1.0,
+"bars": 1,
+"exit": "stop",
+"exit_date": "2026-11-20",
+"mfe": 1.36,
 "mae": -2.69
 },
 "full_t1": {
-"done": false,
-"ret": 3.05,
-"r": 1.0,
-"bars": 6,
-"exit": "open",
-"exit_date": null,
-"mfe": 3.87,
+"done": true,
+"ret": -2.28,
+"r": -1.0,
+"bars": 1,
+"exit": "stop",
+"exit_date": "2026-11-20",
+"mfe": 1.36,
 "mae": -2.69
 },
 "full_t2": {
-"done": false,
-"ret": 3.05,
-"r": 1.0,
-"bars": 6,
-"exit": "open",
-"exit_date": null,
-"mfe": 3.87,
+"done": true,
+"ret": -2.28,
+"r": -1.0,
+"bars": 1,
+"exit": "stop",
+"exit_date": "2026-11-20",
+"mfe": 1.36,
 "mae": -2.69
 }
 },
 "safer": {
-"entry_rule": "break above the reversal bar (111.85) within 3 bars",
-"trigger": 111.85,
+"entry_rule": "break above the reversal bar (110.98) within 3 bars",
+"trigger": 110.98,
 "triggered": false,
-"why": "not triggered: price never broke 111.85 within 3 bars"
+"why": "cancelled: the stop was hit before the trigger"
 }
 },
 "last_seen": "2026-11-19T15:54-05:00",
@@ -18119,7 +18119,7 @@
 "earnings_next": "2027-01-20",
 "earnings_blackout": false,
 "earnings_days": 44,
-"status": "open",
+"status": "closed",
 "outcome": {
 "close": {
 "entry_rule": "close of the signal bar",
@@ -18129,34 +18129,34 @@
 "why": "entered at the close",
 "risk_pct": 2.21,
 "plan": {
-"done": false,
-"ret": 2.87,
-"r": 1.3,
-"bars": 6,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": -2.21,
+"r": -1.0,
+"bars": 9,
+"exit": "stop",
+"exit_date": "2026-12-03",
 "mfe": 4.41,
-"mae": -2.16
+"mae": -2.34
 },
 "full_t1": {
-"done": false,
-"ret": 2.87,
-"r": 1.3,
-"bars": 6,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": -2.21,
+"r": -1.0,
+"bars": 9,
+"exit": "stop",
+"exit_date": "2026-12-03",
 "mfe": 4.41,
-"mae": -2.16
+"mae": -2.34
 },
 "full_t2": {
-"done": false,
-"ret": 2.87,
-"r": 1.3,
-"bars": 6,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": -2.21,
+"r": -1.0,
+"bars": 9,
+"exit": "stop",
+"exit_date": "2026-12-03",
 "mfe": 4.41,
-"mae": -2.16
+"mae": -2.34
 }
 },
 "safer": {
@@ -19019,32 +19019,32 @@
 "risk_pct": 1.11,
 "plan": {
 "done": false,
-"ret": 3.23,
-"r": 2.91,
-"bars": 6,
+"ret": 3.13,
+"r": 2.82,
+"bars": 9,
 "exit": "open",
 "exit_date": null,
-"mfe": 3.83,
+"mfe": 4.3,
 "mae": -0.96
 },
 "full_t1": {
 "done": false,
-"ret": 3.23,
-"r": 2.91,
-"bars": 6,
+"ret": 3.13,
+"r": 2.82,
+"bars": 9,
 "exit": "open",
 "exit_date": null,
-"mfe": 3.83,
+"mfe": 4.3,
 "mae": -0.96
 },
 "full_t2": {
 "done": false,
-"ret": 3.23,
-"r": 2.91,
-"bars": 6,
+"ret": 3.13,
+"r": 2.82,
+"bars": 9,
 "exit": "open",
 "exit_date": null,
-"mfe": 3.83,
+"mfe": 4.3,
 "mae": -0.96
 }
 },
@@ -19058,32 +19058,32 @@
 "risk_pct": 2.46,
 "plan": {
 "done": false,
-"ret": 1.81,
-"r": 0.74,
-"bars": 5,
+"ret": 1.72,
+"r": 0.7,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.41,
+"mfe": 2.87,
 "mae": -1.16
 },
 "full_t1": {
 "done": false,
-"ret": 1.81,
-"r": 0.74,
-"bars": 5,
+"ret": 1.72,
+"r": 0.7,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.41,
+"mfe": 2.87,
 "mae": -1.16
 },
 "full_t2": {
 "done": false,
-"ret": 1.81,
-"r": 0.74,
-"bars": 5,
+"ret": 1.72,
+"r": 0.7,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.41,
+"mfe": 2.87,
 "mae": -1.16
 }
 }
@@ -19438,78 +19438,78 @@
 "close": {
 "entry_rule": "close of the signal bar",
 "triggered": true,
-"entry": 267.0,
+"entry": 265.94,
 "entry_date": "2026-11-20",
 "why": "entered at the close",
-"risk_pct": 3.4,
+"risk_pct": 3.81,
 "plan": {
 "done": false,
-"ret": 0.06,
-"r": 0.02,
-"bars": 5,
+"ret": 1.69,
+"r": 0.44,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.37,
-"mae": -2.53
+"mfe": 2.74,
+"mae": -2.9
 },
 "full_t1": {
 "done": false,
-"ret": 0.06,
-"r": 0.02,
-"bars": 5,
+"ret": 1.69,
+"r": 0.44,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.37,
-"mae": -2.53
+"mfe": 2.74,
+"mae": -2.9
 },
 "full_t2": {
 "done": false,
-"ret": 0.06,
-"r": 0.02,
-"bars": 5,
+"ret": 1.69,
+"r": 0.44,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.37,
-"mae": -2.53
+"mfe": 2.74,
+"mae": -2.9
 }
 },
 "safer": {
-"entry_rule": "break below the reversal bar (266.60) within 3 bars",
-"trigger": 266.6,
+"entry_rule": "break below the reversal bar (265.54) within 3 bars",
+"trigger": 265.54,
 "triggered": true,
-"entry": 263.74,
+"entry": 262.69,
 "entry_date": "2026-11-23",
 "why": "entered on the break",
-"risk_pct": 4.68,
+"risk_pct": 5.09,
 "plan": {
 "done": false,
-"ret": -1.18,
-"r": -0.25,
-"bars": 4,
+"ret": 0.48,
+"r": 0.09,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
-"mae": -3.8
+"mfe": 1.54,
+"mae": -4.17
 },
 "full_t1": {
 "done": false,
-"ret": -1.18,
-"r": -0.25,
-"bars": 4,
+"ret": 0.48,
+"r": 0.09,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
-"mae": -3.8
+"mfe": 1.54,
+"mae": -4.17
 },
 "full_t2": {
 "done": false,
-"ret": -1.18,
-"r": -0.25,
-"bars": 4,
+"ret": 0.48,
+"r": 0.09,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
-"mae": -3.8
+"mfe": 1.54,
+"mae": -4.17
 }
 }
 },
@@ -19569,32 +19569,32 @@
 "risk_pct": 1.97,
 "plan": {
 "done": false,
-"ret": 0.33,
-"r": 0.17,
-"bars": 5,
+"ret": 2.47,
+"r": 1.26,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.26,
+"mfe": 3.14,
 "mae": -1.88
 },
 "full_t1": {
 "done": false,
-"ret": 0.33,
-"r": 0.17,
-"bars": 5,
+"ret": 2.47,
+"r": 1.26,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.26,
+"mfe": 3.14,
 "mae": -1.88
 },
 "full_t2": {
 "done": false,
-"ret": 0.33,
-"r": 0.17,
-"bars": 5,
+"ret": 2.47,
+"r": 1.26,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.26,
+"mfe": 3.14,
 "mae": -1.88
 }
 },
@@ -19608,32 +19608,32 @@
 "risk_pct": 2.93,
 "plan": {
 "done": false,
-"ret": -0.61,
-"r": -0.21,
-"bars": 4,
+"ret": 1.55,
+"r": 0.53,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
+"mfe": 2.23,
 "mae": -2.84
 },
 "full_t1": {
 "done": false,
-"ret": -0.61,
-"r": -0.21,
-"bars": 4,
+"ret": 1.55,
+"r": 0.53,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
+"mfe": 2.23,
 "mae": -2.84
 },
 "full_t2": {
 "done": false,
-"ret": -0.61,
-"r": -0.21,
-"bars": 4,
+"ret": 1.55,
+"r": 0.53,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
+"mfe": 2.23,
 "mae": -2.84
 }
 }
@@ -19697,9 +19697,9 @@
 "risk_pct": 2.06,
 "plan": {
 "done": false,
-"ret": 5.2,
-"r": 2.52,
-"bars": 5,
+"ret": 4.88,
+"r": 2.37,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
 "mfe": 6.96,
@@ -19717,9 +19717,9 @@
 },
 "full_t2": {
 "done": false,
-"ret": 5.39,
-"r": 2.62,
-"bars": 5,
+"ret": 4.77,
+"r": 2.31,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
 "mfe": 6.96,
@@ -19736,9 +19736,9 @@
 "risk_pct": 2.8,
 "plan": {
 "done": false,
-"ret": 4.8,
-"r": 1.71,
-"bars": 5,
+"ret": 4.49,
+"r": 1.6,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
 "mfe": 6.15,
@@ -19756,9 +19756,9 @@
 },
 "full_t2": {
 "done": false,
-"ret": 4.6,
-"r": 1.64,
-"bars": 5,
+"ret": 3.97,
+"r": 1.42,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
 "mfe": 6.15,
@@ -19811,7 +19811,7 @@
 "earnings_next": "2027-02-10",
 "earnings_blackout": false,
 "earnings_days": 58,
-"status": "open",
+"status": "closed",
 "outcome": {
 "close": {
 "entry_rule": "close of the signal bar",
@@ -19860,14 +19860,14 @@
 "why": "entered on the break",
 "risk_pct": 3.25,
 "plan": {
-"done": false,
-"ret": 6.43,
-"r": 1.98,
-"bars": 5,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": 2.37,
+"r": 0.73,
+"bars": 8,
+"exit": "breakeven stop",
+"exit_date": "2026-12-03",
 "mfe": 8.69,
-"mae": -0.09
+"mae": -2.55
 },
 "full_t1": {
 "done": true,
@@ -19881,13 +19881,13 @@
 },
 "full_t2": {
 "done": false,
-"ret": 7.87,
-"r": 2.42,
-"bars": 5,
+"ret": -1.23,
+"r": -0.38,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
 "mfe": 8.69,
-"mae": -0.09
+"mae": -2.55
 }
 }
 },
@@ -20115,9 +20115,9 @@
 "risk_pct": 4.8,
 "plan": {
 "done": false,
-"ret": 4.82,
-"r": 1.0,
-"bars": 4,
+"ret": 3.56,
+"r": 0.74,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 6.69,
@@ -20135,9 +20135,9 @@
 },
 "full_t2": {
 "done": false,
-"ret": 4.65,
-"r": 0.97,
-"bars": 4,
+"ret": 2.11,
+"r": 0.44,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 6.69,
@@ -20197,24 +20197,24 @@
 "close": {
 "entry_rule": "close of the signal bar",
 "triggered": true,
-"entry": 194.29,
+"entry": 193.8,
 "entry_date": "2026-11-20",
 "why": "entered at the close",
-"risk_pct": 1.21,
+"risk_pct": 0.96,
 "plan": {
-"done": false,
-"ret": 5.54,
-"r": 4.56,
-"bars": 5,
-"exit": "open",
-"exit_date": null,
-"mfe": 8.09,
+"done": true,
+"ret": 7.5,
+"r": 7.78,
+"bars": 7,
+"exit": "T2",
+"exit_date": "2026-12-02",
+"mfe": 10.48,
 "mae": 0.0
 },
 "full_t1": {
 "done": true,
 "ret": 5.0,
-"r": 4.12,
+"r": 5.19,
 "bars": 2,
 "exit": "T1",
 "exit_date": "2026-11-24",
@@ -20222,52 +20222,52 @@
 "mae": 0.0
 },
 "full_t2": {
-"done": false,
-"ret": 6.08,
-"r": 5.01,
-"bars": 5,
-"exit": "open",
-"exit_date": null,
-"mfe": 8.09,
+"done": true,
+"ret": 10.0,
+"r": 10.38,
+"bars": 7,
+"exit": "T2",
+"exit_date": "2026-12-02",
+"mfe": 10.48,
 "mae": 0.0
 }
 },
 "safer": {
-"entry_rule": "break above the reversal bar (202.03) within 3 bars",
-"trigger": 202.03,
+"entry_rule": "break above the reversal bar (201.52) within 3 bars",
+"trigger": 201.52,
 "triggered": true,
-"entry": 202.03,
+"entry": 201.52,
 "entry_date": "2026-11-23",
 "why": "entered on the break",
-"risk_pct": 5.0,
+"risk_pct": 4.76,
 "plan": {
 "done": false,
-"ret": 2.02,
-"r": 0.4,
-"bars": 4,
+"ret": 4.92,
+"r": 1.03,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 3.94,
+"mfe": 6.24,
 "mae": -1.71
 },
 "full_t1": {
-"done": false,
-"ret": 2.02,
-"r": 0.4,
-"bars": 4,
-"exit": "open",
-"exit_date": null,
-"mfe": 3.94,
+"done": true,
+"ret": 5.0,
+"r": 1.05,
+"bars": 6,
+"exit": "T1",
+"exit_date": "2026-12-02",
+"mfe": 6.24,
 "mae": -1.71
 },
 "full_t2": {
 "done": false,
-"ret": 2.02,
-"r": 0.4,
-"bars": 4,
+"ret": 4.84,
+"r": 1.02,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 3.94,
+"mfe": 6.24,
 "mae": -1.71
 }
 }
@@ -20319,7 +20319,7 @@
 "earnings_next": "2027-02-18",
 "earnings_blackout": false,
 "earnings_days": 64,
-"status": "open",
+"status": "closed",
 "outcome": {
 "close": {
 "entry_rule": "close of the signal bar",
@@ -20368,13 +20368,13 @@
 "why": "entered on the break",
 "risk_pct": 8.4,
 "plan": {
-"done": false,
-"ret": 4.85,
-"r": 0.58,
-"bars": 4,
-"exit": "open",
-"exit_date": null,
-"mfe": 5.7,
+"done": true,
+"ret": 7.5,
+"r": 0.89,
+"bars": 7,
+"exit": "T2",
+"exit_date": "2026-12-03",
+"mfe": 12.57,
 "mae": -6.9
 },
 "full_t1": {
@@ -20388,13 +20388,13 @@
 "mae": -6.9
 },
 "full_t2": {
-"done": false,
-"ret": 4.71,
-"r": 0.56,
-"bars": 4,
-"exit": "open",
-"exit_date": null,
-"mfe": 5.7,
+"done": true,
+"ret": 10.0,
+"r": 1.19,
+"bars": 7,
+"exit": "T2",
+"exit_date": "2026-12-03",
+"mfe": 12.57,
 "mae": -6.9
 }
 }
@@ -20478,13 +20478,13 @@
 },
 "full_t2": {
 "done": false,
-"ret": 3.82,
-"r": 0.92,
-"bars": 5,
+"ret": -0.11,
+"r": -0.03,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
 "mfe": 7.94,
-"mae": -0.87
+"mae": -4.14
 }
 },
 "safer": {
@@ -20497,33 +20497,33 @@
 "risk_pct": 9.88,
 "plan": {
 "done": false,
-"ret": -2.36,
-"r": -0.24,
-"bars": 4,
+"ret": -6.06,
+"r": -0.61,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 1.51,
-"mae": -6.77
+"mae": -9.85
 },
 "full_t1": {
 "done": false,
-"ret": -2.36,
-"r": -0.24,
-"bars": 4,
+"ret": -6.06,
+"r": -0.61,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 1.51,
-"mae": -6.77
+"mae": -9.85
 },
 "full_t2": {
 "done": false,
-"ret": -2.36,
-"r": -0.24,
-"bars": 4,
+"ret": -6.06,
+"r": -0.61,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 1.51,
-"mae": -6.77
+"mae": -9.85
 }
 }
 },
@@ -20579,24 +20579,24 @@
 "close": {
 "entry_rule": "close of the signal bar",
 "triggered": true,
-"entry": 104.58,
+"entry": 103.77,
 "entry_date": "2026-11-20",
 "why": "entered at the close",
-"risk_pct": 1.38,
+"risk_pct": 0.61,
 "plan": {
 "done": false,
-"ret": 5.28,
-"r": 3.83,
-"bars": 5,
+"ret": 4.93,
+"r": 8.11,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
-"mfe": 6.41,
+"mfe": 6.89,
 "mae": 0.0
 },
 "full_t1": {
 "done": true,
 "ret": 5.0,
-"r": 3.63,
+"r": 8.22,
 "bars": 4,
 "exit": "T1",
 "exit_date": "2026-11-27",
@@ -20605,51 +20605,51 @@
 },
 "full_t2": {
 "done": false,
-"ret": 5.56,
-"r": 4.04,
-"bars": 5,
+"ret": 4.86,
+"r": 7.99,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
-"mfe": 6.41,
+"mfe": 6.89,
 "mae": 0.0
 }
 },
 "safer": {
-"entry_rule": "break above the reversal bar (108.59) within 3 bars",
-"trigger": 108.59,
+"entry_rule": "break above the reversal bar (107.75) within 3 bars",
+"trigger": 107.75,
 "triggered": true,
-"entry": 108.59,
+"entry": 107.75,
 "entry_date": "2026-11-24",
 "why": "entered on the break",
-"risk_pct": 5.02,
+"risk_pct": 4.28,
 "plan": {
 "done": false,
-"ret": 1.66,
-"r": 0.33,
-"bars": 3,
+"ret": 0.99,
+"r": 0.23,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.48,
+"mfe": 2.95,
 "mae": -1.97
 },
 "full_t1": {
 "done": false,
-"ret": 1.66,
-"r": 0.33,
-"bars": 3,
+"ret": 0.99,
+"r": 0.23,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.48,
+"mfe": 2.95,
 "mae": -1.97
 },
 "full_t2": {
 "done": false,
-"ret": 1.66,
-"r": 0.33,
-"bars": 3,
+"ret": 0.99,
+"r": 0.23,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.48,
+"mfe": 2.95,
 "mae": -1.97
 }
 }
@@ -20711,14 +20711,14 @@
 "why": "entered at the close",
 "risk_pct": 0.96,
 "plan": {
-"done": false,
-"ret": 5.02,
-"r": 5.22,
-"bars": 5,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": 2.5,
+"r": 2.6,
+"bars": 8,
+"exit": "breakeven stop",
+"exit_date": "2026-12-03",
 "mfe": 6.64,
-"mae": 0.0
+"mae": -0.41
 },
 "full_t1": {
 "done": true,
@@ -20732,13 +20732,13 @@
 },
 "full_t2": {
 "done": false,
-"ret": 5.05,
-"r": 5.24,
-"bars": 5,
+"ret": 3.25,
+"r": 3.38,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
 "mfe": 6.64,
-"mae": 0.0
+"mae": -0.41
 }
 },
 "safer": {
@@ -20751,33 +20751,33 @@
 "risk_pct": 3.76,
 "plan": {
 "done": false,
-"ret": 2.08,
-"r": 0.55,
-"bars": 4,
+"ret": 0.34,
+"r": 0.09,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.62,
-"mae": -2.23
+"mae": -3.23
 },
 "full_t1": {
 "done": false,
-"ret": 2.08,
-"r": 0.55,
-"bars": 4,
+"ret": 0.34,
+"r": 0.09,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.62,
-"mae": -2.23
+"mae": -3.23
 },
 "full_t2": {
 "done": false,
-"ret": 2.08,
-"r": 0.55,
-"bars": 4,
+"ret": 0.34,
+"r": 0.09,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.62,
-"mae": -2.23
+"mae": -3.23
 }
 }
 },
@@ -20838,14 +20838,14 @@
 "why": "entered at the close",
 "risk_pct": 1.13,
 "plan": {
-"done": false,
-"ret": 4.65,
-"r": 4.1,
-"bars": 5,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": 2.4,
+"r": 2.12,
+"bars": 8,
+"exit": "breakeven stop",
+"exit_date": "2026-12-03",
 "mfe": 6.26,
-"mae": 0.0
+"mae": -0.89
 },
 "full_t1": {
 "done": true,
@@ -20859,13 +20859,13 @@
 },
 "full_t2": {
 "done": false,
-"ret": 4.3,
-"r": 3.79,
-"bars": 5,
+"ret": 0.73,
+"r": 0.64,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
 "mfe": 6.26,
-"mae": 0.0
+"mae": -0.89
 }
 },
 "safer": {
@@ -20878,33 +20878,33 @@
 "risk_pct": 4.96,
 "plan": {
 "done": false,
-"ret": 0.26,
-"r": 0.05,
-"bars": 2,
+"ret": -3.17,
+"r": -0.64,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
 "mfe": 2.14,
-"mae": -0.06
+"mae": -4.73
 },
 "full_t1": {
 "done": false,
-"ret": 0.26,
-"r": 0.05,
-"bars": 2,
+"ret": -3.17,
+"r": -0.64,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
 "mfe": 2.14,
-"mae": -0.06
+"mae": -4.73
 },
 "full_t2": {
 "done": false,
-"ret": 0.26,
-"r": 0.05,
-"bars": 2,
+"ret": -3.17,
+"r": -0.64,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
 "mfe": 2.14,
-"mae": -0.06
+"mae": -4.73
 }
 }
 },
@@ -20966,9 +20966,9 @@
 "risk_pct": 0.89,
 "plan": {
 "done": false,
-"ret": 6.66,
-"r": 7.45,
-"bars": 5,
+"ret": 4.76,
+"r": 5.32,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
 "mfe": 9.28,
@@ -20986,9 +20986,9 @@
 },
 "full_t2": {
 "done": false,
-"ret": 8.32,
-"r": 9.3,
-"bars": 5,
+"ret": 4.53,
+"r": 5.06,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
 "mfe": 9.28,
@@ -21004,14 +21004,14 @@
 "why": "entered on the break",
 "risk_pct": 3.75,
 "plan": {
-"done": false,
-"ret": 5.1,
-"r": 1.36,
-"bars": 4,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": 2.5,
+"r": 0.67,
+"bars": 7,
+"exit": "breakeven stop",
+"exit_date": "2026-12-03",
 "mfe": 6.13,
-"mae": -0.09
+"mae": -0.53
 },
 "full_t1": {
 "done": true,
@@ -21025,13 +21025,13 @@
 },
 "full_t2": {
 "done": false,
-"ret": 5.2,
-"r": 1.39,
-"bars": 4,
+"ret": 1.51,
+"r": 0.4,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 6.13,
-"mae": -0.09
+"mae": -0.53
 }
 }
 },
@@ -21082,7 +21082,7 @@
 "earnings_next": "2027-01-22",
 "earnings_blackout": false,
 "earnings_days": 45,
-"status": "open",
+"status": "closed",
 "outcome": {
 "close": {
 "entry_rule": "close of the signal bar",
@@ -21090,43 +21090,10 @@
 "why": "not entered: price went through the stop before the close"
 },
 "safer": {
-"entry_rule": "break above the reversal bar (27.71) within 3 bars",
-"trigger": 27.71,
-"triggered": true,
-"entry": 27.71,
-"entry_date": "2026-11-25",
-"why": "entered on the break",
-"risk_pct": 3.68,
-"plan": {
-"done": false,
-"ret": 0.42,
-"r": 0.11,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
-"mfe": 2.06,
-"mae": 0.0
-},
-"full_t1": {
-"done": false,
-"ret": 0.42,
-"r": 0.11,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
-"mfe": 2.06,
-"mae": 0.0
-},
-"full_t2": {
-"done": false,
-"ret": 0.42,
-"r": 0.11,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
-"mfe": 2.06,
-"mae": 0.0
-}
+"entry_rule": "break above the reversal bar (27.41) within 3 bars",
+"trigger": 27.41,
+"triggered": false,
+"why": "cancelled: the stop was hit before the trigger"
 }
 },
 "last_seen": "2026-11-20T15:51-05:00",
@@ -21176,7 +21143,7 @@
 "earnings_next": "2027-01-25",
 "earnings_blackout": false,
 "earnings_days": 46,
-"status": "open",
+"status": "closed",
 "outcome": {
 "close": {
 "entry_rule": "close of the signal bar",
@@ -21225,34 +21192,34 @@
 "why": "entered on the break",
 "risk_pct": 6.23,
 "plan": {
-"done": false,
-"ret": 1.65,
-"r": 0.26,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": -6.23,
+"r": -1.0,
+"bars": 4,
+"exit": "stop",
+"exit_date": "2026-12-02",
 "mfe": 4.02,
-"mae": 0.0
+"mae": -9.38
 },
 "full_t1": {
-"done": false,
-"ret": 1.65,
-"r": 0.26,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": -6.23,
+"r": -1.0,
+"bars": 4,
+"exit": "stop",
+"exit_date": "2026-12-02",
 "mfe": 4.02,
-"mae": 0.0
+"mae": -9.38
 },
 "full_t2": {
-"done": false,
-"ret": 1.65,
-"r": 0.26,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": -6.23,
+"r": -1.0,
+"bars": 4,
+"exit": "stop",
+"exit_date": "2026-12-02",
 "mfe": 4.02,
-"mae": 0.0
+"mae": -9.38
 }
 }
 },
@@ -21313,13 +21280,13 @@
 "why": "entered at the close",
 "risk_pct": 1.78,
 "plan": {
-"done": false,
-"ret": 6.67,
-"r": 3.75,
-"bars": 5,
-"exit": "open",
-"exit_date": null,
-"mfe": 8.65,
+"done": true,
+"ret": 7.5,
+"r": 4.22,
+"bars": 6,
+"exit": "T2",
+"exit_date": "2026-12-01",
+"mfe": 10.55,
 "mae": 0.0
 },
 "full_t1": {
@@ -21333,13 +21300,13 @@
 "mae": 0.0
 },
 "full_t2": {
-"done": false,
-"ret": 8.33,
-"r": 4.68,
-"bars": 5,
-"exit": "open",
-"exit_date": null,
-"mfe": 8.65,
+"done": true,
+"ret": 10.0,
+"r": 5.62,
+"bars": 6,
+"exit": "T2",
+"exit_date": "2026-12-01",
+"mfe": 10.55,
 "mae": 0.0
 }
 },
@@ -21353,32 +21320,32 @@
 "risk_pct": 6.06,
 "plan": {
 "done": false,
-"ret": 3.61,
-"r": 0.6,
-"bars": 4,
+"ret": 3.79,
+"r": 0.63,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 3.91,
+"mfe": 6.06,
 "mae": -3.13
 },
 "full_t1": {
-"done": false,
-"ret": 3.61,
-"r": 0.6,
-"bars": 4,
-"exit": "open",
-"exit_date": null,
-"mfe": 3.91,
+"done": true,
+"ret": 5.0,
+"r": 0.83,
+"bars": 5,
+"exit": "T1",
+"exit_date": "2026-12-01",
+"mfe": 5.73,
 "mae": -3.13
 },
 "full_t2": {
 "done": false,
-"ret": 3.61,
-"r": 0.6,
-"bars": 4,
+"ret": 2.58,
+"r": 0.43,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 3.91,
+"mfe": 6.06,
 "mae": -3.13
 }
 }
@@ -21527,14 +21494,14 @@
 "close": {
 "entry_rule": "close of the signal bar",
 "triggered": true,
-"entry": 71.19,
+"entry": 71.05,
 "entry_date": "2026-11-20",
 "why": "entered at the close",
-"risk_pct": 4.1,
+"risk_pct": 3.92,
 "plan": {
 "done": true,
 "ret": 7.5,
-"r": 1.83,
+"r": 1.91,
 "bars": 1,
 "exit": "T2",
 "exit_date": "2026-11-23",
@@ -21544,7 +21511,7 @@
 "full_t1": {
 "done": true,
 "ret": 5.0,
-"r": 1.22,
+"r": 1.28,
 "bars": 1,
 "exit": "T1",
 "exit_date": "2026-11-23",
@@ -21554,7 +21521,7 @@
 "full_t2": {
 "done": true,
 "ret": 10.0,
-"r": 2.44,
+"r": 2.55,
 "bars": 1,
 "exit": "T2",
 "exit_date": "2026-11-23",
@@ -21563,41 +21530,41 @@
 }
 },
 "safer": {
-"entry_rule": "break above the reversal bar (75.37) within 3 bars",
-"trigger": 75.37,
+"entry_rule": "break above the reversal bar (75.23) within 3 bars",
+"trigger": 75.23,
 "triggered": true,
-"entry": 78.0,
+"entry": 77.85,
 "entry_date": "2026-11-23",
 "why": "entered on the break",
-"risk_pct": 12.47,
+"risk_pct": 12.31,
 "plan": {
 "done": false,
-"ret": 1.42,
-"r": 0.11,
-"bars": 4,
+"ret": -1.04,
+"r": -0.08,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.42,
+"mfe": 4.67,
 "mae": -9.4
 },
 "full_t1": {
 "done": false,
-"ret": 1.42,
-"r": 0.11,
-"bars": 4,
+"ret": -1.04,
+"r": -0.08,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.42,
+"mfe": 4.67,
 "mae": -9.4
 },
 "full_t2": {
 "done": false,
-"ret": 1.42,
-"r": 0.11,
-"bars": 4,
+"ret": -1.04,
+"r": -0.08,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.42,
+"mfe": 4.67,
 "mae": -9.4
 }
 }
@@ -21773,13 +21740,13 @@
 "mae": 0.0
 },
 "full_t2": {
-"done": false,
-"ret": 7.04,
-"r": 2.36,
-"bars": 5,
-"exit": "open",
-"exit_date": null,
-"mfe": 7.43,
+"done": true,
+"ret": 10.0,
+"r": 3.36,
+"bars": 6,
+"exit": "T2",
+"exit_date": "2026-12-01",
+"mfe": 10.62,
 "mae": -0.69
 }
 },
@@ -21793,32 +21760,32 @@
 "risk_pct": 7.68,
 "plan": {
 "done": false,
-"ret": 1.86,
-"r": 0.24,
-"bars": 4,
+"ret": 5.03,
+"r": 0.65,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.23,
+"mfe": 5.81,
 "mae": -5.5
 },
 "full_t1": {
-"done": false,
-"ret": 1.86,
-"r": 0.24,
-"bars": 4,
-"exit": "open",
-"exit_date": null,
-"mfe": 2.23,
+"done": true,
+"ret": 5.0,
+"r": 0.65,
+"bars": 5,
+"exit": "T1",
+"exit_date": "2026-12-01",
+"mfe": 5.27,
 "mae": -5.5
 },
 "full_t2": {
 "done": false,
-"ret": 1.86,
-"r": 0.24,
-"bars": 4,
+"ret": 5.06,
+"r": 0.66,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.23,
+"mfe": 5.81,
 "mae": -5.5
 }
 }
@@ -22071,32 +22038,32 @@
 "risk_pct": 4.64,
 "plan": {
 "done": false,
-"ret": 0.88,
-"r": 0.19,
-"bars": 4,
+"ret": 0.0,
+"r": 0.0,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.91,
+"mfe": 2.81,
 "mae": -3.55
 },
 "full_t1": {
 "done": false,
-"ret": 0.88,
-"r": 0.19,
-"bars": 4,
+"ret": 0.0,
+"r": 0.0,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.91,
+"mfe": 2.81,
 "mae": -3.55
 },
 "full_t2": {
 "done": false,
-"ret": 0.88,
-"r": 0.19,
-"bars": 4,
+"ret": 0.0,
+"r": 0.0,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.91,
+"mfe": 2.81,
 "mae": -3.55
 }
 }
@@ -22198,12 +22165,12 @@
 "risk_pct": 6.31,
 "plan": {
 "done": false,
-"ret": 4.94,
-"r": 0.78,
-"bars": 4,
+"ret": 6.48,
+"r": 1.03,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 7.83,
+"mfe": 8.88,
 "mae": -3.1
 },
 "full_t1": {
@@ -22218,12 +22185,12 @@
 },
 "full_t2": {
 "done": false,
-"ret": 4.88,
-"r": 0.77,
-"bars": 4,
+"ret": 7.97,
+"r": 1.26,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 7.83,
+"mfe": 8.88,
 "mae": -3.1
 }
 }
@@ -22283,9 +22250,9 @@
 "risk_pct": 0.63,
 "plan": {
 "done": false,
-"ret": 4.97,
-"r": 7.9,
-"bars": 5,
+"ret": 4.1,
+"r": 6.51,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
 "mfe": 7.11,
@@ -22303,9 +22270,9 @@
 },
 "full_t2": {
 "done": false,
-"ret": 4.94,
-"r": 7.85,
-"bars": 5,
+"ret": 3.19,
+"r": 5.08,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
 "mfe": 7.11,
@@ -22322,33 +22289,33 @@
 "risk_pct": 4.22,
 "plan": {
 "done": false,
-"ret": 1.15,
-"r": 0.27,
-"bars": 4,
+"ret": -0.53,
+"r": -0.13,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.25,
-"mae": -1.76
+"mae": -2.59
 },
 "full_t1": {
 "done": false,
-"ret": 1.15,
-"r": 0.27,
-"bars": 4,
+"ret": -0.53,
+"r": -0.13,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.25,
-"mae": -1.76
+"mae": -2.59
 },
 "full_t2": {
 "done": false,
-"ret": 1.15,
-"r": 0.27,
-"bars": 4,
+"ret": -0.53,
+"r": -0.13,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.25,
-"mae": -1.76
+"mae": -2.59
 }
 }
 },
@@ -22407,12 +22374,12 @@
 "risk_pct": 0.74,
 "plan": {
 "done": false,
-"ret": 4.99,
-"r": 6.78,
-"bars": 5,
+"ret": 4.28,
+"r": 5.82,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
-"mfe": 5.39,
+"mfe": 6.73,
 "mae": 0.0
 },
 "full_t1": {
@@ -22427,12 +22394,12 @@
 },
 "full_t2": {
 "done": false,
-"ret": 4.98,
-"r": 6.77,
-"bars": 5,
+"ret": 3.56,
+"r": 4.84,
+"bars": 8,
 "exit": "open",
 "exit_date": null,
-"mfe": 5.39,
+"mfe": 6.73,
 "mae": 0.0
 }
 },
@@ -22628,32 +22595,32 @@
 "risk_pct": 4.57,
 "plan": {
 "done": false,
-"ret": 1.65,
-"r": 0.36,
-"bars": 4,
+"ret": 0.43,
+"r": 0.09,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.62,
+"mfe": 3.29,
 "mae": -4.04
 },
 "full_t1": {
 "done": false,
-"ret": 1.65,
-"r": 0.36,
-"bars": 4,
+"ret": 0.43,
+"r": 0.09,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.62,
+"mfe": 3.29,
 "mae": -4.04
 },
 "full_t2": {
 "done": false,
-"ret": 1.65,
-"r": 0.36,
-"bars": 4,
+"ret": 0.43,
+"r": 0.09,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.62,
+"mfe": 3.29,
 "mae": -4.04
 }
 }
@@ -22752,12 +22719,12 @@
 "risk_pct": 6.41,
 "plan": {
 "done": false,
-"ret": 4.66,
-"r": 0.73,
-"bars": 4,
+"ret": 5.05,
+"r": 0.79,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 5.33,
+"mfe": 6.92,
 "mae": -2.44
 },
 "full_t1": {
@@ -22772,12 +22739,12 @@
 },
 "full_t2": {
 "done": false,
-"ret": 4.32,
-"r": 0.67,
-"bars": 4,
+"ret": 5.1,
+"r": 0.8,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 5.33,
+"mfe": 6.92,
 "mae": -2.44
 }
 }
@@ -22844,32 +22811,32 @@
 "risk_pct": 4.38,
 "plan": {
 "done": false,
-"ret": 1.85,
-"r": 0.42,
-"bars": 4,
+"ret": 3.6,
+"r": 0.82,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.22,
+"mfe": 5.16,
 "mae": -4.36
 },
 "full_t1": {
-"done": false,
-"ret": 1.85,
-"r": 0.42,
-"bars": 4,
-"exit": "open",
-"exit_date": null,
-"mfe": 2.22,
+"done": true,
+"ret": 5.0,
+"r": 1.14,
+"bars": 5,
+"exit": "T1",
+"exit_date": "2026-12-01",
+"mfe": 5.16,
 "mae": -4.36
 },
 "full_t2": {
 "done": false,
-"ret": 1.85,
-"r": 0.42,
-"bars": 4,
+"ret": 2.2,
+"r": 0.5,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.22,
+"mfe": 5.16,
 "mae": -4.36
 }
 }
@@ -22935,33 +22902,33 @@
 "risk_pct": 3.55,
 "plan": {
 "done": false,
-"ret": 1.79,
-"r": 0.5,
-"bars": 4,
+"ret": -1.95,
+"r": -0.55,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.23,
-"mae": -2.29
+"mae": -3.23
 },
 "full_t1": {
 "done": false,
-"ret": 1.79,
-"r": 0.5,
-"bars": 4,
+"ret": -1.95,
+"r": -0.55,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.23,
-"mae": -2.29
+"mae": -3.23
 },
 "full_t2": {
 "done": false,
-"ret": 1.79,
-"r": 0.5,
-"bars": 4,
+"ret": -1.95,
+"r": -0.55,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.23,
-"mae": -2.29
+"mae": -3.23
 }
 }
 },
@@ -23009,7 +22976,7 @@
 "earnings_next": "2027-02-17",
 "earnings_blackout": false,
 "earnings_days": 63,
-"status": "open",
+"status": "closed",
 "outcome": {
 "close": {
 "entry_rule": "close of the signal bar",
@@ -23058,13 +23025,13 @@
 "why": "entered on the break",
 "risk_pct": 7.48,
 "plan": {
-"done": false,
-"ret": 4.66,
-"r": 0.62,
-"bars": 4,
-"exit": "open",
-"exit_date": null,
-"mfe": 6.07,
+"done": true,
+"ret": 7.5,
+"r": 1.0,
+"bars": 6,
+"exit": "T2",
+"exit_date": "2026-12-02",
+"mfe": 10.37,
 "mae": -3.16
 },
 "full_t1": {
@@ -23078,13 +23045,13 @@
 "mae": -3.16
 },
 "full_t2": {
-"done": false,
-"ret": 4.32,
-"r": 0.58,
-"bars": 4,
-"exit": "open",
-"exit_date": null,
-"mfe": 6.07,
+"done": true,
+"ret": 10.0,
+"r": 1.34,
+"bars": 6,
+"exit": "T2",
+"exit_date": "2026-12-02",
+"mfe": 10.37,
 "mae": -3.16
 }
 }
@@ -23522,33 +23489,33 @@
 "risk_pct": 4.71,
 "plan": {
 "done": false,
-"ret": 2.87,
-"r": 0.61,
-"bars": 4,
+"ret": -0.83,
+"r": -0.18,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.65,
-"mae": -1.58
+"mfe": 4.78,
+"mae": -2.57
 },
 "full_t1": {
 "done": false,
-"ret": 2.87,
-"r": 0.61,
-"bars": 4,
+"ret": -0.83,
+"r": -0.18,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.65,
-"mae": -1.58
+"mfe": 4.78,
+"mae": -2.57
 },
 "full_t2": {
 "done": false,
-"ret": 2.87,
-"r": 0.61,
-"bars": 4,
+"ret": -0.83,
+"r": -0.18,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.65,
-"mae": -1.58
+"mfe": 4.78,
+"mae": -2.57
 }
 }
 },
@@ -23812,7 +23779,7 @@
 "earnings_next": "2027-01-20",
 "earnings_blackout": false,
 "earnings_days": 43,
-"status": "open",
+"status": "closed",
 "outcome": {
 "close": {
 "entry_rule": "close of the signal bar",
@@ -23820,43 +23787,10 @@
 "why": "not entered: price went through the stop before the close"
 },
 "safer": {
-"entry_rule": "break above the reversal bar (20.23) within 3 bars",
-"trigger": 20.23,
-"triggered": true,
-"entry": 20.23,
-"entry_date": "2026-11-25",
-"why": "entered on the break",
-"risk_pct": 3.76,
-"plan": {
-"done": false,
-"ret": 0.91,
-"r": 0.24,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
-"mfe": 1.83,
-"mae": 0.0
-},
-"full_t1": {
-"done": false,
-"ret": 0.91,
-"r": 0.24,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
-"mfe": 1.83,
-"mae": 0.0
-},
-"full_t2": {
-"done": false,
-"ret": 0.91,
-"r": 0.24,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
-"mfe": 1.83,
-"mae": 0.0
-}
+"entry_rule": "break above the reversal bar (20.03) within 3 bars",
+"trigger": 20.03,
+"triggered": false,
+"why": "cancelled: the stop was hit before the trigger"
 }
 },
 "last_seen": "2026-11-20T15:51-05:00",
@@ -24044,32 +23978,32 @@
 "risk_pct": 3.37,
 "plan": {
 "done": false,
-"ret": 1.59,
-"r": 0.47,
-"bars": 4,
+"ret": -0.16,
+"r": -0.05,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.9,
+"mfe": 3.32,
 "mae": -1.66
 },
 "full_t1": {
 "done": false,
-"ret": 1.59,
-"r": 0.47,
-"bars": 4,
+"ret": -0.16,
+"r": -0.05,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.9,
+"mfe": 3.32,
 "mae": -1.66
 },
 "full_t2": {
 "done": false,
-"ret": 1.59,
-"r": 0.47,
-"bars": 4,
+"ret": -0.16,
+"r": -0.05,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.9,
+"mfe": 3.32,
 "mae": -1.66
 }
 }
@@ -24222,32 +24156,32 @@
 "risk_pct": 2.45,
 "plan": {
 "done": false,
-"ret": -0.14,
-"r": -0.06,
+"ret": -0.22,
+"r": -0.09,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.49,
+"mfe": 1.25,
 "mae": -1.87
 },
 "full_t1": {
 "done": false,
-"ret": -0.14,
-"r": -0.06,
+"ret": -0.22,
+"r": -0.09,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.49,
+"mfe": 1.25,
 "mae": -1.87
 },
 "full_t2": {
 "done": false,
-"ret": -0.14,
-"r": -0.06,
+"ret": -0.22,
+"r": -0.09,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.49,
+"mfe": 1.25,
 "mae": -1.87
 }
 },
@@ -24261,33 +24195,33 @@
 "risk_pct": 2.93,
 "plan": {
 "done": false,
-"ret": -0.61,
-"r": -0.21,
+"ret": -0.69,
+"r": -0.24,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
-"mae": -1.42
+"mfe": 0.79,
+"mae": -1.45
 },
 "full_t1": {
 "done": false,
-"ret": -0.61,
-"r": -0.21,
+"ret": -0.69,
+"r": -0.24,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
-"mae": -1.42
+"mfe": 0.79,
+"mae": -1.45
 },
 "full_t2": {
 "done": false,
-"ret": -0.61,
-"r": -0.21,
+"ret": -0.69,
+"r": -0.24,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
-"mae": -1.42
+"mfe": 0.79,
+"mae": -1.45
 }
 }
 },
@@ -24381,8 +24315,41 @@
 "safer": {
 "entry_rule": "break above the reversal bar (75.55) within 3 bars",
 "trigger": 75.55,
-"triggered": null,
-"why": "waiting for the trigger"
+"triggered": true,
+"entry": 75.55,
+"entry_date": "2026-12-04",
+"why": "entered on the break",
+"risk_pct": 30.13,
+"plan": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+},
+"full_t1": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+},
+"full_t2": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+}
 }
 },
 "last_seen": "2026-11-20T15:51-05:00",
@@ -24443,33 +24410,33 @@
 "risk_pct": 40.35,
 "plan": {
 "done": false,
-"ret": -4.44,
-"r": -0.11,
+"ret": 6.08,
+"r": 0.15,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.12,
-"mae": -7.64
+"mfe": 9.02,
+"mae": -0.68
 },
 "full_t1": {
-"done": false,
-"ret": -4.44,
-"r": -0.11,
+"done": true,
+"ret": 5.0,
+"r": 0.12,
 "bars": 1,
-"exit": "open",
-"exit_date": null,
-"mfe": 0.12,
-"mae": -7.64
+"exit": "T1",
+"exit_date": "2026-12-04",
+"mfe": 9.02,
+"mae": -0.68
 },
 "full_t2": {
 "done": false,
-"ret": -4.44,
-"r": -0.11,
+"ret": 7.16,
+"r": 0.18,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.12,
-"mae": -7.64
+"mfe": 9.02,
+"mae": -0.68
 }
 },
 "safer": {
@@ -24537,8 +24504,8 @@
 "risk_pct": 5.42,
 "plan": {
 "done": false,
-"ret": 3.82,
-"r": 0.71,
+"ret": 2.98,
+"r": 0.55,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
@@ -24557,8 +24524,8 @@
 },
 "full_t2": {
 "done": false,
-"ret": 2.64,
-"r": 0.49,
+"ret": 0.97,
+"r": 0.18,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
@@ -24576,33 +24543,33 @@
 "risk_pct": 8.63,
 "plan": {
 "done": false,
-"ret": -0.33,
-"r": -0.04,
+"ret": -2.05,
+"r": -0.24,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.12,
-"mae": -0.44
+"mae": -2.87
 },
 "full_t1": {
 "done": false,
-"ret": -0.33,
-"r": -0.04,
+"ret": -2.05,
+"r": -0.24,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.12,
-"mae": -0.44
+"mae": -2.87
 },
 "full_t2": {
 "done": false,
-"ret": -0.33,
-"r": -0.04,
+"ret": -2.05,
+"r": -0.24,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.12,
-"mae": -0.44
+"mae": -2.87
 }
 }
 },
@@ -24667,7 +24634,7 @@
 "bars": 2,
 "exit": "T2",
 "exit_date": "2026-12-04",
-"mfe": 10.31,
+"mfe": 14.05,
 "mae": 0.0
 },
 "full_t1": {
@@ -24687,7 +24654,7 @@
 "bars": 2,
 "exit": "T2",
 "exit_date": "2026-12-04",
-"mfe": 10.31,
+"mfe": 14.05,
 "mae": 0.0
 }
 },
@@ -24786,13 +24753,13 @@
 "why": "entered at the close",
 "risk_pct": 4.7,
 "plan": {
-"done": false,
-"ret": 6.4,
-"r": 1.36,
+"done": true,
+"ret": 7.5,
+"r": 1.59,
 "bars": 2,
-"exit": "open",
-"exit_date": null,
-"mfe": 8.56,
+"exit": "T2",
+"exit_date": "2026-12-04",
+"mfe": 14.48,
 "mae": -0.77
 },
 "full_t1": {
@@ -24806,21 +24773,54 @@
 "mae": -0.77
 },
 "full_t2": {
-"done": false,
-"ret": 7.81,
-"r": 1.66,
+"done": true,
+"ret": 10.0,
+"r": 2.13,
 "bars": 2,
-"exit": "open",
-"exit_date": null,
-"mfe": 8.56,
+"exit": "T2",
+"exit_date": "2026-12-04",
+"mfe": 14.48,
 "mae": -0.77
 }
 },
 "safer": {
 "entry_rule": "break above the reversal bar (446.43) within 3 bars",
 "trigger": 446.43,
-"triggered": null,
-"why": "waiting for the trigger"
+"triggered": true,
+"entry": 446.43,
+"entry_date": "2026-12-04",
+"why": "entered on the break",
+"risk_pct": 13.84,
+"plan": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+},
+"full_t1": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+},
+"full_t2": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+}
 }
 },
 "last_seen": "2026-11-20T15:51-05:00",
@@ -25005,8 +25005,41 @@
 "safer": {
 "entry_rule": "break above the reversal bar (187.00) within 3 bars",
 "trigger": 187.0,
-"triggered": null,
-"why": "waiting for the trigger"
+"triggered": true,
+"entry": 187.0,
+"entry_date": "2026-12-04",
+"why": "entered on the break",
+"risk_pct": 36.56,
+"plan": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+},
+"full_t1": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+},
+"full_t2": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+}
 }
 },
 "last_seen": "2026-11-20T15:51-05:00",
@@ -25064,12 +25097,12 @@
 "risk_pct": 4.04,
 "plan": {
 "done": false,
-"ret": 5.44,
-"r": 1.35,
+"ret": 5.63,
+"r": 1.39,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
-"mfe": 6.26,
+"mfe": 9.32,
 "mae": -0.57
 },
 "full_t1": {
@@ -25084,12 +25117,12 @@
 },
 "full_t2": {
 "done": false,
-"ret": 5.89,
-"r": 1.46,
+"ret": 6.25,
+"r": 1.55,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
-"mfe": 6.26,
+"mfe": 9.32,
 "mae": -0.57
 }
 },
@@ -25155,32 +25188,32 @@
 "risk_pct": 1.12,
 "plan": {
 "done": false,
-"ret": 3.95,
-"r": 3.53,
+"ret": 4.43,
+"r": 3.96,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.56,
+"mfe": 5.03,
 "mae": 0.0
 },
 "full_t1": {
-"done": false,
-"ret": 3.95,
-"r": 3.53,
+"done": true,
+"ret": 5.0,
+"r": 4.47,
 "bars": 2,
-"exit": "open",
-"exit_date": null,
-"mfe": 4.56,
+"exit": "T1",
+"exit_date": "2026-12-04",
+"mfe": 5.03,
 "mae": 0.0
 },
 "full_t2": {
 "done": false,
-"ret": 3.95,
-"r": 3.53,
+"ret": 3.85,
+"r": 3.45,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.56,
+"mfe": 5.03,
 "mae": 0.0
 }
 },
@@ -25278,8 +25311,41 @@
 "safer": {
 "entry_rule": "break above the reversal bar (347.30) within 3 bars",
 "trigger": 347.3,
-"triggered": null,
-"why": "waiting for the trigger"
+"triggered": true,
+"entry": 347.3,
+"entry_date": "2026-12-04",
+"why": "entered on the break",
+"risk_pct": 13.81,
+"plan": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+},
+"full_t1": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+},
+"full_t2": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+}
 }
 },
 "last_seen": "2026-11-20T15:51-05:00",
@@ -25369,8 +25435,41 @@
 "safer": {
 "entry_rule": "break above the reversal bar (114.02) within 3 bars",
 "trigger": 114.02,
-"triggered": null,
-"why": "waiting for the trigger"
+"triggered": true,
+"entry": 114.02,
+"entry_date": "2026-12-04",
+"why": "entered on the break",
+"risk_pct": 31.76,
+"plan": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+},
+"full_t1": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+},
+"full_t2": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+}
 }
 },
 "last_seen": "2026-11-20T15:51-05:00",
@@ -25427,13 +25526,13 @@
 "why": "entered at the close",
 "risk_pct": 1.7,
 "plan": {
-"done": false,
-"ret": 6.91,
-"r": 4.06,
+"done": true,
+"ret": 7.5,
+"r": 4.41,
 "bars": 2,
-"exit": "open",
-"exit_date": null,
-"mfe": 9.25,
+"exit": "T2",
+"exit_date": "2026-12-04",
+"mfe": 13.53,
 "mae": 0.0
 },
 "full_t1": {
@@ -25447,13 +25546,13 @@
 "mae": 0.0
 },
 "full_t2": {
-"done": false,
-"ret": 8.83,
-"r": 5.19,
+"done": true,
+"ret": 10.0,
+"r": 5.88,
 "bars": 2,
-"exit": "open",
-"exit_date": null,
-"mfe": 9.25,
+"exit": "T2",
+"exit_date": "2026-12-04",
+"mfe": 13.53,
 "mae": 0.0
 }
 },
@@ -25467,32 +25566,32 @@
 "risk_pct": 8.54,
 "plan": {
 "done": false,
-"ret": 1.26,
-"r": 0.15,
+"ret": 5.05,
+"r": 0.59,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.65,
+"mfe": 5.64,
 "mae": -0.35
 },
 "full_t1": {
-"done": false,
-"ret": 1.26,
-"r": 0.15,
+"done": true,
+"ret": 5.0,
+"r": 0.59,
 "bars": 1,
-"exit": "open",
-"exit_date": null,
-"mfe": 1.65,
+"exit": "T1",
+"exit_date": "2026-12-04",
+"mfe": 5.64,
 "mae": -0.35
 },
 "full_t2": {
 "done": false,
-"ret": 1.26,
-"r": 0.15,
+"ret": 5.11,
+"r": 0.6,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.65,
+"mfe": 5.64,
 "mae": -0.35
 }
 }
@@ -25557,7 +25656,7 @@
 "bars": 2,
 "exit": "T2",
 "exit_date": "2026-12-04",
-"mfe": 10.98,
+"mfe": 14.86,
 "mae": -0.15
 },
 "full_t1": {
@@ -25577,15 +25676,48 @@
 "bars": 2,
 "exit": "T2",
 "exit_date": "2026-12-04",
-"mfe": 10.98,
+"mfe": 14.86,
 "mae": -0.15
 }
 },
 "safer": {
 "entry_rule": "break above the reversal bar (216.58) within 3 bars",
 "trigger": 216.58,
-"triggered": null,
-"why": "waiting for the trigger"
+"triggered": true,
+"entry": 216.58,
+"entry_date": "2026-12-04",
+"why": "entered on the break",
+"risk_pct": 16.91,
+"plan": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+},
+"full_t1": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+},
+"full_t2": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+}
 }
 },
 "last_seen": "2026-11-20T15:51-05:00",
@@ -25682,32 +25814,32 @@
 "risk_pct": 24.67,
 "plan": {
 "done": false,
-"ret": -9.27,
-"r": -0.38,
+"ret": -1.42,
+"r": -0.06,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
+"mfe": 1.79,
 "mae": -10.58
 },
 "full_t1": {
 "done": false,
-"ret": -9.27,
-"r": -0.38,
+"ret": -1.42,
+"r": -0.06,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
+"mfe": 1.79,
 "mae": -10.58
 },
 "full_t2": {
 "done": false,
-"ret": -9.27,
-"r": -0.38,
+"ret": -1.42,
+"r": -0.06,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
+"mfe": 1.79,
 "mae": -10.58
 }
 }
@@ -25756,7 +25888,7 @@
 "earnings_next": "2027-01-26",
 "earnings_blackout": false,
 "earnings_days": 47,
-"status": "open",
+"status": "closed",
 "outcome": {
 "close": {
 "entry_rule": "close of the signal bar",
@@ -25772,33 +25904,33 @@
 "why": "entered on the break",
 "risk_pct": 17.53,
 "plan": {
-"done": false,
-"ret": 1.44,
-"r": 0.08,
-"bars": 4,
-"exit": "open",
-"exit_date": null,
-"mfe": 2.78,
+"done": true,
+"ret": 7.5,
+"r": 0.43,
+"bars": 5,
+"exit": "T2",
+"exit_date": "2026-12-01",
+"mfe": 11.45,
 "mae": -13.29
 },
 "full_t1": {
-"done": false,
-"ret": 1.44,
-"r": 0.08,
-"bars": 4,
-"exit": "open",
-"exit_date": null,
-"mfe": 2.78,
+"done": true,
+"ret": 5.0,
+"r": 0.29,
+"bars": 5,
+"exit": "T1",
+"exit_date": "2026-12-01",
+"mfe": 11.45,
 "mae": -13.29
 },
 "full_t2": {
-"done": false,
-"ret": 1.44,
-"r": 0.08,
-"bars": 4,
-"exit": "open",
-"exit_date": null,
-"mfe": 2.78,
+"done": true,
+"ret": 10.0,
+"r": 0.57,
+"bars": 5,
+"exit": "T2",
+"exit_date": "2026-12-01",
+"mfe": 11.45,
 "mae": -13.29
 }
 }
@@ -25847,7 +25979,7 @@
 "earnings_next": "2027-02-04",
 "earnings_blackout": false,
 "earnings_days": 54,
-"status": "open",
+"status": "closed",
 "outcome": {
 "close": {
 "entry_rule": "close of the signal bar",
@@ -25896,33 +26028,33 @@
 "why": "entered on the break",
 "risk_pct": 25.6,
 "plan": {
-"done": false,
-"ret": -1.35,
-"r": -0.05,
+"done": true,
+"ret": 7.5,
+"r": 0.29,
 "bars": 4,
-"exit": "open",
-"exit_date": null,
-"mfe": 2.06,
+"exit": "T2",
+"exit_date": "2026-11-30",
+"mfe": 10.66,
 "mae": -22.24
 },
 "full_t1": {
-"done": false,
-"ret": -1.35,
-"r": -0.05,
+"done": true,
+"ret": 5.0,
+"r": 0.2,
 "bars": 4,
-"exit": "open",
-"exit_date": null,
-"mfe": 2.06,
+"exit": "T1",
+"exit_date": "2026-11-30",
+"mfe": 10.66,
 "mae": -22.24
 },
 "full_t2": {
-"done": false,
-"ret": -1.35,
-"r": -0.05,
+"done": true,
+"ret": 10.0,
+"r": 0.39,
 "bars": 4,
-"exit": "open",
-"exit_date": null,
-"mfe": 2.06,
+"exit": "T2",
+"exit_date": "2026-11-30",
+"mfe": 10.66,
 "mae": -22.24
 }
 }
@@ -26219,7 +26351,7 @@
 "earnings_next": "2027-01-27",
 "earnings_blackout": false,
 "earnings_days": 47,
-"status": "open",
+"status": "closed",
 "outcome": {
 "close": {
 "entry_rule": "close of the signal bar",
@@ -26235,14 +26367,14 @@
 "why": "entered on the break",
 "risk_pct": 3.95,
 "plan": {
-"done": false,
-"ret": 5.36,
-"r": 1.35,
-"bars": 3,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": 2.5,
+"r": 0.63,
+"bars": 6,
+"exit": "breakeven stop",
+"exit_date": "2026-12-03",
 "mfe": 8.78,
-"mae": 0.0
+"mae": -0.29
 },
 "full_t1": {
 "done": true,
@@ -26256,13 +26388,13 @@
 },
 "full_t2": {
 "done": false,
-"ret": 5.72,
-"r": 1.45,
-"bars": 3,
+"ret": 1.06,
+"r": 0.27,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 8.78,
-"mae": 0.0
+"mae": -0.29
 }
 }
 },
@@ -26326,9 +26458,9 @@
 "risk_pct": 1.06,
 "plan": {
 "done": false,
-"ret": 2.6,
-"r": 2.46,
-"bars": 4,
+"ret": 0.84,
+"r": 0.79,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.87,
@@ -26336,9 +26468,9 @@
 },
 "full_t1": {
 "done": false,
-"ret": 2.6,
-"r": 2.46,
-"bars": 4,
+"ret": 0.84,
+"r": 0.79,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.87,
@@ -26346,9 +26478,9 @@
 },
 "full_t2": {
 "done": false,
-"ret": 2.6,
-"r": 2.46,
-"bars": 4,
+"ret": 0.84,
+"r": 0.79,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.87,
@@ -26365,33 +26497,33 @@
 "risk_pct": 1.55,
 "plan": {
 "done": false,
-"ret": 2.09,
-"r": 1.35,
-"bars": 3,
+"ret": 0.34,
+"r": 0.22,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.36,
-"mae": 0.0
+"mae": -0.15
 },
 "full_t1": {
 "done": false,
-"ret": 2.09,
-"r": 1.35,
-"bars": 3,
+"ret": 0.34,
+"r": 0.22,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.36,
-"mae": 0.0
+"mae": -0.15
 },
 "full_t2": {
 "done": false,
-"ret": 2.09,
-"r": 1.35,
-"bars": 3,
+"ret": 0.34,
+"r": 0.22,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.36,
-"mae": 0.0
+"mae": -0.15
 }
 }
 },
@@ -26544,9 +26676,9 @@
 "risk_pct": 1.14,
 "plan": {
 "done": false,
-"ret": 2.55,
-"r": 2.24,
-"bars": 4,
+"ret": 1.76,
+"r": 1.55,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 4.54,
@@ -26554,9 +26686,9 @@
 },
 "full_t1": {
 "done": false,
-"ret": 2.55,
-"r": 2.24,
-"bars": 4,
+"ret": 1.76,
+"r": 1.55,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 4.54,
@@ -26564,9 +26696,9 @@
 },
 "full_t2": {
 "done": false,
-"ret": 2.55,
-"r": 2.24,
-"bars": 4,
+"ret": 1.76,
+"r": 1.55,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 4.54,
@@ -26583,9 +26715,9 @@
 "risk_pct": 1.67,
 "plan": {
 "done": false,
-"ret": 1.99,
-"r": 1.19,
-"bars": 3,
+"ret": 1.21,
+"r": 0.73,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.97,
@@ -26593,9 +26725,9 @@
 },
 "full_t1": {
 "done": false,
-"ret": 1.99,
-"r": 1.19,
-"bars": 3,
+"ret": 1.21,
+"r": 0.73,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.97,
@@ -26603,9 +26735,9 @@
 },
 "full_t2": {
 "done": false,
-"ret": 1.99,
-"r": 1.19,
-"bars": 3,
+"ret": 1.21,
+"r": 0.73,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.97,
@@ -26670,9 +26802,9 @@
 "risk_pct": 1.52,
 "plan": {
 "done": false,
-"ret": 3.84,
-"r": 2.53,
-"bars": 4,
+"ret": 3.87,
+"r": 2.55,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 5.13,
@@ -26690,9 +26822,9 @@
 },
 "full_t2": {
 "done": false,
-"ret": 2.68,
-"r": 1.76,
-"bars": 4,
+"ret": 2.74,
+"r": 1.8,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 5.13,
@@ -26709,9 +26841,9 @@
 "risk_pct": 1.81,
 "plan": {
 "done": false,
-"ret": 2.37,
-"r": 1.31,
-"bars": 3,
+"ret": 2.43,
+"r": 1.34,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 4.82,
@@ -26719,9 +26851,9 @@
 },
 "full_t1": {
 "done": false,
-"ret": 2.37,
-"r": 1.31,
-"bars": 3,
+"ret": 2.43,
+"r": 1.34,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 4.82,
@@ -26729,9 +26861,9 @@
 },
 "full_t2": {
 "done": false,
-"ret": 2.37,
-"r": 1.31,
-"bars": 3,
+"ret": 2.43,
+"r": 1.34,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 4.82,
@@ -26795,32 +26927,32 @@
 "risk_pct": 1.34,
 "plan": {
 "done": false,
-"ret": 0.92,
-"r": 0.69,
-"bars": 4,
+"ret": 4.87,
+"r": 3.65,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.86,
+"mfe": 5.94,
 "mae": -1.18
 },
 "full_t1": {
-"done": false,
-"ret": 0.92,
-"r": 0.69,
-"bars": 4,
-"exit": "open",
-"exit_date": null,
-"mfe": 2.86,
+"done": true,
+"ret": 5.0,
+"r": 3.75,
+"bars": 6,
+"exit": "T1",
+"exit_date": "2026-12-02",
+"mfe": 5.94,
 "mae": -1.18
 },
 "full_t2": {
 "done": false,
-"ret": 0.92,
-"r": 0.69,
-"bars": 4,
+"ret": 4.74,
+"r": 3.55,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.86,
+"mfe": 5.94,
 "mae": -1.18
 }
 },
@@ -26834,33 +26966,33 @@
 "risk_pct": 3.56,
 "plan": {
 "done": false,
-"ret": -1.35,
-"r": -0.38,
-"bars": 2,
+"ret": 2.38,
+"r": 0.67,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.54,
-"mae": -1.72
+"mfe": 3.55,
+"mae": -1.95
 },
 "full_t1": {
 "done": false,
-"ret": -1.35,
-"r": -0.38,
-"bars": 2,
+"ret": 2.38,
+"r": 0.67,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.54,
-"mae": -1.72
+"mfe": 3.55,
+"mae": -1.95
 },
 "full_t2": {
 "done": false,
-"ret": -1.35,
-"r": -0.38,
-"bars": 2,
+"ret": 2.38,
+"r": 0.67,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.54,
-"mae": -1.72
+"mfe": 3.55,
+"mae": -1.95
 }
 }
 },
@@ -26919,12 +27051,12 @@
 "why": "entered at the close",
 "risk_pct": 1.45,
 "plan": {
-"done": false,
-"ret": 3.75,
-"r": 2.59,
-"bars": 4,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": 2.5,
+"r": 1.73,
+"bars": 7,
+"exit": "breakeven stop",
+"exit_date": "2026-12-03",
 "mfe": 5.13,
 "mae": -1.12
 },
@@ -26940,9 +27072,9 @@
 },
 "full_t2": {
 "done": false,
-"ret": 2.5,
-"r": 1.73,
-"bars": 4,
+"ret": 0.81,
+"r": 0.56,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 5.13,
@@ -26959,33 +27091,33 @@
 "risk_pct": 1.81,
 "plan": {
 "done": false,
-"ret": 2.12,
-"r": 1.17,
-"bars": 3,
+"ret": 0.43,
+"r": 0.24,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 4.74,
-"mae": 0.0
+"mae": -1.32
 },
 "full_t1": {
 "done": false,
-"ret": 2.12,
-"r": 1.17,
-"bars": 3,
+"ret": 0.43,
+"r": 0.24,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 4.74,
-"mae": 0.0
+"mae": -1.32
 },
 "full_t2": {
 "done": false,
-"ret": 2.12,
-"r": 1.17,
-"bars": 3,
+"ret": 0.43,
+"r": 0.24,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 4.74,
-"mae": 0.0
+"mae": -1.32
 }
 }
 },
@@ -27034,7 +27166,7 @@
 "earnings_next": "2027-02-02",
 "earnings_blackout": false,
 "earnings_days": 51,
-"status": "open",
+"status": "closed",
 "outcome": {
 "close": {
 "entry_rule": "close of the signal bar",
@@ -27044,14 +27176,14 @@
 "why": "entered at the close",
 "risk_pct": 2.09,
 "plan": {
-"done": false,
-"ret": 4.73,
-"r": 2.27,
-"bars": 4,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": 2.5,
+"r": 1.2,
+"bars": 7,
+"exit": "breakeven stop",
+"exit_date": "2026-12-03",
 "mfe": 7.0,
-"mae": -0.22
+"mae": -1.2
 },
 "full_t1": {
 "done": true,
@@ -27065,13 +27197,13 @@
 },
 "full_t2": {
 "done": false,
-"ret": 4.46,
-"r": 2.14,
-"bars": 4,
+"ret": 0.52,
+"r": 0.25,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
 "mfe": 7.0,
-"mae": -0.22
+"mae": -1.2
 }
 },
 "safer": {
@@ -27083,14 +27215,14 @@
 "why": "entered on the break",
 "risk_pct": 2.42,
 "plan": {
-"done": false,
-"ret": 4.55,
-"r": 1.88,
-"bars": 3,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": 2.5,
+"r": 1.03,
+"bars": 6,
+"exit": "breakeven stop",
+"exit_date": "2026-12-03",
 "mfe": 6.64,
-"mae": 0.0
+"mae": -1.54
 },
 "full_t1": {
 "done": true,
@@ -27104,13 +27236,13 @@
 },
 "full_t2": {
 "done": false,
-"ret": 4.11,
-"r": 1.7,
-"bars": 3,
+"ret": 0.18,
+"r": 0.07,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 6.64,
-"mae": 0.0
+"mae": -1.54
 }
 }
 },
@@ -27298,12 +27430,12 @@
 "risk_pct": 1.18,
 "plan": {
 "done": false,
-"ret": 4.87,
-"r": 4.14,
-"bars": 4,
+"ret": 4.72,
+"r": 4.01,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 5.18,
+"mfe": 8.16,
 "mae": 0.0
 },
 "full_t1": {
@@ -27318,12 +27450,12 @@
 },
 "full_t2": {
 "done": false,
-"ret": 4.73,
-"r": 4.02,
-"bars": 4,
+"ret": 4.43,
+"r": 3.77,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 5.18,
+"mfe": 8.16,
 "mae": 0.0
 }
 },
@@ -27337,32 +27469,32 @@
 "risk_pct": 4.04,
 "plan": {
 "done": false,
-"ret": 1.7,
-"r": 0.42,
-"bars": 2,
+"ret": 3.2,
+"r": 0.79,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.14,
+"mfe": 5.03,
 "mae": -0.35
 },
 "full_t1": {
-"done": false,
-"ret": 1.7,
-"r": 0.42,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
-"mfe": 2.14,
+"done": true,
+"ret": 5.0,
+"r": 1.24,
+"bars": 4,
+"exit": "T1",
+"exit_date": "2026-12-02",
+"mfe": 5.03,
 "mae": -0.35
 },
 "full_t2": {
 "done": false,
-"ret": 1.7,
-"r": 0.42,
-"bars": 2,
+"ret": 1.41,
+"r": 0.35,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.14,
+"mfe": 5.03,
 "mae": -0.35
 }
 }
@@ -27475,32 +27607,32 @@
 "risk_pct": 3.05,
 "plan": {
 "done": false,
-"ret": 3.63,
-"r": 1.19,
-"bars": 4,
+"ret": 5.52,
+"r": 1.81,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.48,
+"mfe": 7.88,
 "mae": -2.69
 },
 "full_t1": {
-"done": false,
-"ret": 3.63,
-"r": 1.19,
-"bars": 4,
-"exit": "open",
-"exit_date": null,
-"mfe": 4.48,
+"done": true,
+"ret": 5.0,
+"r": 1.64,
+"bars": 5,
+"exit": "T1",
+"exit_date": "2026-12-01",
+"mfe": 7.38,
 "mae": -2.69
 },
 "full_t2": {
 "done": false,
-"ret": 3.63,
-"r": 1.19,
-"bars": 4,
+"ret": 6.03,
+"r": 1.98,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.48,
+"mfe": 7.88,
 "mae": -2.69
 }
 },
@@ -27514,32 +27646,32 @@
 "risk_pct": 5.51,
 "plan": {
 "done": false,
-"ret": 1.01,
-"r": 0.18,
-"bars": 1,
+"ret": 4.17,
+"r": 0.76,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.84,
+"mfe": 5.15,
 "mae": 0.0
 },
 "full_t1": {
-"done": false,
-"ret": 1.01,
-"r": 0.18,
-"bars": 1,
-"exit": "open",
-"exit_date": null,
-"mfe": 1.84,
+"done": true,
+"ret": 5.0,
+"r": 0.91,
+"bars": 3,
+"exit": "T1",
+"exit_date": "2026-12-02",
+"mfe": 5.15,
 "mae": 0.0
 },
 "full_t2": {
 "done": false,
-"ret": 1.01,
-"r": 0.18,
-"bars": 1,
+"ret": 3.35,
+"r": 0.61,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.84,
+"mfe": 5.15,
 "mae": 0.0
 }
 }
@@ -27602,32 +27734,32 @@
 "risk_pct": 1.94,
 "plan": {
 "done": false,
-"ret": 3.33,
-"r": 1.71,
-"bars": 4,
+"ret": 4.01,
+"r": 2.06,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.23,
+"mfe": 5.82,
 "mae": -0.04
 },
 "full_t1": {
-"done": false,
-"ret": 3.33,
-"r": 1.71,
-"bars": 4,
-"exit": "open",
-"exit_date": null,
-"mfe": 4.23,
+"done": true,
+"ret": 5.0,
+"r": 2.57,
+"bars": 5,
+"exit": "T1",
+"exit_date": "2026-12-01",
+"mfe": 5.82,
 "mae": -0.04
 },
 "full_t2": {
 "done": false,
-"ret": 3.33,
-"r": 1.71,
-"bars": 4,
+"ret": 3.02,
+"r": 1.55,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.23,
+"mfe": 5.82,
 "mae": -0.04
 }
 },
@@ -27641,32 +27773,32 @@
 "risk_pct": 3.63,
 "plan": {
 "done": false,
-"ret": 1.55,
-"r": 0.43,
-"bars": 2,
+"ret": 1.24,
+"r": 0.34,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.44,
+"mfe": 4.0,
 "mae": -0.04
 },
 "full_t1": {
 "done": false,
-"ret": 1.55,
-"r": 0.43,
-"bars": 2,
+"ret": 1.24,
+"r": 0.34,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.44,
+"mfe": 4.0,
 "mae": -0.04
 },
 "full_t2": {
 "done": false,
-"ret": 1.55,
-"r": 0.43,
-"bars": 2,
+"ret": 1.24,
+"r": 0.34,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.44,
+"mfe": 4.0,
 "mae": -0.04
 }
 }
@@ -27726,12 +27858,12 @@
 "risk_pct": 0.29,
 "plan": {
 "done": false,
-"ret": 6.32,
-"r": 21.86,
-"bars": 4,
+"ret": 5.58,
+"r": 19.29,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 8.22,
+"mfe": 9.93,
 "mae": -0.17
 },
 "full_t1": {
@@ -27746,12 +27878,12 @@
 },
 "full_t2": {
 "done": false,
-"ret": 7.64,
-"r": 26.43,
-"bars": 4,
+"ret": 6.15,
+"r": 21.29,
+"bars": 7,
 "exit": "open",
 "exit_date": null,
-"mfe": 8.22,
+"mfe": 9.93,
 "mae": -0.17
 }
 },
@@ -27765,12 +27897,12 @@
 "risk_pct": 2.95,
 "plan": {
 "done": false,
-"ret": 4.88,
-"r": 1.65,
-"bars": 2,
+"ret": 4.16,
+"r": 1.41,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 5.33,
+"mfe": 6.99,
 "mae": 0.0
 },
 "full_t1": {
@@ -27785,12 +27917,12 @@
 },
 "full_t2": {
 "done": false,
-"ret": 4.76,
-"r": 1.61,
-"bars": 2,
+"ret": 3.32,
+"r": 1.12,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 5.33,
+"mfe": 6.99,
 "mae": 0.0
 }
 }
@@ -27849,13 +27981,13 @@
 "why": "entered at the close",
 "risk_pct": 1.45,
 "plan": {
-"done": false,
-"ret": 5.52,
-"r": 3.8,
-"bars": 4,
-"exit": "open",
-"exit_date": null,
-"mfe": 6.81,
+"done": true,
+"ret": 7.5,
+"r": 5.15,
+"bars": 6,
+"exit": "T2",
+"exit_date": "2026-12-02",
+"mfe": 10.99,
 "mae": 0.0
 },
 "full_t1": {
@@ -27869,13 +28001,13 @@
 "mae": 0.0
 },
 "full_t2": {
-"done": false,
-"ret": 6.05,
-"r": 4.16,
-"bars": 4,
-"exit": "open",
-"exit_date": null,
-"mfe": 6.81,
+"done": true,
+"ret": 10.0,
+"r": 6.87,
+"bars": 6,
+"exit": "T2",
+"exit_date": "2026-12-02",
+"mfe": 10.99,
 "mae": 0.0
 }
 },
@@ -27889,32 +28021,32 @@
 "risk_pct": 3.58,
 "plan": {
 "done": false,
-"ret": 3.77,
-"r": 1.05,
-"bars": 3,
+"ret": 3.87,
+"r": 1.08,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.51,
+"mfe": 8.6,
 "mae": -1.16
 },
 "full_t1": {
-"done": false,
-"ret": 3.77,
-"r": 1.05,
-"bars": 3,
-"exit": "open",
-"exit_date": null,
-"mfe": 4.51,
+"done": true,
+"ret": 5.0,
+"r": 1.4,
+"bars": 4,
+"exit": "T1",
+"exit_date": "2026-12-01",
+"mfe": 6.65,
 "mae": -1.16
 },
 "full_t2": {
 "done": false,
-"ret": 3.77,
-"r": 1.05,
-"bars": 3,
+"ret": 2.74,
+"r": 0.77,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.51,
+"mfe": 8.6,
 "mae": -1.16
 }
 }
@@ -27971,42 +28103,42 @@
 "why": "not entered: setup no longer valid at the last scan (no tail yet and not pushing strongly enough for an early heads-up)"
 },
 "safer": {
-"entry_rule": "break above the reversal bar (29.27) within 3 bars",
-"trigger": 29.27,
+"entry_rule": "break above the reversal bar (28.94) within 3 bars",
+"trigger": 28.94,
 "triggered": true,
-"entry": 29.27,
+"entry": 28.94,
 "entry_date": "2026-11-25",
 "why": "entered on the break",
-"risk_pct": 4.46,
+"risk_pct": 3.34,
 "plan": {
 "done": false,
-"ret": 2.14,
-"r": 0.48,
-"bars": 2,
+"ret": 0.69,
+"r": 0.21,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 3.55,
-"mae": 0.0
+"mfe": 4.85,
+"mae": -0.68
 },
 "full_t1": {
 "done": false,
-"ret": 2.14,
-"r": 0.48,
-"bars": 2,
+"ret": 0.69,
+"r": 0.21,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 3.55,
-"mae": 0.0
+"mfe": 4.85,
+"mae": -0.68
 },
 "full_t2": {
 "done": false,
-"ret": 2.14,
-"r": 0.48,
-"bars": 2,
+"ret": 0.69,
+"r": 0.21,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 3.55,
-"mae": 0.0
+"mfe": 4.85,
+"mae": -0.68
 }
 }
 },
@@ -28064,13 +28196,13 @@
 "why": "entered at the close",
 "risk_pct": 0.95,
 "plan": {
-"done": false,
-"ret": 6.11,
-"r": 6.42,
-"bars": 4,
-"exit": "open",
-"exit_date": null,
-"mfe": 7.88,
+"done": true,
+"ret": 7.5,
+"r": 7.87,
+"bars": 5,
+"exit": "T2",
+"exit_date": "2026-12-01",
+"mfe": 10.35,
 "mae": -0.44
 },
 "full_t1": {
@@ -28084,13 +28216,13 @@
 "mae": -0.44
 },
 "full_t2": {
-"done": false,
-"ret": 7.23,
-"r": 7.59,
-"bars": 4,
-"exit": "open",
-"exit_date": null,
-"mfe": 7.88,
+"done": true,
+"ret": 10.0,
+"r": 10.5,
+"bars": 5,
+"exit": "T2",
+"exit_date": "2026-12-01",
+"mfe": 10.35,
 "mae": -0.44
 }
 },
@@ -28104,12 +28236,12 @@
 "risk_pct": 3.36,
 "plan": {
 "done": false,
-"ret": 4.81,
-"r": 1.43,
-"bars": 2,
+"ret": 4.53,
+"r": 1.35,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 5.25,
+"mfe": 8.82,
 "mae": 0.0
 },
 "full_t1": {
@@ -28119,17 +28251,17 @@
 "bars": 2,
 "exit": "T1",
 "exit_date": "2026-11-30",
-"mfe": 5.25,
+"mfe": 5.27,
 "mae": 0.0
 },
 "full_t2": {
 "done": false,
-"ret": 4.62,
-"r": 1.38,
-"bars": 2,
+"ret": 4.05,
+"r": 1.21,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 5.25,
+"mfe": 8.82,
 "mae": 0.0
 }
 }
@@ -28399,32 +28531,32 @@
 "risk_pct": 2.94,
 "plan": {
 "done": false,
-"ret": 3.76,
-"r": 1.28,
-"bars": 3,
+"ret": 6.07,
+"r": 2.07,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.38,
+"mfe": 8.99,
 "mae": -0.98
 },
 "full_t1": {
-"done": false,
-"ret": 3.76,
-"r": 1.28,
-"bars": 3,
-"exit": "open",
-"exit_date": null,
-"mfe": 4.38,
+"done": true,
+"ret": 5.0,
+"r": 1.7,
+"bars": 4,
+"exit": "T1",
+"exit_date": "2026-12-01",
+"mfe": 6.84,
 "mae": -0.98
 },
 "full_t2": {
 "done": false,
-"ret": 3.76,
-"r": 1.28,
-"bars": 3,
+"ret": 7.14,
+"r": 2.43,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.38,
+"mfe": 8.99,
 "mae": -0.98
 }
 },
@@ -28438,32 +28570,32 @@
 "risk_pct": 3.02,
 "plan": {
 "done": false,
-"ret": 3.68,
-"r": 1.22,
-"bars": 2,
+"ret": 6.02,
+"r": 2.0,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.29,
+"mfe": 8.9,
 "mae": 0.0
 },
 "full_t1": {
-"done": false,
-"ret": 3.68,
-"r": 1.22,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
-"mfe": 4.29,
+"done": true,
+"ret": 5.0,
+"r": 1.66,
+"bars": 3,
+"exit": "T1",
+"exit_date": "2026-12-01",
+"mfe": 6.75,
 "mae": 0.0
 },
 "full_t2": {
 "done": false,
-"ret": 3.68,
-"r": 1.22,
-"bars": 2,
+"ret": 7.05,
+"r": 2.34,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.29,
+"mfe": 8.9,
 "mae": 0.0
 }
 }
@@ -28527,33 +28659,33 @@
 "risk_pct": 3.17,
 "plan": {
 "done": false,
-"ret": 2.89,
-"r": 0.91,
-"bars": 3,
+"ret": 0.24,
+"r": 0.08,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.52,
-"mae": 0.0
+"mae": -0.34
 },
 "full_t1": {
 "done": false,
-"ret": 2.89,
-"r": 0.91,
-"bars": 3,
+"ret": 0.24,
+"r": 0.08,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.52,
-"mae": 0.0
+"mae": -0.34
 },
 "full_t2": {
 "done": false,
-"ret": 2.89,
-"r": 0.91,
-"bars": 3,
+"ret": 0.24,
+"r": 0.08,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.52,
-"mae": 0.0
+"mae": -0.34
 }
 },
 "safer": {
@@ -28566,33 +28698,33 @@
 "risk_pct": 3.73,
 "plan": {
 "done": false,
-"ret": 2.3,
-"r": 0.62,
-"bars": 2,
+"ret": -0.34,
+"r": -0.09,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
 "mfe": 2.92,
-"mae": 0.0
+"mae": -0.91
 },
 "full_t1": {
 "done": false,
-"ret": 2.3,
-"r": 0.62,
-"bars": 2,
+"ret": -0.34,
+"r": -0.09,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
 "mfe": 2.92,
-"mae": 0.0
+"mae": -0.91
 },
 "full_t2": {
 "done": false,
-"ret": 2.3,
-"r": 0.62,
-"bars": 2,
+"ret": -0.34,
+"r": -0.09,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
 "mfe": 2.92,
-"mae": 0.0
+"mae": -0.91
 }
 }
 },
@@ -29023,33 +29155,33 @@
 "risk_pct": 2.99,
 "plan": {
 "done": false,
-"ret": -1.75,
-"r": -0.58,
-"bars": 3,
+"ret": -0.23,
+"r": -0.08,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 1.56,
-"mae": -2.18
+"mae": -2.6
 },
 "full_t1": {
 "done": false,
-"ret": -1.75,
-"r": -0.58,
-"bars": 3,
+"ret": -0.23,
+"r": -0.08,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 1.56,
-"mae": -2.18
+"mae": -2.6
 },
 "full_t2": {
 "done": false,
-"ret": -1.75,
-"r": -0.58,
-"bars": 3,
+"ret": -0.23,
+"r": -0.08,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 1.56,
-"mae": -2.18
+"mae": -2.6
 }
 },
 "safer": {
@@ -29062,33 +29194,33 @@
 "risk_pct": 1.89,
 "plan": {
 "done": false,
-"ret": -0.63,
-"r": -0.34,
-"bars": 3,
+"ret": 0.9,
+"r": 0.48,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 2.71,
-"mae": -1.07
+"mae": -1.5
 },
 "full_t1": {
 "done": false,
-"ret": -0.63,
-"r": -0.34,
-"bars": 3,
+"ret": 0.9,
+"r": 0.48,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 2.71,
-"mae": -1.07
+"mae": -1.5
 },
 "full_t2": {
 "done": false,
-"ret": -0.63,
-"r": -0.34,
-"bars": 3,
+"ret": 0.9,
+"r": 0.48,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 2.71,
-"mae": -1.07
+"mae": -1.5
 }
 }
 },
@@ -29292,7 +29424,7 @@
 "earnings_next": "2026-11-24",
 "earnings_blackout": true,
 "earnings_days": 0,
-"status": "open",
+"status": "closed",
 "outcome": {
 "close": {
 "entry_rule": "close of the signal bar",
@@ -29302,34 +29434,34 @@
 "why": "entered at the close",
 "risk_pct": 3.64,
 "plan": {
-"done": false,
-"ret": -0.93,
-"r": -0.25,
-"bars": 3,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": -3.64,
+"r": -1.0,
+"bars": 6,
+"exit": "stop",
+"exit_date": "2026-12-03",
 "mfe": 1.07,
-"mae": -2.29
+"mae": -4.29
 },
 "full_t1": {
-"done": false,
-"ret": -0.93,
-"r": -0.25,
-"bars": 3,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": -3.64,
+"r": -1.0,
+"bars": 6,
+"exit": "stop",
+"exit_date": "2026-12-03",
 "mfe": 1.07,
-"mae": -2.29
+"mae": -4.29
 },
 "full_t2": {
-"done": false,
-"ret": -0.93,
-"r": -0.25,
-"bars": 3,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": -3.64,
+"r": -1.0,
+"bars": 6,
+"exit": "stop",
+"exit_date": "2026-12-03",
 "mfe": 1.07,
-"mae": -2.29
+"mae": -4.29
 }
 },
 "safer": {
@@ -29563,32 +29695,32 @@
 "risk_pct": 1.35,
 "plan": {
 "done": false,
-"ret": 0.5,
-"r": 0.37,
-"bars": 2,
+"ret": 1.13,
+"r": 0.84,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.09,
+"mfe": 1.94,
 "mae": -0.77
 },
 "full_t1": {
 "done": false,
-"ret": 0.5,
-"r": 0.37,
-"bars": 2,
+"ret": 1.13,
+"r": 0.84,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.09,
+"mfe": 1.94,
 "mae": -0.77
 },
 "full_t2": {
 "done": false,
-"ret": 0.5,
-"r": 0.37,
-"bars": 2,
+"ret": 1.13,
+"r": 0.84,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.09,
+"mfe": 1.94,
 "mae": -0.77
 }
 },
@@ -29602,33 +29734,33 @@
 "risk_pct": 2.15,
 "plan": {
 "done": false,
-"ret": -0.29,
-"r": -0.14,
-"bars": 1,
+"ret": 0.35,
+"r": 0.16,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.31,
-"mae": -1.48
+"mfe": 1.17,
+"mae": -1.49
 },
 "full_t1": {
 "done": false,
-"ret": -0.29,
-"r": -0.14,
-"bars": 1,
+"ret": 0.35,
+"r": 0.16,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.31,
-"mae": -1.48
+"mfe": 1.17,
+"mae": -1.49
 },
 "full_t2": {
 "done": false,
-"ret": -0.29,
-"r": -0.14,
-"bars": 1,
+"ret": 0.35,
+"r": 0.16,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.31,
-"mae": -1.48
+"mfe": 1.17,
+"mae": -1.49
 }
 }
 },
@@ -29694,32 +29826,32 @@
 "risk_pct": 1.31,
 "plan": {
 "done": false,
-"ret": 0.0,
-"r": 0.0,
-"bars": 0,
+"ret": 3.21,
+"r": 2.46,
+"bars": 3,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
+"mfe": 3.88,
 "mae": 0.0
 },
 "full_t1": {
 "done": false,
-"ret": 0.0,
-"r": 0.0,
-"bars": 0,
+"ret": 3.21,
+"r": 2.46,
+"bars": 3,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
+"mfe": 3.88,
 "mae": 0.0
 },
 "full_t2": {
 "done": false,
-"ret": 0.0,
-"r": 0.0,
-"bars": 0,
+"ret": 3.21,
+"r": 2.46,
+"bars": 3,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
+"mfe": 3.88,
 "mae": 0.0
 }
 }
@@ -29782,32 +29914,32 @@
 "risk_pct": 1.29,
 "plan": {
 "done": false,
-"ret": 0.79,
-"r": 0.62,
-"bars": 2,
+"ret": 0.22,
+"r": 0.17,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.56,
+"mfe": 2.33,
 "mae": -0.47
 },
 "full_t1": {
 "done": false,
-"ret": 0.79,
-"r": 0.62,
-"bars": 2,
+"ret": 0.22,
+"r": 0.17,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.56,
+"mfe": 2.33,
 "mae": -0.47
 },
 "full_t2": {
 "done": false,
-"ret": 0.79,
-"r": 0.62,
-"bars": 2,
+"ret": 0.22,
+"r": 0.17,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.56,
+"mfe": 2.33,
 "mae": -0.47
 }
 },
@@ -29821,32 +29953,32 @@
 "risk_pct": 2.35,
 "plan": {
 "done": false,
-"ret": -0.25,
-"r": -0.11,
-"bars": 1,
+"ret": -0.83,
+"r": -0.35,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.53,
+"mfe": 1.3,
 "mae": -0.99
 },
 "full_t1": {
 "done": false,
-"ret": -0.25,
-"r": -0.11,
-"bars": 1,
+"ret": -0.83,
+"r": -0.35,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.53,
+"mfe": 1.3,
 "mae": -0.99
 },
 "full_t2": {
 "done": false,
-"ret": -0.25,
-"r": -0.11,
-"bars": 1,
+"ret": -0.83,
+"r": -0.35,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.53,
+"mfe": 1.3,
 "mae": -0.99
 }
 }
@@ -29906,13 +30038,13 @@
 "why": "entered at the close",
 "risk_pct": 1.52,
 "plan": {
-"done": false,
-"ret": 4.87,
-"r": 3.21,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
-"mfe": 5.81,
+"done": true,
+"ret": 7.5,
+"r": 4.94,
+"bars": 5,
+"exit": "T2",
+"exit_date": "2026-12-03",
+"mfe": 10.07,
 "mae": -0.41
 },
 "full_t1": {
@@ -29922,17 +30054,17 @@
 "bars": 2,
 "exit": "T1",
 "exit_date": "2026-11-30",
-"mfe": 5.81,
+"mfe": 5.79,
 "mae": -0.41
 },
 "full_t2": {
-"done": false,
-"ret": 4.74,
-"r": 3.13,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
-"mfe": 5.81,
+"done": true,
+"ret": 10.0,
+"r": 6.59,
+"bars": 5,
+"exit": "T2",
+"exit_date": "2026-12-03",
+"mfe": 10.07,
 "mae": -0.41
 }
 },
@@ -29946,32 +30078,32 @@
 "risk_pct": 2.42,
 "plan": {
 "done": false,
-"ret": 3.9,
-"r": 1.61,
-"bars": 1,
+"ret": 6.41,
+"r": 2.65,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.97,
+"mfe": 9.27,
 "mae": 0.0
 },
 "full_t1": {
-"done": false,
-"ret": 3.9,
-"r": 1.61,
-"bars": 1,
-"exit": "open",
-"exit_date": null,
-"mfe": 4.97,
+"done": true,
+"ret": 5.0,
+"r": 2.06,
+"bars": 2,
+"exit": "T1",
+"exit_date": "2026-12-01",
+"mfe": 7.74,
 "mae": 0.0
 },
 "full_t2": {
 "done": false,
-"ret": 3.9,
-"r": 1.61,
-"bars": 1,
+"ret": 7.82,
+"r": 3.23,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.97,
+"mfe": 9.27,
 "mae": 0.0
 }
 }
@@ -30024,7 +30156,7 @@
 "earnings_next": "2027-02-03",
 "earnings_blackout": false,
 "earnings_days": 50,
-"status": "open",
+"status": "closed",
 "outcome": {
 "close": {
 "entry_rule": "close of the signal bar",
@@ -30034,34 +30166,34 @@
 "why": "entered at the close",
 "risk_pct": 2.22,
 "plan": {
-"done": false,
-"ret": -0.22,
-"r": -0.1,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": -2.22,
+"r": -1.0,
+"bars": 3,
+"exit": "stop",
+"exit_date": "2026-12-01",
 "mfe": 1.46,
-"mae": -0.37
+"mae": -2.83
 },
 "full_t1": {
-"done": false,
-"ret": -0.22,
-"r": -0.1,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": -2.22,
+"r": -1.0,
+"bars": 3,
+"exit": "stop",
+"exit_date": "2026-12-01",
 "mfe": 1.46,
-"mae": -0.37
+"mae": -2.83
 },
 "full_t2": {
-"done": false,
-"ret": -0.22,
-"r": -0.1,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": -2.22,
+"r": -1.0,
+"bars": 3,
+"exit": "stop",
+"exit_date": "2026-12-01",
 "mfe": 1.46,
-"mae": -0.37
+"mae": -2.83
 }
 },
 "safer": {
@@ -30073,34 +30205,34 @@
 "why": "entered on the break",
 "risk_pct": 2.3,
 "plan": {
-"done": false,
-"ret": -0.31,
-"r": -0.13,
-"bars": 3,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": -2.3,
+"r": -1.0,
+"bars": 4,
+"exit": "stop",
+"exit_date": "2026-12-01",
 "mfe": 1.38,
-"mae": -1.57
+"mae": -2.91
 },
 "full_t1": {
-"done": false,
-"ret": -0.31,
-"r": -0.13,
-"bars": 3,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": -2.3,
+"r": -1.0,
+"bars": 4,
+"exit": "stop",
+"exit_date": "2026-12-01",
 "mfe": 1.38,
-"mae": -1.57
+"mae": -2.91
 },
 "full_t2": {
-"done": false,
-"ret": -0.31,
-"r": -0.13,
-"bars": 3,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": -2.3,
+"r": -1.0,
+"bars": 4,
+"exit": "stop",
+"exit_date": "2026-12-01",
 "mfe": 1.38,
-"mae": -1.57
+"mae": -2.91
 }
 }
 },
@@ -30163,33 +30295,33 @@
 "risk_pct": 2.78,
 "plan": {
 "done": false,
-"ret": 1.3,
-"r": 0.47,
-"bars": 2,
+"ret": -1.19,
+"r": -0.43,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
 "mfe": 2.2,
-"mae": 0.0
+"mae": -2.54
 },
 "full_t1": {
 "done": false,
-"ret": 1.3,
-"r": 0.47,
-"bars": 2,
+"ret": -1.19,
+"r": -0.43,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
 "mfe": 2.2,
-"mae": 0.0
+"mae": -2.54
 },
 "full_t2": {
 "done": false,
-"ret": 1.3,
-"r": 0.47,
-"bars": 2,
+"ret": -1.19,
+"r": -0.43,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
 "mfe": 2.2,
-"mae": 0.0
+"mae": -2.54
 }
 },
 "safer": {
@@ -30202,33 +30334,33 @@
 "risk_pct": 1.89,
 "plan": {
 "done": false,
-"ret": 2.23,
-"r": 1.18,
-"bars": 3,
+"ret": -0.28,
+"r": -0.15,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.14,
-"mae": -1.51
+"mae": -1.65
 },
 "full_t1": {
 "done": false,
-"ret": 2.23,
-"r": 1.18,
-"bars": 3,
+"ret": -0.28,
+"r": -0.15,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.14,
-"mae": -1.51
+"mae": -1.65
 },
 "full_t2": {
 "done": false,
-"ret": 2.23,
-"r": 1.18,
-"bars": 3,
+"ret": -0.28,
+"r": -0.15,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
 "mfe": 3.14,
-"mae": -1.51
+"mae": -1.65
 }
 }
 },
@@ -30276,7 +30408,7 @@
 "earnings_next": "2027-03-01",
 "earnings_blackout": false,
 "earnings_days": 68,
-"status": "open",
+"status": "closed",
 "outcome": {
 "close": {
 "entry_rule": "close of the signal bar",
@@ -30286,34 +30418,34 @@
 "why": "entered at the close",
 "risk_pct": 2.06,
 "plan": {
-"done": false,
-"ret": -0.26,
-"r": -0.12,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": -2.06,
+"r": -1.0,
+"bars": 4,
+"exit": "stop",
+"exit_date": "2026-12-02",
 "mfe": 0.76,
-"mae": -0.91
+"mae": -2.1
 },
 "full_t1": {
-"done": false,
-"ret": -0.26,
-"r": -0.12,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": -2.06,
+"r": -1.0,
+"bars": 4,
+"exit": "stop",
+"exit_date": "2026-12-02",
 "mfe": 0.76,
-"mae": -0.91
+"mae": -2.1
 },
 "full_t2": {
-"done": false,
-"ret": -0.26,
-"r": -0.12,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": -2.06,
+"r": -1.0,
+"bars": 4,
+"exit": "stop",
+"exit_date": "2026-12-02",
 "mfe": 0.76,
-"mae": -0.91
+"mae": -2.1
 }
 },
 "safer": {
@@ -30325,34 +30457,34 @@
 "why": "entered on the break",
 "risk_pct": 1.42,
 "plan": {
-"done": false,
-"ret": 0.39,
-"r": 0.27,
-"bars": 3,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": -1.42,
+"r": -1.0,
+"bars": 5,
+"exit": "stop",
+"exit_date": "2026-12-02",
 "mfe": 1.41,
-"mae": -0.4
+"mae": -1.47
 },
 "full_t1": {
-"done": false,
-"ret": 0.39,
-"r": 0.27,
-"bars": 3,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": -1.42,
+"r": -1.0,
+"bars": 5,
+"exit": "stop",
+"exit_date": "2026-12-02",
 "mfe": 1.41,
-"mae": -0.4
+"mae": -1.47
 },
 "full_t2": {
-"done": false,
-"ret": 0.39,
-"r": 0.27,
-"bars": 3,
-"exit": "open",
-"exit_date": null,
+"done": true,
+"ret": -1.42,
+"r": -1.0,
+"bars": 5,
+"exit": "stop",
+"exit_date": "2026-12-02",
 "mfe": 1.41,
-"mae": -0.4
+"mae": -1.47
 }
 }
 },
@@ -30411,32 +30543,32 @@
 "risk_pct": 1.64,
 "plan": {
 "done": false,
-"ret": 2.7,
-"r": 1.64,
-"bars": 2,
+"ret": 3.51,
+"r": 2.14,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.92,
+"mfe": 4.75,
 "mae": -0.99
 },
 "full_t1": {
 "done": false,
-"ret": 2.7,
-"r": 1.64,
-"bars": 2,
+"ret": 3.51,
+"r": 2.14,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.92,
+"mfe": 4.75,
 "mae": -0.99
 },
 "full_t2": {
 "done": false,
-"ret": 2.7,
-"r": 1.64,
-"bars": 2,
+"ret": 3.51,
+"r": 2.14,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.92,
+"mfe": 4.75,
 "mae": -0.99
 }
 },
@@ -30450,32 +30582,32 @@
 "risk_pct": 2.96,
 "plan": {
 "done": false,
-"ret": 1.32,
-"r": 0.45,
-"bars": 3,
+"ret": 2.12,
+"r": 0.72,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.54,
+"mfe": 3.34,
 "mae": -2.32
 },
 "full_t1": {
 "done": false,
-"ret": 1.32,
-"r": 0.45,
-"bars": 3,
+"ret": 2.12,
+"r": 0.72,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.54,
+"mfe": 3.34,
 "mae": -2.32
 },
 "full_t2": {
 "done": false,
-"ret": 1.32,
-"r": 0.45,
-"bars": 3,
+"ret": 2.12,
+"r": 0.72,
+"bars": 6,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.54,
+"mfe": 3.34,
 "mae": -2.32
 }
 }
@@ -30544,33 +30676,33 @@
 "risk_pct": 4.22,
 "plan": {
 "done": false,
-"ret": 0.0,
-"r": 0.0,
-"bars": 0,
+"ret": 1.64,
+"r": 0.39,
+"bars": 3,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
-"mae": 0.0
+"mfe": 4.01,
+"mae": -0.1
 },
 "full_t1": {
 "done": false,
-"ret": 0.0,
-"r": 0.0,
-"bars": 0,
+"ret": 1.64,
+"r": 0.39,
+"bars": 3,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
-"mae": 0.0
+"mfe": 4.01,
+"mae": -0.1
 },
 "full_t2": {
 "done": false,
-"ret": 0.0,
-"r": 0.0,
-"bars": 0,
+"ret": 1.64,
+"r": 0.39,
+"bars": 3,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
-"mae": 0.0
+"mfe": 4.01,
+"mae": -0.1
 }
 }
 },
@@ -30632,40 +30764,73 @@
 "risk_pct": 2.81,
 "plan": {
 "done": false,
-"ret": 2.55,
-"r": 0.91,
-"bars": 2,
+"ret": 5.81,
+"r": 2.07,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 3.19,
+"mfe": 7.27,
 "mae": -0.31
 },
 "full_t1": {
-"done": false,
-"ret": 2.55,
-"r": 0.91,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
-"mfe": 3.19,
+"done": true,
+"ret": 5.0,
+"r": 1.78,
+"bars": 3,
+"exit": "T1",
+"exit_date": "2026-12-01",
+"mfe": 5.63,
 "mae": -0.31
 },
 "full_t2": {
 "done": false,
-"ret": 2.55,
-"r": 0.91,
-"bars": 2,
+"ret": 6.62,
+"r": 2.35,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 3.19,
+"mfe": 7.27,
 "mae": -0.31
 }
 },
 "safer": {
 "entry_rule": "break below the reversal bar (151.08) within 3 bars",
 "trigger": 151.08,
-"triggered": null,
-"why": "waiting for the trigger"
+"triggered": true,
+"entry": 150.17,
+"entry_date": "2026-12-01",
+"why": "entered on the break",
+"risk_pct": 7.4,
+"plan": {
+"done": false,
+"ret": 2.45,
+"r": 0.33,
+"bars": 2,
+"exit": "open",
+"exit_date": null,
+"mfe": 3.13,
+"mae": 0.0
+},
+"full_t1": {
+"done": false,
+"ret": 2.45,
+"r": 0.33,
+"bars": 2,
+"exit": "open",
+"exit_date": null,
+"mfe": 3.13,
+"mae": 0.0
+},
+"full_t2": {
+"done": false,
+"ret": 2.45,
+"r": 0.33,
+"bars": 2,
+"exit": "open",
+"exit_date": null,
+"mfe": 3.13,
+"mae": 0.0
+}
 }
 },
 "last_seen": "2026-11-26T15:56-05:00",
@@ -30817,13 +30982,13 @@
 "why": "entered at the close",
 "risk_pct": 2.9,
 "plan": {
-"done": false,
-"ret": 6.08,
-"r": 2.1,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
-"mfe": 7.29,
+"done": true,
+"ret": 7.5,
+"r": 2.58,
+"bars": 3,
+"exit": "T2",
+"exit_date": "2026-12-01",
+"mfe": 12.09,
 "mae": 0.0
 },
 "full_t1": {
@@ -30837,13 +31002,13 @@
 "mae": 0.0
 },
 "full_t2": {
-"done": false,
-"ret": 7.16,
-"r": 2.47,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
-"mfe": 7.29,
+"done": true,
+"ret": 10.0,
+"r": 3.45,
+"bars": 3,
+"exit": "T2",
+"exit_date": "2026-12-01",
+"mfe": 12.09,
 "mae": 0.0
 }
 },
@@ -30857,32 +31022,32 @@
 "risk_pct": 5.27,
 "plan": {
 "done": false,
-"ret": 4.56,
-"r": 0.87,
-"bars": 1,
+"ret": 5.76,
+"r": 1.09,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.68,
+"mfe": 9.36,
 "mae": 0.0
 },
 "full_t1": {
-"done": false,
-"ret": 4.56,
-"r": 0.87,
-"bars": 1,
-"exit": "open",
-"exit_date": null,
-"mfe": 4.68,
+"done": true,
+"ret": 5.0,
+"r": 0.95,
+"bars": 2,
+"exit": "T1",
+"exit_date": "2026-12-01",
+"mfe": 9.36,
 "mae": 0.0
 },
 "full_t2": {
 "done": false,
-"ret": 4.56,
-"r": 0.87,
-"bars": 1,
+"ret": 6.53,
+"r": 1.24,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 4.68,
+"mfe": 9.36,
 "mae": 0.0
 }
 }
@@ -30944,32 +31109,32 @@
 "risk_pct": 1.27,
 "plan": {
 "done": false,
-"ret": 0.67,
-"r": 0.53,
-"bars": 2,
+"ret": 2.2,
+"r": 1.74,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.79,
+"mfe": 2.44,
 "mae": -0.23
 },
 "full_t1": {
 "done": false,
-"ret": 0.67,
-"r": 0.53,
-"bars": 2,
+"ret": 2.2,
+"r": 1.74,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.79,
+"mfe": 2.44,
 "mae": -0.23
 },
 "full_t2": {
 "done": false,
-"ret": 0.67,
-"r": 0.53,
-"bars": 2,
+"ret": 2.2,
+"r": 1.74,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.79,
+"mfe": 2.44,
 "mae": -0.23
 }
 },
@@ -30983,33 +31148,33 @@
 "risk_pct": 1.95,
 "plan": {
 "done": false,
-"ret": -0.01,
-"r": -0.01,
-"bars": 1,
+"ret": 1.54,
+"r": 0.79,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.12,
-"mae": -0.15
+"mfe": 1.77,
+"mae": -0.16
 },
 "full_t1": {
 "done": false,
-"ret": -0.01,
-"r": -0.01,
-"bars": 1,
+"ret": 1.54,
+"r": 0.79,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.12,
-"mae": -0.15
+"mfe": 1.77,
+"mae": -0.16
 },
 "full_t2": {
 "done": false,
-"ret": -0.01,
-"r": -0.01,
-"bars": 1,
+"ret": 1.54,
+"r": 0.79,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.12,
-"mae": -0.15
+"mfe": 1.77,
+"mae": -0.16
 }
 }
 },
@@ -31070,32 +31235,32 @@
 "risk_pct": 1.96,
 "plan": {
 "done": false,
-"ret": -0.84,
-"r": -0.43,
-"bars": 2,
+"ret": 0.7,
+"r": 0.36,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.96,
+"mfe": 3.87,
 "mae": -1.48
 },
 "full_t1": {
 "done": false,
-"ret": -0.84,
-"r": -0.43,
-"bars": 2,
+"ret": 0.7,
+"r": 0.36,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.96,
+"mfe": 3.87,
 "mae": -1.48
 },
 "full_t2": {
 "done": false,
-"ret": -0.84,
-"r": -0.43,
-"bars": 2,
+"ret": 0.7,
+"r": 0.36,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.96,
+"mfe": 3.87,
 "mae": -1.48
 }
 },
@@ -31109,33 +31274,33 @@
 "risk_pct": 2.45,
 "plan": {
 "done": false,
-"ret": 0.0,
-"r": 0.0,
-"bars": 0,
+"ret": 0.22,
+"r": 0.09,
+"bars": 3,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
-"mae": 0.0
+"mfe": 3.41,
+"mae": -1.82
 },
 "full_t1": {
 "done": false,
-"ret": 0.0,
-"r": 0.0,
-"bars": 0,
+"ret": 0.22,
+"r": 0.09,
+"bars": 3,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
-"mae": 0.0
+"mfe": 3.41,
+"mae": -1.82
 },
 "full_t2": {
 "done": false,
-"ret": 0.0,
-"r": 0.0,
-"bars": 0,
+"ret": 0.22,
+"r": 0.09,
+"bars": 3,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
-"mae": 0.0
+"mfe": 3.41,
+"mae": -1.82
 }
 }
 },
@@ -31184,7 +31349,7 @@
 "earnings_next": "2027-02-24",
 "earnings_blackout": false,
 "earnings_days": 65,
-"status": "open",
+"status": "closed",
 "outcome": {
 "close": {
 "entry_rule": "close of the signal bar",
@@ -31194,33 +31359,33 @@
 "why": "entered at the close",
 "risk_pct": 2.59,
 "plan": {
-"done": false,
-"ret": 1.76,
-"r": 0.68,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
-"mfe": 2.92,
+"done": true,
+"ret": 7.5,
+"r": 2.89,
+"bars": 4,
+"exit": "T2",
+"exit_date": "2026-12-02",
+"mfe": 11.58,
 "mae": -1.11
 },
 "full_t1": {
-"done": false,
-"ret": 1.76,
-"r": 0.68,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
-"mfe": 2.92,
+"done": true,
+"ret": 5.0,
+"r": 1.93,
+"bars": 3,
+"exit": "T1",
+"exit_date": "2026-12-01",
+"mfe": 7.94,
 "mae": -1.11
 },
 "full_t2": {
-"done": false,
-"ret": 1.76,
-"r": 0.68,
-"bars": 2,
-"exit": "open",
-"exit_date": null,
-"mfe": 2.92,
+"done": true,
+"ret": 10.0,
+"r": 3.86,
+"bars": 4,
+"exit": "T2",
+"exit_date": "2026-12-02",
+"mfe": 11.58,
 "mae": -1.11
 }
 },
@@ -31233,33 +31398,33 @@
 "why": "entered on the break",
 "risk_pct": 5.36,
 "plan": {
-"done": false,
-"ret": -1.13,
-"r": -0.21,
-"bars": 1,
-"exit": "open",
-"exit_date": null,
-"mfe": 0.0,
+"done": true,
+"ret": 7.5,
+"r": 1.4,
+"bars": 4,
+"exit": "T2",
+"exit_date": "2026-12-03",
+"mfe": 11.22,
 "mae": -2.29
 },
 "full_t1": {
-"done": false,
-"ret": -1.13,
-"r": -0.21,
-"bars": 1,
-"exit": "open",
-"exit_date": null,
-"mfe": 0.0,
+"done": true,
+"ret": 5.0,
+"r": 0.93,
+"bars": 3,
+"exit": "T1",
+"exit_date": "2026-12-02",
+"mfe": 8.41,
 "mae": -2.29
 },
 "full_t2": {
-"done": false,
-"ret": -1.13,
-"r": -0.21,
-"bars": 1,
-"exit": "open",
-"exit_date": null,
-"mfe": 0.0,
+"done": true,
+"ret": 10.0,
+"r": 1.87,
+"bars": 4,
+"exit": "T2",
+"exit_date": "2026-12-03",
+"mfe": 11.22,
 "mae": -2.29
 }
 }
@@ -31320,32 +31485,32 @@
 "risk_pct": 0.9,
 "plan": {
 "done": false,
-"ret": 0.58,
-"r": 0.65,
-"bars": 2,
+"ret": 0.45,
+"r": 0.5,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.24,
+"mfe": 1.65,
 "mae": -0.56
 },
 "full_t1": {
 "done": false,
-"ret": 0.58,
-"r": 0.65,
-"bars": 2,
+"ret": 0.45,
+"r": 0.5,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.24,
+"mfe": 1.65,
 "mae": -0.56
 },
 "full_t2": {
 "done": false,
-"ret": 0.58,
-"r": 0.65,
-"bars": 2,
+"ret": 0.45,
+"r": 0.5,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.24,
+"mfe": 1.65,
 "mae": -0.56
 }
 },
@@ -31359,33 +31524,33 @@
 "risk_pct": 1.56,
 "plan": {
 "done": false,
-"ret": 0.0,
-"r": 0.0,
-"bars": 0,
+"ret": -0.2,
+"r": -0.13,
+"bars": 3,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
-"mae": 0.0
+"mfe": 1.01,
+"mae": -0.82
 },
 "full_t1": {
 "done": false,
-"ret": 0.0,
-"r": 0.0,
-"bars": 0,
+"ret": -0.2,
+"r": -0.13,
+"bars": 3,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
-"mae": 0.0
+"mfe": 1.01,
+"mae": -0.82
 },
 "full_t2": {
 "done": false,
-"ret": 0.0,
-"r": 0.0,
-"bars": 0,
+"ret": -0.2,
+"r": -0.13,
+"bars": 3,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
-"mae": 0.0
+"mfe": 1.01,
+"mae": -0.82
 }
 }
 },
@@ -31446,32 +31611,32 @@
 "risk_pct": 2.89,
 "plan": {
 "done": false,
-"ret": 1.54,
-"r": 0.53,
-"bars": 2,
+"ret": 3.02,
+"r": 1.04,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 3.18,
+"mfe": 4.05,
 "mae": -1.17
 },
 "full_t1": {
 "done": false,
-"ret": 1.54,
-"r": 0.53,
-"bars": 2,
+"ret": 3.02,
+"r": 1.04,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 3.18,
+"mfe": 4.05,
 "mae": -1.17
 },
 "full_t2": {
 "done": false,
-"ret": 1.54,
-"r": 0.53,
-"bars": 2,
+"ret": 3.02,
+"r": 1.04,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 3.18,
+"mfe": 4.05,
 "mae": -1.17
 }
 },
@@ -31485,33 +31650,33 @@
 "risk_pct": 4.32,
 "plan": {
 "done": false,
-"ret": 0.05,
-"r": 0.01,
-"bars": 1,
+"ret": 1.51,
+"r": 0.35,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.67,
-"mae": -0.94
+"mfe": 2.52,
+"mae": -1.34
 },
 "full_t1": {
 "done": false,
-"ret": 0.05,
-"r": 0.01,
-"bars": 1,
+"ret": 1.51,
+"r": 0.35,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.67,
-"mae": -0.94
+"mfe": 2.52,
+"mae": -1.34
 },
 "full_t2": {
 "done": false,
-"ret": 0.05,
-"r": 0.01,
-"bars": 1,
+"ret": 1.51,
+"r": 0.35,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.67,
-"mae": -0.94
+"mfe": 2.52,
+"mae": -1.34
 }
 }
 },
@@ -31917,33 +32082,33 @@
 "risk_pct": 1.22,
 "plan": {
 "done": false,
-"ret": 1.0,
-"r": 0.82,
-"bars": 1,
+"ret": 0.47,
+"r": 0.39,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.46,
-"mae": 0.0
+"mfe": 2.55,
+"mae": -0.61
 },
 "full_t1": {
 "done": false,
-"ret": 1.0,
-"r": 0.82,
-"bars": 1,
+"ret": 0.47,
+"r": 0.39,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.46,
-"mae": 0.0
+"mfe": 2.55,
+"mae": -0.61
 },
 "full_t2": {
 "done": false,
-"ret": 1.0,
-"r": 0.82,
-"bars": 1,
+"ret": 0.47,
+"r": 0.39,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.46,
-"mae": 0.0
+"mfe": 2.55,
+"mae": -0.61
 }
 },
 "safer": {
@@ -31956,33 +32121,33 @@
 "risk_pct": 2.08,
 "plan": {
 "done": false,
-"ret": 0.0,
-"r": 0.0,
-"bars": 0,
+"ret": -0.37,
+"r": -0.18,
+"bars": 3,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
-"mae": 0.0
+"mfe": 1.72,
+"mae": -1.46
 },
 "full_t1": {
 "done": false,
-"ret": 0.0,
-"r": 0.0,
-"bars": 0,
+"ret": -0.37,
+"r": -0.18,
+"bars": 3,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
-"mae": 0.0
+"mfe": 1.72,
+"mae": -1.46
 },
 "full_t2": {
 "done": false,
-"ret": 0.0,
-"r": 0.0,
-"bars": 0,
+"ret": -0.37,
+"r": -0.18,
+"bars": 3,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
-"mae": 0.0
+"mfe": 1.72,
+"mae": -1.46
 }
 }
 },
@@ -32044,32 +32209,32 @@
 "risk_pct": 2.33,
 "plan": {
 "done": false,
-"ret": 1.21,
-"r": 0.52,
-"bars": 1,
+"ret": 0.91,
+"r": 0.39,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.1,
+"mfe": 3.65,
 "mae": 0.0
 },
 "full_t1": {
 "done": false,
-"ret": 1.21,
-"r": 0.52,
-"bars": 1,
+"ret": 0.91,
+"r": 0.39,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.1,
+"mfe": 3.65,
 "mae": 0.0
 },
 "full_t2": {
 "done": false,
-"ret": 1.21,
-"r": 0.52,
-"bars": 1,
+"ret": 0.91,
+"r": 0.39,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.1,
+"mfe": 3.65,
 "mae": 0.0
 }
 },
@@ -32083,32 +32248,32 @@
 "risk_pct": 2.08,
 "plan": {
 "done": false,
-"ret": 1.47,
-"r": 0.71,
-"bars": 1,
+"ret": 1.17,
+"r": 0.56,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.36,
+"mfe": 3.92,
 "mae": 0.0
 },
 "full_t1": {
 "done": false,
-"ret": 1.47,
-"r": 0.71,
-"bars": 1,
+"ret": 1.17,
+"r": 0.56,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.36,
+"mfe": 3.92,
 "mae": 0.0
 },
 "full_t2": {
 "done": false,
-"ret": 1.47,
-"r": 0.71,
-"bars": 1,
+"ret": 1.17,
+"r": 0.56,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.36,
+"mfe": 3.92,
 "mae": 0.0
 }
 }
@@ -32168,32 +32333,32 @@
 "risk_pct": 2.81,
 "plan": {
 "done": false,
-"ret": 1.14,
-"r": 0.4,
-"bars": 1,
+"ret": 1.94,
+"r": 0.69,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.35,
+"mfe": 3.15,
 "mae": -2.5
 },
 "full_t1": {
 "done": false,
-"ret": 1.14,
-"r": 0.4,
-"bars": 1,
+"ret": 1.94,
+"r": 0.69,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.35,
+"mfe": 3.15,
 "mae": -2.5
 },
 "full_t2": {
 "done": false,
-"ret": 1.14,
-"r": 0.4,
-"bars": 1,
+"ret": 1.94,
+"r": 0.69,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.35,
+"mfe": 3.15,
 "mae": -2.5
 }
 },
@@ -32207,32 +32372,32 @@
 "risk_pct": 2.95,
 "plan": {
 "done": false,
-"ret": 0.99,
-"r": 0.34,
-"bars": 2,
+"ret": 1.79,
+"r": 0.6,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.2,
+"mfe": 3.0,
 "mae": -2.64
 },
 "full_t1": {
 "done": false,
-"ret": 0.99,
-"r": 0.34,
-"bars": 2,
+"ret": 1.79,
+"r": 0.6,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.2,
+"mfe": 3.0,
 "mae": -2.64
 },
 "full_t2": {
 "done": false,
-"ret": 0.99,
-"r": 0.34,
-"bars": 2,
+"ret": 1.79,
+"r": 0.6,
+"bars": 5,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.2,
+"mfe": 3.0,
 "mae": -2.64
 }
 }
@@ -32292,32 +32457,32 @@
 "risk_pct": 1.37,
 "plan": {
 "done": false,
-"ret": 1.87,
-"r": 1.37,
-"bars": 1,
+"ret": 1.61,
+"r": 1.18,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.04,
+"mfe": 3.43,
 "mae": 0.0
 },
 "full_t1": {
 "done": false,
-"ret": 1.87,
-"r": 1.37,
-"bars": 1,
+"ret": 1.61,
+"r": 1.18,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.04,
+"mfe": 3.43,
 "mae": 0.0
 },
 "full_t2": {
 "done": false,
-"ret": 1.87,
-"r": 1.37,
-"bars": 1,
+"ret": 1.61,
+"r": 1.18,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.04,
+"mfe": 3.43,
 "mae": 0.0
 }
 },
@@ -32331,33 +32496,33 @@
 "risk_pct": 3.13,
 "plan": {
 "done": false,
-"ret": 0.0,
-"r": 0.0,
-"bars": 0,
+"ret": -0.1,
+"r": -0.03,
+"bars": 3,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
-"mae": 0.0
+"mfe": 1.76,
+"mae": -0.71
 },
 "full_t1": {
 "done": false,
-"ret": 0.0,
-"r": 0.0,
-"bars": 0,
+"ret": -0.1,
+"r": -0.03,
+"bars": 3,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
-"mae": 0.0
+"mfe": 1.76,
+"mae": -0.71
 },
 "full_t2": {
 "done": false,
-"ret": 0.0,
-"r": 0.0,
-"bars": 0,
+"ret": -0.1,
+"r": -0.03,
+"bars": 3,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.0,
-"mae": 0.0
+"mfe": 1.76,
+"mae": -0.71
 }
 }
 },
@@ -32416,40 +32581,73 @@
 "risk_pct": 2.7,
 "plan": {
 "done": false,
-"ret": 0.85,
-"r": 0.32,
-"bars": 1,
+"ret": -0.66,
+"r": -0.24,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.18,
-"mae": -1.03
+"mfe": 3.35,
+"mae": -1.82
 },
 "full_t1": {
 "done": false,
-"ret": 0.85,
-"r": 0.32,
-"bars": 1,
+"ret": -0.66,
+"r": -0.24,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.18,
-"mae": -1.03
+"mfe": 3.35,
+"mae": -1.82
 },
 "full_t2": {
 "done": false,
-"ret": 0.85,
-"r": 0.32,
-"bars": 1,
+"ret": -0.66,
+"r": -0.24,
+"bars": 4,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.18,
-"mae": -1.03
+"mfe": 3.35,
+"mae": -1.82
 }
 },
 "safer": {
 "entry_rule": "break above the reversal bar (376.66) within 3 bars",
 "trigger": 376.66,
-"triggered": null,
-"why": "waiting for the trigger"
+"triggered": true,
+"entry": 376.66,
+"entry_date": "2026-12-02",
+"why": "entered on the break",
+"risk_pct": 5.41,
+"plan": {
+"done": false,
+"ret": -3.43,
+"r": -0.63,
+"bars": 1,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": -4.56
+},
+"full_t1": {
+"done": false,
+"ret": -3.43,
+"r": -0.63,
+"bars": 1,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": -4.56
+},
+"full_t2": {
+"done": false,
+"ret": -3.43,
+"r": -0.63,
+"bars": 1,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": -4.56
+}
 }
 },
 "last_seen": "2026-11-27T15:57-05:00",
@@ -32502,53 +32700,53 @@
 "close": {
 "entry_rule": "close of the signal bar",
 "triggered": true,
-"entry": 192.26,
+"entry": 191.23,
 "entry_date": "2026-11-27",
 "why": "entered at the close",
-"risk_pct": 1.06,
+"risk_pct": 1.6,
 "plan": {
 "done": false,
-"ret": 1.04,
-"r": 0.99,
+"ret": 2.88,
+"r": 1.8,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.22,
-"mae": -0.03
+"mfe": 4.05,
+"mae": -0.06
 },
 "full_t1": {
 "done": false,
-"ret": 1.04,
-"r": 0.99,
+"ret": 2.88,
+"r": 1.8,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.22,
-"mae": -0.03
+"mfe": 4.05,
+"mae": -0.06
 },
 "full_t2": {
 "done": false,
-"ret": 1.04,
-"r": 0.99,
+"ret": 2.88,
+"r": 1.8,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.22,
-"mae": -0.03
+"mfe": 4.05,
+"mae": -0.06
 }
 },
 "safer": {
-"entry_rule": "break below the reversal bar (185.95) within 3 bars",
-"trigger": 185.95,
+"entry_rule": "break below the reversal bar (184.95) within 3 bars",
+"trigger": 184.95,
 "triggered": true,
-"entry": 185.95,
+"entry": 184.95,
 "entry_date": "2026-11-20",
 "why": "entered on the break",
-"risk_pct": 4.49,
+"risk_pct": 5.05,
 "plan": {
 "done": false,
-"ret": -2.32,
-"r": -0.52,
+"ret": -0.42,
+"r": -0.08,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
@@ -32557,8 +32755,8 @@
 },
 "full_t1": {
 "done": false,
-"ret": -2.32,
-"r": -0.52,
+"ret": -0.42,
+"r": -0.08,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
@@ -32567,8 +32765,8 @@
 },
 "full_t2": {
 "done": false,
-"ret": -2.32,
-"r": -0.52,
+"ret": -0.42,
+"r": -0.08,
 "bars": 2,
 "exit": "open",
 "exit_date": null,
@@ -32632,33 +32830,33 @@
 "risk_pct": 1.08,
 "plan": {
 "done": false,
-"ret": 0.59,
-"r": 0.55,
+"ret": 0.45,
+"r": 0.42,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.24,
-"mae": -0.56
+"mfe": 1.66,
+"mae": -0.55
 },
 "full_t1": {
 "done": false,
-"ret": 0.59,
-"r": 0.55,
+"ret": 0.45,
+"r": 0.42,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.24,
-"mae": -0.56
+"mfe": 1.66,
+"mae": -0.55
 },
 "full_t2": {
 "done": false,
-"ret": 0.59,
-"r": 0.55,
+"ret": 0.45,
+"r": 0.42,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 1.24,
-"mae": -0.56
+"mfe": 1.66,
+"mae": -0.55
 }
 },
 "safer": {
@@ -32723,32 +32921,32 @@
 "risk_pct": 0.83,
 "plan": {
 "done": false,
-"ret": 0.06,
-"r": 0.07,
+"ret": 0.15,
+"r": 0.19,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.4,
+"mfe": 0.43,
 "mae": -0.11
 },
 "full_t1": {
 "done": false,
-"ret": 0.06,
-"r": 0.07,
+"ret": 0.15,
+"r": 0.19,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.4,
+"mfe": 0.43,
 "mae": -0.11
 },
 "full_t2": {
 "done": false,
-"ret": 0.06,
-"r": 0.07,
+"ret": 0.15,
+"r": 0.19,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.4,
+"mfe": 0.43,
 "mae": -0.11
 }
 },
@@ -32814,33 +33012,33 @@
 "risk_pct": 2.8,
 "plan": {
 "done": false,
-"ret": 0.65,
-"r": 0.23,
+"ret": -1.06,
+"r": -0.38,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.97,
-"mae": -0.48
+"mfe": 1.56,
+"mae": -1.22
 },
 "full_t1": {
 "done": false,
-"ret": 0.65,
-"r": 0.23,
+"ret": -1.06,
+"r": -0.38,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.97,
-"mae": -0.48
+"mfe": 1.56,
+"mae": -1.22
 },
 "full_t2": {
 "done": false,
-"ret": 0.65,
-"r": 0.23,
+"ret": -1.06,
+"r": -0.38,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 0.97,
-"mae": -0.48
+"mfe": 1.56,
+"mae": -1.22
 }
 },
 "safer": {
@@ -32908,32 +33106,32 @@
 "risk_pct": 2.79,
 "plan": {
 "done": false,
-"ret": 1.68,
-"r": 0.6,
+"ret": 4.24,
+"r": 1.52,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.36,
+"mfe": 5.21,
 "mae": -0.99
 },
 "full_t1": {
-"done": false,
-"ret": 1.68,
-"r": 0.6,
+"done": true,
+"ret": 5.0,
+"r": 1.79,
 "bars": 1,
-"exit": "open",
-"exit_date": null,
-"mfe": 2.36,
+"exit": "T1",
+"exit_date": "2026-12-04",
+"mfe": 5.21,
 "mae": -0.99
 },
 "full_t2": {
 "done": false,
-"ret": 1.68,
-"r": 0.6,
+"ret": 3.47,
+"r": 1.24,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 2.36,
+"mfe": 5.21,
 "mae": -0.99
 }
 },
@@ -33002,40 +33200,73 @@
 "risk_pct": 4.05,
 "plan": {
 "done": false,
-"ret": 2.46,
-"r": 0.61,
+"ret": 5.66,
+"r": 1.4,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 3.17,
+"mfe": 7.5,
 "mae": 0.0
 },
 "full_t1": {
-"done": false,
-"ret": 2.46,
-"r": 0.61,
+"done": true,
+"ret": 5.0,
+"r": 1.23,
 "bars": 1,
-"exit": "open",
-"exit_date": null,
-"mfe": 3.17,
+"exit": "T1",
+"exit_date": "2026-12-04",
+"mfe": 7.5,
 "mae": 0.0
 },
 "full_t2": {
 "done": false,
-"ret": 2.46,
-"r": 0.61,
+"ret": 6.31,
+"r": 1.56,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 3.17,
+"mfe": 7.5,
 "mae": 0.0
 }
 },
 "safer": {
 "entry_rule": "break below the reversal bar (37.28) within 3 bars",
 "trigger": 37.28,
-"triggered": null,
-"why": "waiting for the trigger"
+"triggered": true,
+"entry": 37.28,
+"entry_date": "2026-12-04",
+"why": "entered on the break",
+"risk_pct": 11.67,
+"plan": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+},
+"full_t1": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+},
+"full_t2": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+}
 }
 },
 "last_seen": "2026-11-27T15:57-05:00",
@@ -33093,40 +33324,73 @@
 "risk_pct": 1.78,
 "plan": {
 "done": false,
-"ret": 1.51,
-"r": 0.85,
+"ret": 5.2,
+"r": 2.92,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 3.29,
+"mfe": 6.07,
 "mae": 0.0
 },
 "full_t1": {
-"done": false,
-"ret": 1.51,
-"r": 0.85,
+"done": true,
+"ret": 5.0,
+"r": 2.81,
 "bars": 1,
-"exit": "open",
-"exit_date": null,
-"mfe": 3.29,
+"exit": "T1",
+"exit_date": "2026-12-04",
+"mfe": 6.07,
 "mae": 0.0
 },
 "full_t2": {
 "done": false,
-"ret": 1.51,
-"r": 0.85,
+"ret": 5.4,
+"r": 3.03,
 "bars": 1,
 "exit": "open",
 "exit_date": null,
-"mfe": 3.29,
+"mfe": 6.07,
 "mae": 0.0
 }
 },
 "safer": {
 "entry_rule": "break below the reversal bar (125.84) within 3 bars",
 "trigger": 125.84,
-"triggered": null,
-"why": "waiting for the trigger"
+"triggered": true,
+"entry": 125.84,
+"entry_date": "2026-12-04",
+"why": "entered on the break",
+"risk_pct": 7.68,
+"plan": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+},
+"full_t1": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+},
+"full_t2": {
+"done": false,
+"ret": 0.0,
+"r": 0.0,
+"bars": 0,
+"exit": "open",
+"exit_date": null,
+"mfe": 0.0,
+"mae": 0.0
+}
 }
 },
 "last_seen": "2026-11-27T15:57-05:00",
@@ -33177,8 +33441,53 @@
 "earnings_next": "2027-02-23",
 "earnings_blackout": false,
 "earnings_days": 61,
-"status": "pending",
-"outcome": {},
+"status": "closed",
+"outcome": {
+"close": {
+"entry_rule": "close of the signal bar",
+"triggered": true,
+"entry": 94.74,
+"entry_date": "2026-11-30",
+"why": "entered at the close",
+"risk_pct": 1.13,
+"plan": {
+"done": true,
+"ret": -1.13,
+"r": -1.0,
+"bars": 1,
+"exit": "stop",
+"exit_date": "2026-12-01",
+"mfe": 0.54,
+"mae": -2.03
+},
+"full_t1": {
+"done": true,
+"ret": -1.13,
+"r": -1.0,
+"bars": 1,
+"exit": "stop",
+"exit_date": "2026-12-01",
+"mfe": 0.54,
+"mae": -2.03
+},
+"full_t2": {
+"done": true,
+"ret": -1.13,
+"r": -1.0,
+"bars": 1,
+"exit": "stop",
+"exit_date": "2026-12-01",
+"mfe": 0.54,
+"mae": -2.03
+}
+},
+"safer": {
+"entry_rule": "break above the reversal bar (95.48) within 3 bars",
+"trigger": 95.48,
+"triggered": false,
+"why": "cancelled: the stop was hit before the trigger"
+}
+},
 "last_seen": "2026-11-30T15:50-05:00",
 "valid_at_last_scan": true,
 "last_reason": ""
@@ -33224,8 +33533,86 @@
 "earnings_next": "2027-02-18",
 "earnings_blackout": false,
 "earnings_days": 58,
-"status": "pending",
-"outcome": {},
+"status": "closed",
+"outcome": {
+"close": {
+"entry_rule": "close of the signal bar",
+"triggered": true,
+"entry": 370.77,
+"entry_date": "2026-11-30",
+"why": "entered at the close",
+"risk_pct": 2.58,
+"plan": {
+"done": true,
+"ret": -2.65,
+"r": -1.03,
+"bars": 3,
+"exit": "stop",
+"exit_date": "2026-12-03",
+"mfe": 2.07,
+"mae": -3.04
+},
+"full_t1": {
+"done": true,
+"ret": -2.65,
+"r": -1.03,
+"bars": 3,
+"exit": "stop",
+"exit_date": "2026-12-03",
+"mfe": 2.07,
+"mae": -3.04
+},
+"full_t2": {
+"done": true,
+"ret": -2.65,
+"r": -1.03,
+"bars": 3,
+"exit": "stop",
+"exit_date": "2026-12-03",
+"mfe": 2.07,
+"mae": -3.04
+}
+},
+"safer": {
+"entry_rule": "break above the reversal bar (371.09) within 3 bars",
+"trigger": 371.09,
+"triggered": true,
+"entry": 374.43,
+"entry_date": "2026-12-01",
+"why": "entered on the break",
+"risk_pct": 3.53,
+"plan": {
+"done": true,
+"ret": -3.6,
+"r": -1.02,
+"bars": 2,
+"exit": "stop",
+"exit_date": "2026-12-03",
+"mfe": 1.07,
+"mae": -3.99
+},
+"full_t1": {
+"done": true,
+"ret": -3.6,
+"r": -1.02,
+"bars": 2,
+"exit": "stop",
+"exit_date": "2026-12-03",
+"mfe": 1.07,
+"mae": -3.99
+},
+"full_t2": {
+"done": true,
+"ret": -3.6,
+"r": -1.02,
+"bars": 2,
+"exit": "stop",
+"exit_date": "2026-12-03",
+"mfe": 1.07,
+"mae": -3.99
+}
+}
+},
 "last_seen": "2026-11-30T15:50-05:00",
 "valid_at_last_scan": true,
 "last_reason": ""
@@ -33285,8 +33672,8 @@
 "risk_pct": 1.5,
 "plan": {
 "done": false,
-"ret": 3.51,
-"r": 2.34,
+"ret": 3.03,
+"r": 2.02,
 "bars": 2,
 "exit": "open",
 "exit_date": "2026-12-03",
@@ -33297,43 +33684,43 @@
 },
 "variants": {
 "s0t0": {
-"r": 2.34,
-"ret": 3.51,
+"r": 2.02,
+"ret": 3.03,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s0t1": {
-"r": 1.94,
-"ret": 2.91,
+"r": 1.86,
+"ret": 2.8,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s1t0": {
-"r": 1.44,
-"ret": 3.51,
+"r": 1.24,
+"ret": 3.03,
 "done": false,
 "exit": "open",
 "risk": 2.43
 },
 "s1t1": {
-"r": 1.2,
-"ret": 2.91,
+"r": 1.15,
+"ret": 2.8,
 "done": false,
 "exit": "open",
 "risk": 2.43
 },
 "s2t0": {
-"r": 2.34,
-"ret": 3.51,
+"r": 2.02,
+"ret": 3.03,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s2t1": {
-"r": 1.94,
-"ret": 2.91,
+"r": 1.86,
+"ret": 2.8,
 "done": false,
 "exit": "open",
 "risk": 1.5
@@ -33400,8 +33787,8 @@
 "risk_pct": 1.5,
 "plan": {
 "done": false,
-"ret": 2.51,
-"r": 1.67,
+"ret": 2.29,
+"r": 1.53,
 "bars": 2,
 "exit": "open",
 "exit_date": "2026-12-03",
@@ -33412,43 +33799,43 @@
 },
 "variants": {
 "s0t0": {
-"r": 1.67,
-"ret": 2.51,
+"r": 1.53,
+"ret": 2.29,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s0t1": {
-"r": 1.8,
-"ret": 2.7,
+"r": 1.73,
+"ret": 2.6,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s1t0": {
-"r": 0.94,
-"ret": 2.51,
+"r": 0.86,
+"ret": 2.29,
 "done": false,
 "exit": "open",
 "risk": 2.66
 },
 "s1t1": {
-"r": 1.02,
-"ret": 2.7,
+"r": 0.98,
+"ret": 2.6,
 "done": false,
 "exit": "open",
 "risk": 2.66
 },
 "s2t0": {
-"r": 1.67,
-"ret": 2.51,
+"r": 1.53,
+"ret": 2.29,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s2t1": {
-"r": 1.8,
-"ret": 2.7,
+"r": 1.73,
+"ret": 2.6,
 "done": false,
 "exit": "open",
 "risk": 1.5
@@ -33630,8 +34017,8 @@
 "risk_pct": 1.5,
 "plan": {
 "done": false,
-"ret": 0.43,
-"r": 0.29,
+"ret": 0.08,
+"r": 0.05,
 "bars": 2,
 "exit": "open",
 "exit_date": "2026-12-03",
@@ -33642,43 +34029,43 @@
 },
 "variants": {
 "s0t0": {
-"r": 0.29,
-"ret": 0.43,
+"r": 0.05,
+"ret": 0.08,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s0t1": {
-"r": 0.29,
-"ret": 0.43,
+"r": 0.05,
+"ret": 0.08,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s1t0": {
-"r": 0.2,
-"ret": 0.43,
+"r": 0.04,
+"ret": 0.08,
 "done": false,
 "exit": "open",
 "risk": 2.14
 },
 "s1t1": {
-"r": 0.2,
-"ret": 0.43,
+"r": 0.04,
+"ret": 0.08,
 "done": false,
 "exit": "open",
 "risk": 2.14
 },
 "s2t0": {
-"r": 0.29,
-"ret": 0.43,
+"r": 0.05,
+"ret": 0.08,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s2t1": {
-"r": 0.29,
-"ret": 0.43,
+"r": 0.05,
+"ret": 0.08,
 "done": false,
 "exit": "open",
 "risk": 1.5
@@ -33734,7 +34121,7 @@
 "idea": "SELL ~692.19 at 10:15: 5-min swept fib 38.2% retrace 692.60 (low of the run 696.01) and reclaimed it; stop 702.57 (1.5% risk). Watch only (shorts are paused).",
 "valid_at_last_scan": true,
 "last_reason": "",
-"status": "open",
+"status": "closed",
 "outcome": {
 "bot_5m_watch": {
 "entry_rule": "intraday at 10:15 ET",
@@ -33744,58 +34131,58 @@
 "why": "entered at 10:15",
 "risk_pct": 1.5,
 "plan": {
-"done": false,
-"ret": -0.77,
-"r": -0.51,
+"done": true,
+"ret": -1.5,
+"r": -1.0,
 "bars": 2,
-"exit": "open",
+"exit": "stop",
 "exit_date": "2026-12-03",
 "added": false,
 "targets_hit": 0,
 "mfe": 1.11,
-"mae": -0.97
+"mae": -1.99
 },
 "variants": {
 "s0t0": {
-"r": -0.51,
-"ret": -0.77,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -1.5,
+"done": true,
+"exit": "stop",
 "risk": 1.5
 },
 "s0t1": {
-"r": -0.51,
-"ret": -0.77,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -1.5,
+"done": true,
+"exit": "stop",
 "risk": 1.5
 },
 "s1t0": {
-"r": -0.24,
-"ret": -0.77,
+"r": -0.13,
+"ret": -0.41,
 "done": false,
 "exit": "open",
 "risk": 3.24
 },
 "s1t1": {
-"r": -0.24,
-"ret": -0.77,
+"r": -0.13,
+"ret": -0.41,
 "done": false,
 "exit": "open",
 "risk": 3.24
 },
 "s2t0": {
-"r": -0.51,
-"ret": -0.77,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -1.5,
+"done": true,
+"exit": "stop",
 "risk": 1.5
 },
 "s2t1": {
-"r": -0.51,
-"ret": -0.77,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -1.5,
+"done": true,
+"exit": "stop",
 "risk": 1.5
 }
 }
@@ -34197,8 +34584,8 @@
 "risk_pct": 1.5,
 "plan": {
 "done": false,
-"ret": -0.3,
-"r": -0.2,
+"ret": 0.37,
+"r": 0.25,
 "bars": 2,
 "exit": "open",
 "exit_date": "2026-12-03",
@@ -34209,43 +34596,43 @@
 },
 "variants": {
 "s0t0": {
-"r": -0.2,
-"ret": -0.3,
+"r": 0.25,
+"ret": 0.37,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s0t1": {
-"r": -0.2,
-"ret": -0.3,
+"r": 0.25,
+"ret": 0.37,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s1t0": {
-"r": -0.1,
-"ret": -0.3,
+"r": 0.12,
+"ret": 0.37,
 "done": false,
 "exit": "open",
 "risk": 3.06
 },
 "s1t1": {
-"r": -0.1,
-"ret": -0.3,
+"r": 0.12,
+"ret": 0.37,
 "done": false,
 "exit": "open",
 "risk": 3.06
 },
 "s2t0": {
-"r": -0.2,
-"ret": -0.3,
+"r": 0.25,
+"ret": 0.37,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s2t1": {
-"r": -0.2,
-"ret": -0.3,
+"r": 0.25,
+"ret": 0.37,
 "done": false,
 "exit": "open",
 "risk": 1.5
@@ -34427,8 +34814,8 @@
 "risk_pct": 1.76,
 "plan": {
 "done": false,
-"ret": 2.34,
-"r": 1.33,
+"ret": 2.65,
+"r": 1.51,
 "bars": 2,
 "exit": "open",
 "exit_date": "2026-12-03",
@@ -34439,43 +34826,43 @@
 },
 "variants": {
 "s0t0": {
-"r": 1.33,
-"ret": 2.34,
+"r": 1.51,
+"ret": 2.65,
 "done": false,
 "exit": "open",
 "risk": 1.76
 },
 "s0t1": {
-"r": 1.33,
-"ret": 2.34,
+"r": 1.51,
+"ret": 2.65,
 "done": false,
 "exit": "open",
 "risk": 1.76
 },
 "s1t0": {
-"r": 0.71,
-"ret": 2.34,
+"r": 0.81,
+"ret": 2.65,
 "done": false,
 "exit": "open",
 "risk": 3.29
 },
 "s1t1": {
-"r": 0.71,
-"ret": 2.34,
+"r": 0.81,
+"ret": 2.65,
 "done": false,
 "exit": "open",
 "risk": 3.29
 },
 "s2t0": {
-"r": 1.33,
-"ret": 2.34,
+"r": 1.51,
+"ret": 2.65,
 "done": false,
 "exit": "open",
 "risk": 1.76
 },
 "s2t1": {
-"r": 1.33,
-"ret": 2.34,
+"r": 1.51,
+"ret": 2.65,
 "done": false,
 "exit": "open",
 "risk": 1.76
@@ -34542,55 +34929,55 @@
 "risk_pct": 1.74,
 "plan": {
 "done": false,
-"ret": 2.35,
-"r": 1.35,
+"ret": 1.99,
+"r": 1.14,
 "bars": 2,
 "exit": "open",
 "exit_date": "2026-12-03",
 "added": false,
 "targets_hit": 0,
-"mfe": 2.52,
+"mfe": 2.83,
 "mae": -0.84
 },
 "variants": {
 "s0t0": {
-"r": 1.35,
-"ret": 2.35,
+"r": 1.14,
+"ret": 1.99,
 "done": false,
 "exit": "open",
 "risk": 1.74
 },
 "s0t1": {
-"r": 1.35,
-"ret": 2.35,
+"r": 1.14,
+"ret": 1.99,
 "done": false,
 "exit": "open",
 "risk": 1.74
 },
 "s1t0": {
-"r": 0.78,
-"ret": 2.35,
+"r": 0.66,
+"ret": 1.99,
 "done": false,
 "exit": "open",
 "risk": 3.02
 },
 "s1t1": {
-"r": 0.78,
-"ret": 2.35,
+"r": 0.66,
+"ret": 1.99,
 "done": false,
 "exit": "open",
 "risk": 3.02
 },
 "s2t0": {
-"r": 1.35,
-"ret": 2.35,
+"r": 1.14,
+"ret": 1.99,
 "done": false,
 "exit": "open",
 "risk": 1.74
 },
 "s2t1": {
-"r": 1.35,
-"ret": 2.35,
+"r": 1.14,
+"ret": 1.99,
 "done": false,
 "exit": "open",
 "risk": 1.74
@@ -34657,8 +35044,8 @@
 "risk_pct": 1.5,
 "plan": {
 "done": false,
-"ret": 1.64,
-"r": 1.09,
+"ret": 1.37,
+"r": 0.91,
 "bars": 2,
 "exit": "open",
 "exit_date": "2026-12-03",
@@ -34669,43 +35056,43 @@
 },
 "variants": {
 "s0t0": {
-"r": 1.09,
-"ret": 1.64,
+"r": 0.91,
+"ret": 1.37,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s0t1": {
-"r": 1.09,
-"ret": 1.64,
+"r": 0.91,
+"ret": 1.37,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s1t0": {
-"r": 0.66,
-"ret": 1.64,
+"r": 0.55,
+"ret": 1.37,
 "done": false,
 "exit": "open",
 "risk": 2.48
 },
 "s1t1": {
-"r": 0.66,
-"ret": 1.64,
+"r": 0.55,
+"ret": 1.37,
 "done": false,
 "exit": "open",
 "risk": 2.48
 },
 "s2t0": {
-"r": 1.09,
-"ret": 1.64,
+"r": 0.91,
+"ret": 1.37,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s2t1": {
-"r": 1.09,
-"ret": 1.64,
+"r": 0.91,
+"ret": 1.37,
 "done": false,
 "exit": "open",
 "risk": 1.5
@@ -34772,55 +35159,55 @@
 "risk_pct": 1.56,
 "plan": {
 "done": false,
-"ret": 3.68,
-"r": 2.36,
+"ret": 1.72,
+"r": 1.1,
 "bars": 2,
 "exit": "open",
 "exit_date": "2026-12-03",
 "added": false,
 "targets_hit": 0,
-"mfe": 3.79,
+"mfe": 3.85,
 "mae": -0.79
 },
 "variants": {
 "s0t0": {
-"r": 2.36,
-"ret": 3.68,
+"r": 1.1,
+"ret": 1.72,
 "done": false,
 "exit": "open",
 "risk": 1.56
 },
 "s0t1": {
-"r": 2.29,
-"ret": 3.57,
+"r": 1.66,
+"ret": 2.59,
 "done": false,
 "exit": "open",
 "risk": 1.56
 },
 "s1t0": {
-"r": 1.25,
-"ret": 3.68,
+"r": 0.58,
+"ret": 1.72,
 "done": false,
 "exit": "open",
 "risk": 2.94
 },
 "s1t1": {
-"r": 1.21,
-"ret": 3.57,
+"r": 0.88,
+"ret": 2.59,
 "done": false,
 "exit": "open",
 "risk": 2.94
 },
 "s2t0": {
-"r": 2.36,
-"ret": 3.68,
+"r": 1.1,
+"ret": 1.72,
 "done": false,
 "exit": "open",
 "risk": 1.56
 },
 "s2t1": {
-"r": 2.29,
-"ret": 3.57,
+"r": 1.66,
+"ret": 2.59,
 "done": false,
 "exit": "open",
 "risk": 1.56
@@ -34991,7 +35378,7 @@
 "idea": "SELL ~376.98 at 09:45: 5-min swept major swing high 379.03 (low of the run 382.33) and reclaimed it; stop 385.72 (2.3% risk). Watch only (shorts are paused).",
 "valid_at_last_scan": true,
 "last_reason": "",
-"status": "open",
+"status": "closed",
 "outcome": {
 "bot_5m_watch": {
 "entry_rule": "intraday at 09:45 ET",
@@ -35001,30 +35388,30 @@
 "why": "entered at 09:45",
 "risk_pct": 2.32,
 "plan": {
-"done": false,
-"ret": 0.18,
-"r": 0.08,
+"done": true,
+"ret": -2.32,
+"r": -1.0,
 "bars": 1,
-"exit": "open",
+"exit": "stop",
 "exit_date": "2026-12-03",
 "added": false,
 "targets_hit": 0,
 "mfe": 1.82,
-"mae": -0.61
+"mae": -2.79
 },
 "variants": {
 "s0t0": {
-"r": 0.08,
-"ret": 0.18,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -2.32,
+"done": true,
+"exit": "stop",
 "risk": 2.32
 },
 "s0t1": {
-"r": 0.08,
-"ret": 0.18,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -2.32,
+"done": true,
+"exit": "stop",
 "risk": 2.32
 },
 "s1t0": {
@@ -35034,17 +35421,17 @@
 "skip": true
 },
 "s2t0": {
-"r": 0.08,
-"ret": 0.18,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -2.32,
+"done": true,
+"exit": "stop",
 "risk": 2.32
 },
 "s2t1": {
-"r": 0.08,
-"ret": 0.18,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -2.32,
+"done": true,
+"exit": "stop",
 "risk": 2.32
 }
 }
@@ -35098,7 +35485,7 @@
 "idea": "SELL ~152.39 at 10:40: 5-min swept trendline (falling resistance) 152.47 (low of the run 153.50) and reclaimed it; stop 154.68 (1.5% risk). Watch only (shorts are paused).",
 "valid_at_last_scan": true,
 "last_reason": "",
-"status": "open",
+"status": "closed",
 "outcome": {
 "bot_5m_watch": {
 "entry_rule": "intraday at 10:40 ET",
@@ -35108,58 +35495,58 @@
 "why": "entered at 10:40",
 "risk_pct": 1.5,
 "plan": {
-"done": false,
-"ret": -0.29,
-"r": -0.19,
+"done": true,
+"ret": -1.5,
+"r": -1.0,
 "bars": 1,
-"exit": "open",
+"exit": "stop",
 "exit_date": "2026-12-03",
 "added": false,
 "targets_hit": 0,
 "mfe": 0.01,
-"mae": -0.49
+"mae": -2.96
 },
 "variants": {
 "s0t0": {
-"r": -0.19,
-"ret": -0.29,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -1.5,
+"done": true,
+"exit": "stop",
 "risk": 1.5
 },
 "s0t1": {
-"r": -0.19,
-"ret": -0.29,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -1.5,
+"done": true,
+"exit": "stop",
 "risk": 1.5
 },
 "s1t0": {
-"r": -0.07,
-"ret": -0.29,
+"r": -0.13,
+"ret": -0.53,
 "done": false,
 "exit": "open",
 "risk": 4.21
 },
 "s1t1": {
-"r": -0.07,
-"ret": -0.29,
+"r": -0.13,
+"ret": -0.53,
 "done": false,
 "exit": "open",
 "risk": 4.21
 },
 "s2t0": {
-"r": -0.19,
-"ret": -0.29,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -1.5,
+"done": true,
+"exit": "stop",
 "risk": 1.5
 },
 "s2t1": {
-"r": -0.19,
-"ret": -0.29,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -1.5,
+"done": true,
+"exit": "stop",
 "risk": 1.5
 }
 }
@@ -35339,8 +35726,8 @@
 "risk_pct": 2.2,
 "plan": {
 "done": false,
-"ret": 1.6,
-"r": 0.73,
+"ret": 1.54,
+"r": 0.7,
 "bars": 1,
 "exit": "open",
 "exit_date": "2026-12-03",
@@ -35351,15 +35738,15 @@
 },
 "variants": {
 "s0t0": {
-"r": 0.73,
-"ret": 1.6,
+"r": 0.7,
+"ret": 1.54,
 "done": false,
 "exit": "open",
 "risk": 2.2
 },
 "s0t1": {
-"r": 0.73,
-"ret": 1.6,
+"r": 0.7,
+"ret": 1.54,
 "done": false,
 "exit": "open",
 "risk": 2.2
@@ -35371,15 +35758,15 @@
 "skip": true
 },
 "s2t0": {
-"r": 0.73,
-"ret": 1.6,
+"r": 0.7,
+"ret": 1.54,
 "done": false,
 "exit": "open",
 "risk": 2.2
 },
 "s2t1": {
-"r": 0.73,
-"ret": 1.6,
+"r": 0.7,
+"ret": 1.54,
 "done": false,
 "exit": "open",
 "risk": 2.2
@@ -35497,5 +35884,958 @@
 "paper": false,
 "watch": true,
 "live": true
+},
+{
+"key": "WMB|daily|bearish|2026-12-03",
+"id": "WMB-daily-2026-12-03-bear",
+"ticker": "WMB",
+"timeframe": "daily",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T15:08-05:00",
+"stage": "forming",
+"stages_seen": [
+"forming"
+],
+"scan_price": 74.14,
+"stop": 75.08,
+"score": 5.83,
+"count": 7,
+"moved_pct": 0.96,
+"tail_pct": 0.4,
+"efficiency": 1.0,
+"move_atr": 5.0,
+"rsi": 65.2,
+"keys": [
+"stage_forming",
+"count",
+"liq_equal_highs",
+"liq_equal_highs",
+"sweep"
+],
+"factors": [
+"Doji forming at the extreme",
+"Time count 7: up bars since the last real down bar",
+"Liquidity swept Equal highs (double top) @ 74.65",
+"Liquidity tagged Equal highs (double top) @ 75.87"
+],
+"idea": "Expecting DOWN: 7-bar rally at equal highs (double top) 74.65; topping tail forming now.",
+"levels": [
+74.65,
+75.869
+],
+"earnings_next": "2027-02-09",
+"earnings_blackout": false,
+"earnings_days": 48,
+"status": "pending",
+"outcome": {},
+"last_seen": "2026-12-03T15:08-05:00",
+"valid_at_last_scan": true,
+"last_reason": ""
+},
+{
+"key": "NEM|daily|bearish|2026-12-03",
+"id": "NEM-daily-2026-12-03-bear",
+"ticker": "NEM",
+"timeframe": "daily",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T15:08-05:00",
+"stage": "forming",
+"stages_seen": [
+"forming"
+],
+"scan_price": 111.28,
+"stop": 114.42,
+"score": 5.17,
+"count": 7,
+"moved_pct": 2.34,
+"tail_pct": 0.54,
+"efficiency": 0.75,
+"move_atr": 4.3,
+"rsi": 53.0,
+"keys": [
+"stage_forming",
+"count",
+"liq_equal_highs",
+"liq_high-volume_node",
+"sweep"
+],
+"factors": [
+"Topping tail forming at the high (tail 54% of range)",
+"Time count 7: up bars since the last real down bar",
+"Liquidity swept Equal highs (double top) @ 111.65",
+"Liquidity tagged High-volume node @ 115.47"
+],
+"idea": "Expecting DOWN: 7-bar rally at equal highs (double top) 111.65; topping tail forming now.",
+"levels": [
+111.655,
+115.4668
+],
+"earnings_next": "2027-02-18",
+"earnings_blackout": false,
+"earnings_days": 55,
+"status": "pending",
+"outcome": {},
+"last_seen": "2026-12-03T15:08-05:00",
+"valid_at_last_scan": true,
+"last_reason": ""
+},
+{
+"key": "EME|daily|bearish|2026-12-03",
+"id": "EME-daily-2026-12-03-bear",
+"ticker": "EME",
+"timeframe": "daily",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T15:08-05:00",
+"stage": "forming",
+"stages_seen": [
+"forming"
+],
+"scan_price": 695.06,
+"stop": 708.83,
+"score": 4.83,
+"count": 7,
+"moved_pct": 1.54,
+"tail_pct": 0.69,
+"efficiency": 0.67,
+"move_atr": 4.4,
+"rsi": 57.2,
+"keys": [
+"stage_forming",
+"count",
+"liq_prior_month's_high",
+"liq_fib_38.2%_retrace"
+],
+"factors": [
+"Topping tail forming at the high (tail 69% of range)",
+"Time count 7: up bars since the last real down bar",
+"Liquidity tagged Prior month's high @ 707.51",
+"Liquidity tagged Fib 38.2% retrace @ 692.60"
+],
+"idea": "Expecting DOWN: 7-bar rally at prior month's high 707.51; topping tail forming now.",
+"levels": [
+707.51,
+692.5968
+],
+"earnings_next": "2027-02-25",
+"earnings_blackout": false,
+"earnings_days": 60,
+"status": "pending",
+"outcome": {},
+"last_seen": "2026-12-03T15:08-05:00",
+"valid_at_last_scan": true,
+"last_reason": ""
+},
+{
+"key": "GEN|daily|bearish|2026-12-03",
+"id": "GEN-daily-2026-12-03-bear",
+"ticker": "GEN",
+"timeframe": "daily",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T15:08-05:00",
+"stage": "forming",
+"stages_seen": [
+"forming"
+],
+"scan_price": 31.05,
+"stop": 31.93,
+"score": 4.83,
+"count": 7,
+"moved_pct": 2.44,
+"tail_pct": 0.52,
+"efficiency": 0.67,
+"move_atr": 9.2,
+"rsi": 61.5,
+"keys": [
+"stage_forming",
+"count",
+"liq_equal_highs",
+"sweep"
+],
+"factors": [
+"Topping tail forming at the high (tail 52% of range)",
+"Time count 7: up bars since the last real down bar",
+"Liquidity swept Equal highs (double top) @ 31.52"
+],
+"idea": "Expecting DOWN: 7-bar rally at equal highs (double top) 31.52; topping tail forming now.",
+"levels": [
+31.5199
+],
+"earnings_next": "2027-02-04",
+"earnings_blackout": false,
+"earnings_days": 45,
+"status": "pending",
+"outcome": {},
+"last_seen": "2026-12-03T15:08-05:00",
+"valid_at_last_scan": true,
+"last_reason": ""
+},
+{
+"key": "PWR|daily|bearish|2026-12-03",
+"id": "PWR-daily-2026-12-03-bear",
+"ticker": "PWR",
+"timeframe": "daily",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T15:08-05:00",
+"stage": "forming",
+"stages_seen": [
+"forming"
+],
+"scan_price": 689.34,
+"stop": 704.91,
+"score": 4.5,
+"count": 7,
+"moved_pct": 1.71,
+"tail_pct": 0.52,
+"efficiency": 0.58,
+"move_atr": 5.6,
+"rsi": 62.8,
+"keys": [
+"stage_forming",
+"count",
+"liq_equal_highs"
+],
+"factors": [
+"Topping tail forming at the high (tail 52% of range)",
+"Time count 7: up bars since the last real down bar",
+"Liquidity tagged Equal highs (double top) @ 707.94"
+],
+"idea": "Expecting DOWN: 7-bar rally at equal highs (double top) 707.94; topping tail forming now.",
+"levels": [
+707.9388
+],
+"earnings_next": "2027-02-18",
+"earnings_blackout": false,
+"earnings_days": 55,
+"status": "pending",
+"outcome": {},
+"last_seen": "2026-12-03T15:08-05:00",
+"valid_at_last_scan": true,
+"last_reason": ""
+},
+{
+"key": "TSLA|daily|bearish|2026-12-03",
+"id": "TSLA-daily-2026-12-03-bear",
+"ticker": "TSLA",
+"timeframe": "daily",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T15:08-05:00",
+"stage": "forming",
+"stages_seen": [
+"forming"
+],
+"scan_price": 423.85,
+"stop": 432.3,
+"score": 4.5,
+"count": 7,
+"moved_pct": 1.54,
+"tail_pct": 0.54,
+"efficiency": 0.88,
+"move_atr": 5.1,
+"rsi": 62.3,
+"keys": [
+"stage_forming",
+"count",
+"liq_equal_highs"
+],
+"factors": [
+"Topping tail forming at the high (tail 54% of range)",
+"Time count 7: up bars since the last real down bar",
+"Liquidity tagged Equal highs (double top) @ 432.86"
+],
+"idea": "Expecting DOWN: 7-bar rally at equal highs (double top) 432.86; topping tail forming now.",
+"levels": [
+432.86
+],
+"earnings_next": "2027-01-27",
+"earnings_blackout": false,
+"earnings_days": 39,
+"status": "pending",
+"outcome": {},
+"last_seen": "2026-12-03T15:08-05:00",
+"valid_at_last_scan": true,
+"last_reason": ""
+},
+{
+"key": "CRL|daily|bearish|2026-12-03",
+"id": "CRL-daily-2026-12-03-bear",
+"ticker": "CRL",
+"timeframe": "daily",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T15:08-05:00",
+"stage": "forming",
+"stages_seen": [
+"forming"
+],
+"scan_price": 358.23,
+"stop": 370.39,
+"score": 4.17,
+"count": 7,
+"moved_pct": 2.87,
+"tail_pct": 0.7,
+"efficiency": 0.75,
+"move_atr": 3.7,
+"rsi": 59.6,
+"keys": [
+"stage_forming",
+"count",
+"liq_prior_month's_high"
+],
+"factors": [
+"Topping tail forming at the high (tail 70% of range)",
+"Time count 7: up bars since the last real down bar",
+"Liquidity tagged Prior month's high @ 369.61"
+],
+"idea": "Expecting DOWN: 7-bar rally at prior month's high 369.61; topping tail forming now.",
+"levels": [
+369.61
+],
+"earnings_next": "2027-02-17",
+"earnings_blackout": false,
+"earnings_days": 54,
+"status": "pending",
+"outcome": {},
+"last_seen": "2026-12-03T15:08-05:00",
+"valid_at_last_scan": true,
+"last_reason": ""
+},
+{
+"key": "ARES|daily|bearish|2026-12-02",
+"id": "ARES-daily-2026-12-02-bear",
+"ticker": "ARES",
+"timeframe": "daily",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-02",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T15:08-05:00",
+"stage": "day2",
+"stages_seen": [
+"day2"
+],
+"scan_price": 138.28,
+"stop": 140.86,
+"score": 5.33,
+"count": 7,
+"moved_pct": 1.52,
+"tail_pct": 0.74,
+"efficiency": 0.76,
+"move_atr": 6.7,
+"rsi": 60.7,
+"keys": [
+"stage_day2",
+"count",
+"liq_major_swing_high",
+"liq_equal_highs",
+"sweep"
+],
+"factors": [
+"Topping tail 1 bar ago at the high; price still within 1.5% of it",
+"Time count 7: up bars since the last real down bar",
+"Liquidity swept Major swing high @ 139.02",
+"Liquidity tagged Equal highs (double top) @ 141.91"
+],
+"idea": "Expecting DOWN: 7-bar rally at major swing high 139.02; tail 1 bar ago, not yet run away.",
+"levels": [
+139.0157,
+141.91
+],
+"earnings_next": "2027-02-04",
+"earnings_blackout": false,
+"earnings_days": 45,
+"status": "pending",
+"outcome": {},
+"last_seen": "2026-12-03T15:08-05:00",
+"valid_at_last_scan": true,
+"last_reason": ""
+},
+{
+"key": "LOW|daily|bearish|2026-12-02",
+"id": "LOW-daily-2026-12-02-bear",
+"ticker": "LOW",
+"timeframe": "daily",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-02",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T15:08-05:00",
+"stage": "day2",
+"stages_seen": [
+"day2"
+],
+"scan_price": 237.75,
+"stop": 240.05,
+"score": 4.5,
+"count": 10,
+"moved_pct": 0.71,
+"tail_pct": 0.58,
+"efficiency": 0.42,
+"move_atr": 10.2,
+"rsi": 68.6,
+"keys": [
+"stage_day2",
+"count_9",
+"liq_prior_month's_high",
+"sweep"
+],
+"factors": [
+"Topping tail 1 bar ago at the high; price still within 0.7% of it",
+"Time count 10: up bars since the last real down bar",
+"Liquidity swept Prior month's high @ 238.95"
+],
+"idea": "Expecting DOWN: 10-bar rally at prior month's high 238.95; tail 1 bar ago, not yet run away.",
+"levels": [
+238.95
+],
+"earnings_next": "2027-02-24",
+"earnings_blackout": false,
+"earnings_days": 59,
+"status": "pending",
+"outcome": {},
+"last_seen": "2026-12-03T15:08-05:00",
+"valid_at_last_scan": true,
+"last_reason": ""
+},
+{
+"key": "RCL|daily|bearish|2026-12-03",
+"id": "RCL-daily-2026-12-03-bear",
+"ticker": "RCL",
+"timeframe": "daily",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T15:08-05:00",
+"stage": "watch",
+"stages_seen": [
+"watch"
+],
+"scan_price": 335.59,
+"stop": 345.34,
+"score": 4.0,
+"count": 8,
+"moved_pct": 0.49,
+"tail_pct": 0.15,
+"efficiency": 0.81,
+"move_atr": 5.4,
+"rsi": 61.6,
+"keys": [
+"stage_watch",
+"count",
+"liq_equal_highs",
+"liq_equal_highs"
+],
+"factors": [
+"Still pushing up into the level; no tail yet",
+"Time count 8: up bars since the last real down bar",
+"Level just ahead: Equal highs (double top) @ 342.32",
+"Level just ahead: Equal highs (double top) @ 332.03"
+],
+"idea": "Expecting DOWN: 8-bar rally into equal highs (double top) 342.32; watch for a tail in the next 1-2 days.",
+"levels": [
+342.32,
+332.0269
+],
+"earnings_next": "2027-01-26",
+"earnings_blackout": false,
+"earnings_days": 38,
+"status": "pending",
+"outcome": {},
+"last_seen": "2026-12-03T15:08-05:00",
+"valid_at_last_scan": true,
+"last_reason": ""
+},
+{
+"key": "TDY|daily|bearish|2026-12-03",
+"id": "TDY-daily-2026-12-03-bear",
+"ticker": "TDY",
+"timeframe": "daily",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T15:08-05:00",
+"stage": "watch",
+"stages_seen": [
+"watch"
+],
+"scan_price": 684.11,
+"stop": 702.55,
+"score": 4.0,
+"count": 8,
+"moved_pct": 0.49,
+"tail_pct": 0.22,
+"efficiency": 0.84,
+"move_atr": 5.0,
+"rsi": 64.3,
+"keys": [
+"stage_watch",
+"count",
+"liq_equal_highs",
+"liq_equal_highs"
+],
+"factors": [
+"Still pushing up into the level; no tail yet",
+"Time count 8: up bars since the last real down bar",
+"Level just ahead: Equal highs (double top) @ 687.00",
+"Level just ahead: Equal highs (double top) @ 697.67"
+],
+"idea": "Expecting DOWN: 8-bar rally into equal highs (double top) 687.00; watch for a tail in the next 1-2 days.",
+"levels": [
+687.0,
+697.67
+],
+"earnings_next": "2027-01-20",
+"earnings_blackout": false,
+"earnings_days": 34,
+"status": "pending",
+"outcome": {},
+"last_seen": "2026-12-03T15:08-05:00",
+"valid_at_last_scan": true,
+"last_reason": ""
+},
+{
+"key": "FFIV|daily|bearish|2026-12-03",
+"id": "FFIV-daily-2026-12-03-bear",
+"ticker": "FFIV",
+"timeframe": "daily",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T15:08-05:00",
+"stage": "watch",
+"stages_seen": [
+"watch"
+],
+"scan_price": 393.98,
+"stop": 408.43,
+"score": 3.67,
+"count": 8,
+"moved_pct": 1.38,
+"tail_pct": 0.12,
+"efficiency": 0.88,
+"move_atr": 5.7,
+"rsi": 66.4,
+"keys": [
+"stage_watch",
+"count",
+"liq_equal_highs",
+"liq_fib_50.0%_retrace"
+],
+"factors": [
+"Still pushing up into the level; no tail yet",
+"Time count 8: up bars since the last real down bar",
+"Level just ahead: Equal highs (double top) @ 404.00",
+"Level just ahead: Fib 50.0% retrace @ 391.27"
+],
+"idea": "Expecting DOWN: 8-bar rally into equal highs (double top) 404.00; watch for a tail in the next 1-2 days.",
+"levels": [
+404.0,
+391.27
+],
+"earnings_next": "2027-01-26",
+"earnings_blackout": false,
+"earnings_days": 38,
+"status": "pending",
+"outcome": {},
+"last_seen": "2026-12-03T15:08-05:00",
+"valid_at_last_scan": true,
+"last_reason": ""
+},
+{
+"key": "RTX|daily|bearish|2026-12-03",
+"id": "RTX-daily-2026-12-03-bear",
+"ticker": "RTX",
+"timeframe": "daily",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T15:08-05:00",
+"stage": "watch",
+"stages_seen": [
+"watch"
+],
+"scan_price": 205.81,
+"stop": 208.64,
+"score": 3.67,
+"count": 8,
+"moved_pct": 0.16,
+"tail_pct": 0.12,
+"efficiency": 1.0,
+"move_atr": 6.2,
+"rsi": 64.1,
+"keys": [
+"stage_watch",
+"count",
+"liq_equal_highs",
+"liq_fib_61.8%_retrace"
+],
+"factors": [
+"Still pushing up into the level; no tail yet",
+"Time count 8: up bars since the last real down bar",
+"Level just ahead: Equal highs (double top) @ 204.84",
+"Level just ahead: Fib 61.8% retrace @ 207.52"
+],
+"idea": "Expecting DOWN: 8-bar rally into equal highs (double top) 204.84; watch for a tail in the next 1-2 days.",
+"levels": [
+204.844,
+207.5209
+],
+"earnings_next": "2027-01-26",
+"earnings_blackout": false,
+"earnings_days": 38,
+"status": "pending",
+"outcome": {},
+"last_seen": "2026-12-03T15:08-05:00",
+"valid_at_last_scan": true,
+"last_reason": ""
+},
+{
+"key": "NOC|daily|bearish|2026-12-03",
+"id": "NOC-daily-2026-12-03-bear",
+"ticker": "NOC",
+"timeframe": "daily",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T15:08-05:00",
+"stage": "watch",
+"stages_seen": [
+"watch"
+],
+"scan_price": 586.09,
+"stop": 592.73,
+"score": 3.5,
+"count": 8,
+"moved_pct": 0.32,
+"tail_pct": 0.09,
+"efficiency": 0.87,
+"move_atr": 8.5,
+"rsi": 70.6,
+"keys": [
+"stage_watch",
+"count",
+"liq_major_swing_high"
+],
+"factors": [
+"Still pushing up into the level; no tail yet",
+"Time count 8: up bars since the last real down bar",
+"Level just ahead: Major swing high @ 589.21",
+"RSI overbought (71)"
+],
+"idea": "Expecting DOWN: 8-bar rally into major swing high 589.21; watch for a tail in the next 1-2 days.",
+"levels": [
+589.2149
+],
+"earnings_next": "2027-01-26",
+"earnings_blackout": false,
+"earnings_days": 38,
+"status": "pending",
+"outcome": {},
+"last_seen": "2026-12-03T15:08-05:00",
+"valid_at_last_scan": true,
+"last_reason": ""
+},
+{
+"key": "MLM|daily|bearish|2026-12-03",
+"id": "MLM-daily-2026-12-03-bear",
+"ticker": "MLM",
+"timeframe": "daily",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T15:08-05:00",
+"stage": "watch",
+"stages_seen": [
+"watch"
+],
+"scan_price": 558.18,
+"stop": 564.21,
+"score": 3.33,
+"count": 8,
+"moved_pct": 0.14,
+"tail_pct": 0.04,
+"efficiency": 0.9,
+"move_atr": 4.1,
+"rsi": 65.7,
+"keys": [
+"stage_watch",
+"count",
+"liq_major_pivot_zone",
+"liq_major_pivot_zone"
+],
+"factors": [
+"Still pushing up into the level; no tail yet",
+"Time count 8: up bars since the last real down bar",
+"Level just ahead: Major pivot zone (1 touch, 2.1x vol) @ 560.22",
+"Level just ahead: Major pivot zone (1 touch, 1.8x vol) @ 552.18"
+],
+"idea": "Expecting DOWN: 8-bar rally into major pivot zone (1 touch, 2.1x vol) 560.22; watch for a tail in the next 1-2 days.",
+"levels": [
+560.2237,
+552.1776
+],
+"earnings_next": "2027-02-10",
+"earnings_blackout": false,
+"earnings_days": 49,
+"status": "pending",
+"outcome": {},
+"last_seen": "2026-12-03T15:08-05:00",
+"valid_at_last_scan": true,
+"last_reason": ""
+},
+{
+"key": "FDXF|daily|bearish|2026-12-03",
+"id": "FDXF-daily-2026-12-03-bear",
+"ticker": "FDXF",
+"timeframe": "daily",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T15:08-05:00",
+"stage": "watch",
+"stages_seen": [
+"watch"
+],
+"scan_price": 133.19,
+"stop": 135.96,
+"score": 3.0,
+"count": 7,
+"moved_pct": 0.65,
+"tail_pct": 0.14,
+"efficiency": 0.81,
+"move_atr": 5.5,
+"rsi": 62.0,
+"keys": [
+"stage_watch",
+"count",
+"liq_equal_highs"
+],
+"factors": [
+"Still pushing up into the level; no tail yet",
+"Time count 7: up bars since the last real down bar",
+"Level just ahead: Equal highs (double top) @ 134.58"
+],
+"idea": "Expecting DOWN: 7-bar rally into equal highs (double top) 134.58; watch for a tail in the next 1-2 days.",
+"levels": [
+134.58
+],
+"earnings_next": null,
+"earnings_blackout": false,
+"earnings_days": null,
+"status": "pending",
+"outcome": {},
+"last_seen": "2026-12-03T15:08-05:00",
+"valid_at_last_scan": true,
+"last_reason": ""
+},
+{
+"key": "FTNT|daily|bearish|2026-12-03",
+"id": "FTNT-daily-2026-12-03-bear",
+"ticker": "FTNT",
+"timeframe": "daily",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T15:08-05:00",
+"stage": "watch",
+"stages_seen": [
+"watch"
+],
+"scan_price": 167.02,
+"stop": 172.41,
+"score": 3.0,
+"count": 8,
+"moved_pct": 1.93,
+"tail_pct": 0.27,
+"efficiency": 1.0,
+"move_atr": 6.3,
+"rsi": 68.5,
+"keys": [
+"stage_watch",
+"count",
+"liq_equal_highs"
+],
+"factors": [
+"Still pushing up into the level; no tail yet",
+"Time count 8: up bars since the last real down bar",
+"Level just ahead: Equal highs (double top) @ 170.35"
+],
+"idea": "Expecting DOWN: 8-bar rally into equal highs (double top) 170.35; watch for a tail in the next 1-2 days.",
+"levels": [
+170.35
+],
+"earnings_next": "2027-02-04",
+"earnings_blackout": false,
+"earnings_days": 45,
+"status": "pending",
+"outcome": {},
+"last_seen": "2026-12-03T15:08-05:00",
+"valid_at_last_scan": true,
+"last_reason": ""
+},
+{
+"key": "LDOS|daily|bearish|2026-12-03",
+"id": "LDOS-daily-2026-12-03-bear",
+"ticker": "LDOS",
+"timeframe": "daily",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T15:08-05:00",
+"stage": "watch",
+"stages_seen": [
+"watch"
+],
+"scan_price": 141.7,
+"stop": 143.2,
+"score": 3.0,
+"count": 8,
+"moved_pct": 0.09,
+"tail_pct": 0.02,
+"efficiency": 0.83,
+"move_atr": 4.2,
+"rsi": 66.0,
+"keys": [
+"stage_watch",
+"count",
+"liq_major_swing_high"
+],
+"factors": [
+"Still pushing up into the level; no tail yet",
+"Time count 8: up bars since the last real down bar",
+"Level just ahead: Major swing high @ 142.02"
+],
+"idea": "Expecting DOWN: 8-bar rally into major swing high 142.02; watch for a tail in the next 1-2 days.",
+"levels": [
+142.0188
+],
+"earnings_next": "2027-02-09",
+"earnings_blackout": false,
+"earnings_days": 48,
+"status": "pending",
+"outcome": {},
+"last_seen": "2026-12-03T15:08-05:00",
+"valid_at_last_scan": true,
+"last_reason": ""
+},
+{
+"key": "NDSN|daily|bearish|2026-12-03",
+"id": "NDSN-daily-2026-12-03-bear",
+"ticker": "NDSN",
+"timeframe": "daily",
+"direction": "bearish",
+"side": "short",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T15:08-05:00",
+"stage": "watch",
+"stages_seen": [
+"watch"
+],
+"scan_price": 338.55,
+"stop": 341.52,
+"score": 3.0,
+"count": 8,
+"moved_pct": 0.63,
+"tail_pct": 0.3,
+"efficiency": 0.8,
+"move_atr": 4.1,
+"rsi": 61.6,
+"keys": [
+"stage_watch",
+"count",
+"liq_equal_highs"
+],
+"factors": [
+"Still pushing up into the level; no tail yet",
+"Time count 8: up bars since the last real down bar",
+"Level just ahead: Equal highs (double top) @ 338.18"
+],
+"idea": "Expecting DOWN: 8-bar rally into equal highs (double top) 338.18; watch for a tail in the next 1-2 days.",
+"levels": [
+338.18
+],
+"earnings_next": "2026-12-15",
+"earnings_blackout": false,
+"earnings_days": 8,
+"status": "pending",
+"outcome": {},
+"last_seen": "2026-12-03T15:08-05:00",
+"valid_at_last_scan": true,
+"last_reason": ""
+},
+{
+"key": "FICO|daily|bullish|2026-12-03",
+"id": "FICO-daily-2026-12-03-bull",
+"ticker": "FICO",
+"timeframe": "daily",
+"direction": "bullish",
+"side": "long",
+"rev_date": "2026-12-03",
+"signal_date": "2026-12-03",
+"first_seen": "2026-12-03T15:08-05:00",
+"stage": "watch",
+"stages_seen": [
+"watch"
+],
+"scan_price": 658.3,
+"stop": 645.25,
+"score": 3.0,
+"count": 7,
+"moved_pct": 0.92,
+"tail_pct": 0.25,
+"efficiency": 0.79,
+"move_atr": 5.4,
+"rsi": 35.7,
+"keys": [
+"stage_watch",
+"count",
+"liq_equal_lows"
+],
+"factors": [
+"Still pushing down into the level; no tail yet",
+"Time count 7: down bars since the last real up bar",
+"Level just ahead: Equal lows (double bottom) @ 653.40"
+],
+"idea": "Expecting UP: 7-bar decline into equal lows (double bottom) 653.40; watch for a tail in the next 1-2 days.",
+"levels": [
+653.4
+],
+"earnings_next": "2027-01-27",
+"earnings_blackout": false,
+"earnings_days": 39,
+"status": "pending",
+"outcome": {},
+"last_seen": "2026-12-03T15:08-05:00",
+"valid_at_last_scan": true,
+"last_reason": ""
 }
 ]
