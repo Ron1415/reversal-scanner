@@ -33729,8 +33729,8 @@
 "risk_pct": 1.5,
 "plan": {
 "done": false,
-"ret": 3.02,
-"r": 2.01,
+"ret": 3.21,
+"r": 2.14,
 "bars": 2,
 "exit": "open",
 "exit_date": "2026-12-03",
@@ -33741,43 +33741,43 @@
 },
 "variants": {
 "s0t0": {
-"r": 2.01,
-"ret": 3.02,
+"r": 2.14,
+"ret": 3.21,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s0t1": {
-"r": 1.86,
-"ret": 2.79,
+"r": 1.89,
+"ret": 2.84,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s1t0": {
-"r": 1.24,
-"ret": 3.02,
+"r": 1.32,
+"ret": 3.21,
 "done": false,
 "exit": "open",
 "risk": 2.43
 },
 "s1t1": {
-"r": 1.15,
-"ret": 2.79,
+"r": 1.17,
+"ret": 2.84,
 "done": false,
 "exit": "open",
 "risk": 2.43
 },
 "s2t0": {
-"r": 2.01,
-"ret": 3.02,
+"r": 2.14,
+"ret": 3.21,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s2t1": {
-"r": 1.86,
-"ret": 2.79,
+"r": 1.89,
+"ret": 2.84,
 "done": false,
 "exit": "open",
 "risk": 1.5
@@ -33844,8 +33844,8 @@
 "risk_pct": 1.5,
 "plan": {
 "done": false,
-"ret": 2.19,
-"r": 1.46,
+"ret": 2.22,
+"r": 1.48,
 "bars": 2,
 "exit": "open",
 "exit_date": "2026-12-03",
@@ -33856,43 +33856,43 @@
 },
 "variants": {
 "s0t0": {
-"r": 1.46,
-"ret": 2.19,
+"r": 1.48,
+"ret": 2.22,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s0t1": {
-"r": 1.7,
-"ret": 2.55,
+"r": 1.71,
+"ret": 2.56,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s1t0": {
-"r": 0.83,
-"ret": 2.19,
+"r": 0.84,
+"ret": 2.22,
 "done": false,
 "exit": "open",
 "risk": 2.66
 },
 "s1t1": {
 "r": 0.96,
-"ret": 2.55,
+"ret": 2.56,
 "done": false,
 "exit": "open",
 "risk": 2.66
 },
 "s2t0": {
-"r": 1.46,
-"ret": 2.19,
+"r": 1.48,
+"ret": 2.22,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s2t1": {
-"r": 1.7,
-"ret": 2.55,
+"r": 1.71,
+"ret": 2.56,
 "done": false,
 "exit": "open",
 "risk": 1.5
@@ -34074,8 +34074,8 @@
 "risk_pct": 1.5,
 "plan": {
 "done": false,
-"ret": 0.06,
-"r": 0.04,
+"ret": -0.01,
+"r": -0.01,
 "bars": 2,
 "exit": "open",
 "exit_date": "2026-12-03",
@@ -34086,43 +34086,43 @@
 },
 "variants": {
 "s0t0": {
-"r": 0.04,
-"ret": 0.06,
+"r": -0.01,
+"ret": -0.01,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s0t1": {
-"r": 0.04,
-"ret": 0.06,
+"r": -0.01,
+"ret": -0.01,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s1t0": {
-"r": 0.03,
-"ret": 0.06,
+"r": -0.0,
+"ret": -0.01,
 "done": false,
 "exit": "open",
 "risk": 2.14
 },
 "s1t1": {
-"r": 0.03,
-"ret": 0.06,
+"r": -0.0,
+"ret": -0.01,
 "done": false,
 "exit": "open",
 "risk": 2.14
 },
 "s2t0": {
-"r": 0.04,
-"ret": 0.06,
+"r": -0.01,
+"ret": -0.01,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s2t1": {
-"r": 0.04,
-"ret": 0.06,
+"r": -0.01,
+"ret": -0.01,
 "done": false,
 "exit": "open",
 "risk": 1.5
@@ -34641,8 +34641,8 @@
 "risk_pct": 1.5,
 "plan": {
 "done": false,
-"ret": 0.67,
-"r": 0.44,
+"ret": 0.62,
+"r": 0.42,
 "bars": 2,
 "exit": "open",
 "exit_date": "2026-12-03",
@@ -34653,43 +34653,43 @@
 },
 "variants": {
 "s0t0": {
-"r": 0.44,
-"ret": 0.67,
+"r": 0.42,
+"ret": 0.62,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s0t1": {
-"r": 0.44,
-"ret": 0.67,
+"r": 0.42,
+"ret": 0.62,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s1t0": {
-"r": 0.22,
-"ret": 0.67,
+"r": 0.2,
+"ret": 0.62,
 "done": false,
 "exit": "open",
 "risk": 3.06
 },
 "s1t1": {
-"r": 0.22,
-"ret": 0.67,
+"r": 0.2,
+"ret": 0.62,
 "done": false,
 "exit": "open",
 "risk": 3.06
 },
 "s2t0": {
-"r": 0.44,
-"ret": 0.67,
+"r": 0.42,
+"ret": 0.62,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s2t1": {
-"r": 0.44,
-"ret": 0.67,
+"r": 0.42,
+"ret": 0.62,
 "done": false,
 "exit": "open",
 "risk": 1.5
@@ -34871,8 +34871,8 @@
 "risk_pct": 1.76,
 "plan": {
 "done": false,
-"ret": 2.67,
-"r": 1.52,
+"ret": 2.99,
+"r": 1.7,
 "bars": 2,
 "exit": "open",
 "exit_date": "2026-12-03",
@@ -34883,43 +34883,43 @@
 },
 "variants": {
 "s0t0": {
-"r": 1.52,
-"ret": 2.67,
+"r": 1.7,
+"ret": 2.99,
 "done": false,
 "exit": "open",
 "risk": 1.76
 },
 "s0t1": {
-"r": 1.52,
-"ret": 2.67,
+"r": 1.7,
+"ret": 2.99,
 "done": false,
 "exit": "open",
 "risk": 1.76
 },
 "s1t0": {
-"r": 0.81,
-"ret": 2.67,
+"r": 0.91,
+"ret": 2.99,
 "done": false,
 "exit": "open",
 "risk": 3.29
 },
 "s1t1": {
-"r": 0.81,
-"ret": 2.67,
+"r": 0.91,
+"ret": 2.99,
 "done": false,
 "exit": "open",
 "risk": 3.29
 },
 "s2t0": {
-"r": 1.52,
-"ret": 2.67,
+"r": 1.7,
+"ret": 2.99,
 "done": false,
 "exit": "open",
 "risk": 1.76
 },
 "s2t1": {
-"r": 1.52,
-"ret": 2.67,
+"r": 1.7,
+"ret": 2.99,
 "done": false,
 "exit": "open",
 "risk": 1.76
@@ -34986,8 +34986,8 @@
 "risk_pct": 1.74,
 "plan": {
 "done": false,
-"ret": 1.32,
-"r": 0.75,
+"ret": 1.08,
+"r": 0.62,
 "bars": 2,
 "exit": "open",
 "exit_date": "2026-12-03",
@@ -34998,43 +34998,43 @@
 },
 "variants": {
 "s0t0": {
-"r": 0.75,
-"ret": 1.32,
+"r": 0.62,
+"ret": 1.08,
 "done": false,
 "exit": "open",
 "risk": 1.74
 },
 "s0t1": {
-"r": 0.75,
-"ret": 1.32,
+"r": 0.62,
+"ret": 1.08,
 "done": false,
 "exit": "open",
 "risk": 1.74
 },
 "s1t0": {
-"r": 0.44,
-"ret": 1.32,
+"r": 0.36,
+"ret": 1.08,
 "done": false,
 "exit": "open",
 "risk": 3.02
 },
 "s1t1": {
-"r": 0.44,
-"ret": 1.32,
+"r": 0.36,
+"ret": 1.08,
 "done": false,
 "exit": "open",
 "risk": 3.02
 },
 "s2t0": {
-"r": 0.75,
-"ret": 1.32,
+"r": 0.62,
+"ret": 1.08,
 "done": false,
 "exit": "open",
 "risk": 1.74
 },
 "s2t1": {
-"r": 0.75,
-"ret": 1.32,
+"r": 0.62,
+"ret": 1.08,
 "done": false,
 "exit": "open",
 "risk": 1.74
@@ -35101,7 +35101,7 @@
 "risk_pct": 1.5,
 "plan": {
 "done": false,
-"ret": 1.34,
+"ret": 1.35,
 "r": 0.9,
 "bars": 2,
 "exit": "open",
@@ -35114,42 +35114,42 @@
 "variants": {
 "s0t0": {
 "r": 0.9,
-"ret": 1.34,
+"ret": 1.35,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s0t1": {
 "r": 0.9,
-"ret": 1.34,
+"ret": 1.35,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s1t0": {
-"r": 0.54,
-"ret": 1.34,
+"r": 0.55,
+"ret": 1.35,
 "done": false,
 "exit": "open",
 "risk": 2.48
 },
 "s1t1": {
-"r": 0.54,
-"ret": 1.34,
+"r": 0.55,
+"ret": 1.35,
 "done": false,
 "exit": "open",
 "risk": 2.48
 },
 "s2t0": {
 "r": 0.9,
-"ret": 1.34,
+"ret": 1.35,
 "done": false,
 "exit": "open",
 "risk": 1.5
 },
 "s2t1": {
 "r": 0.9,
-"ret": 1.34,
+"ret": 1.35,
 "done": false,
 "exit": "open",
 "risk": 1.5
@@ -35216,8 +35216,8 @@
 "risk_pct": 1.56,
 "plan": {
 "done": false,
-"ret": 1.75,
-"r": 1.12,
+"ret": 1.43,
+"r": 0.91,
 "bars": 2,
 "exit": "open",
 "exit_date": "2026-12-03",
@@ -35228,43 +35228,43 @@
 },
 "variants": {
 "s0t0": {
-"r": 1.12,
-"ret": 1.75,
+"r": 0.91,
+"ret": 1.43,
 "done": false,
 "exit": "open",
 "risk": 1.56
 },
 "s0t1": {
-"r": 1.67,
-"ret": 2.6,
+"r": 1.57,
+"ret": 2.44,
 "done": false,
 "exit": "open",
 "risk": 1.56
 },
 "s1t0": {
-"r": 0.59,
-"ret": 1.75,
+"r": 0.48,
+"ret": 1.43,
 "done": false,
 "exit": "open",
 "risk": 2.94
 },
 "s1t1": {
-"r": 0.88,
-"ret": 2.6,
+"r": 0.83,
+"ret": 2.44,
 "done": false,
 "exit": "open",
 "risk": 2.94
 },
 "s2t0": {
-"r": 1.12,
-"ret": 1.75,
+"r": 0.91,
+"ret": 1.43,
 "done": false,
 "exit": "open",
 "risk": 1.56
 },
 "s2t1": {
-"r": 1.67,
-"ret": 2.6,
+"r": 1.57,
+"ret": 2.44,
 "done": false,
 "exit": "open",
 "risk": 1.56
@@ -35783,8 +35783,8 @@
 "risk_pct": 2.2,
 "plan": {
 "done": false,
-"ret": 1.33,
-"r": 0.6,
+"ret": 1.48,
+"r": 0.67,
 "bars": 1,
 "exit": "open",
 "exit_date": "2026-12-03",
@@ -35795,15 +35795,15 @@
 },
 "variants": {
 "s0t0": {
-"r": 0.6,
-"ret": 1.33,
+"r": 0.67,
+"ret": 1.48,
 "done": false,
 "exit": "open",
 "risk": 2.2
 },
 "s0t1": {
-"r": 0.6,
-"ret": 1.33,
+"r": 0.67,
+"ret": 1.48,
 "done": false,
 "exit": "open",
 "risk": 2.2
@@ -35815,15 +35815,15 @@
 "skip": true
 },
 "s2t0": {
-"r": 0.6,
-"ret": 1.33,
+"r": 0.67,
+"ret": 1.48,
 "done": false,
 "exit": "open",
 "risk": 2.2
 },
 "s2t1": {
-"r": 0.6,
-"ret": 1.33,
+"r": 0.67,
+"ret": 1.48,
 "done": false,
 "exit": "open",
 "risk": 2.2
