@@ -36951,8 +36951,8 @@
 "risk_pct": 3.18,
 "plan": {
 "done": false,
-"ret": -1.68,
-"r": -0.53,
+"ret": -0.32,
+"r": -0.1,
 "bars": 1,
 "exit": "open",
 "exit_date": "2026-12-15",
@@ -36963,15 +36963,15 @@
 },
 "variants": {
 "s0t0": {
-"r": -0.53,
-"ret": -1.68,
+"r": -0.1,
+"ret": -0.32,
 "done": false,
 "exit": "open",
 "risk": 3.18
 },
 "s0t1": {
-"r": -0.53,
-"ret": -1.68,
+"r": -0.1,
+"ret": -0.32,
 "done": false,
 "exit": "open",
 "risk": 3.18
@@ -36983,15 +36983,15 @@
 "skip": true
 },
 "s2t0": {
-"r": -0.53,
-"ret": -1.68,
+"r": -0.1,
+"ret": -0.32,
 "done": false,
 "exit": "open",
 "risk": 3.18
 },
 "s2t1": {
-"r": -0.53,
-"ret": -1.68,
+"r": -0.1,
+"ret": -0.32,
 "done": false,
 "exit": "open",
 "risk": 3.18
