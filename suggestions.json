@@ -36940,7 +36940,7 @@
 "idea": "SELL ~57.79 at 09:50: 5-min swept trendline (falling resistance) 57.80 (low of the run 59.20) and reclaimed it; stop 59.63 (3.2% risk). Watch only (shorts are paused).",
 "valid_at_last_scan": true,
 "last_reason": "",
-"status": "open",
+"status": "closed",
 "outcome": {
 "bot_5m_watch": {
 "entry_rule": "intraday at 09:50 ET",
@@ -36950,30 +36950,30 @@
 "why": "entered at 09:50",
 "risk_pct": 3.18,
 "plan": {
-"done": false,
-"ret": -0.32,
-"r": -0.1,
+"done": true,
+"ret": -3.18,
+"r": -1.0,
 "bars": 1,
-"exit": "open",
+"exit": "stop",
 "exit_date": "2026-12-15",
 "added": false,
 "targets_hit": 0,
-"mfe": 0.21,
-"mae": -2.3
+"mfe": 1.93,
+"mae": -5.06
 },
 "variants": {
 "s0t0": {
-"r": -0.1,
-"ret": -0.32,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -3.18,
+"done": true,
+"exit": "stop",
 "risk": 3.18
 },
 "s0t1": {
-"r": -0.1,
-"ret": -0.32,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -3.18,
+"done": true,
+"exit": "stop",
 "risk": 3.18
 },
 "s1t0": {
@@ -36983,17 +36983,17 @@
 "skip": true
 },
 "s2t0": {
-"r": -0.1,
-"ret": -0.32,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -3.18,
+"done": true,
+"exit": "stop",
 "risk": 3.18
 },
 "s2t1": {
-"r": -0.1,
-"ret": -0.32,
-"done": false,
-"exit": "open",
+"r": -1.0,
+"ret": -3.18,
+"done": true,
+"exit": "stop",
 "risk": 3.18
 }
 }
